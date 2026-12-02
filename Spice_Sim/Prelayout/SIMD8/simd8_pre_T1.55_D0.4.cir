@@ -1,0 +1,601 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../TSMC_180nm.txt
+.include ../cells.lib
+
+Vdrv vdrv 0 DC 1.8
+Vck0 cks0 0 PULSE(0 1.8 0 50p 50p 5.7000e-10 1.5500e-09)
+VA0_0 as0_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 3.1388e-09 0 3.1775e-09 1.8 4.6888e-09 1.8 4.7275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 9.3387e-09 0 9.3775e-09 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VB0_0 bs0_0 0 PWL(0.0000e+00 0 3.1388e-09 0 3.1775e-09 1.8 4.6888e-09 1.8 4.7275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0)
+VA1_0 as1_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 3.1388e-09 0 3.1775e-09 1.8 4.6888e-09 1.8 4.7275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 1.0889e-08 0 1.0928e-08 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VB1_0 bs1_0 0 PWL(0.0000e+00 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 9.3387e-09 0 9.3775e-09 1.8 1.0889e-08 1.8 1.0928e-08 0)
+VA2_0 as2_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 3.1388e-09 0 3.1775e-09 1.8 4.6888e-09 1.8 4.7275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 9.3387e-09 0 9.3775e-09 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VB2_0 bs2_0 0 PWL(0.0000e+00 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0)
+VA3_0 as3_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 3.1388e-09 0 3.1775e-09 1.8 4.6888e-09 1.8 4.7275e-09 0 6.2387e-09 0 6.2775e-09 1.8 9.3387e-09 1.8 9.3775e-09 0 1.0889e-08 0 1.0928e-08 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VB3_0 bs3_0 0 PWL(0.0000e+00 0 6.2387e-09 0 6.2775e-09 1.8 1.0889e-08 1.8 1.0928e-08 0)
+VA4_0 as4_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 9.3387e-09 0 9.3775e-09 1.8 1.0889e-08 1.8 1.0928e-08 0 1.2439e-08 0 1.2477e-08 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VB4_0 bs4_0 0 PWL(0.0000e+00 0 3.1388e-09 0 3.1775e-09 1.8 4.6888e-09 1.8 4.7275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 1.0889e-08 0 1.0928e-08 1.8 1.2439e-08 1.8 1.2477e-08 0)
+VA5_0 as5_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 3.1388e-09 0 3.1775e-09 1.8 4.6888e-09 1.8 4.7275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 1.2439e-08 0 1.2477e-08 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VB5_0 bs5_0 0 PWL(0.0000e+00 0 3.1388e-09 0 3.1775e-09 1.8 4.6888e-09 1.8 4.7275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 9.3387e-09 0 9.3775e-09 1.8 1.2439e-08 1.8 1.2477e-08 0)
+VA6_0 as6_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 9.3387e-09 0 9.3775e-09 1.8 1.0889e-08 1.8 1.0928e-08 0 1.2439e-08 0 1.2477e-08 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VB6_0 bs6_0 0 PWL(0.0000e+00 0 6.2387e-09 0 6.2775e-09 1.8 7.7888e-09 1.8 7.8275e-09 0 1.0889e-08 0 1.0928e-08 1.8 1.2439e-08 1.8 1.2477e-08 0)
+VA7_0 as7_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 4.6888e-09 0 4.7275e-09 1.8 9.3387e-09 1.8 9.3775e-09 0 1.2439e-08 0 1.2477e-08 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VB7_0 bs7_0 0 PWL(0.0000e+00 0 4.6888e-09 0 4.7275e-09 1.8 1.2439e-08 1.8 1.2477e-08 0)
+VC_0 cs_0 0 PWL(0.0000e+00 0 3.8750e-11 0 7.7500e-11 1.8 1.5888e-09 1.8 1.6275e-09 0 6.2387e-09 0 6.2775e-09 1.8 1.0889e-08 1.8 1.0928e-08 0 1.2439e-08 0 1.2477e-08 1.8 1.3989e-08 1.8 1.4028e-08 0)
+VddBASE0 vddBASE0 0 DC 1.8
+XK1BASE0 cks0 BASE0_ckb vdrv 0 INV
+XK2BASE0 BASE0_ckb BASE0_ck vdrv 0 INV wp=3.6u wn=1.8u
+XK3BASE0 BASE0_ck BASE0_clkd vddBASE0 0 INV wp=14.4u wn=7.2u
+XB1BASE0A0 as0_0 BASE0A0_n vdrv 0 INV
+XB2BASE0A0 BASE0A0_n BASE0_a0 vdrv 0 INV
+XB3BASE0A0 BASE0_a0 BASE0_ab0 vdrv 0 INV
+XB1BASE0B0 bs0_0 BASE0B0_n vdrv 0 INV
+XB2BASE0B0 BASE0B0_n BASE0_b0 vdrv 0 INV
+XB3BASE0B0 BASE0_b0 BASE0_bb0 vdrv 0 INV
+XB1BASE0A1 as1_0 BASE0A1_n vdrv 0 INV
+XB2BASE0A1 BASE0A1_n BASE0_a1 vdrv 0 INV
+XB3BASE0A1 BASE0_a1 BASE0_ab1 vdrv 0 INV
+XB1BASE0B1 bs1_0 BASE0B1_n vdrv 0 INV
+XB2BASE0B1 BASE0B1_n BASE0_b1 vdrv 0 INV
+XB3BASE0B1 BASE0_b1 BASE0_bb1 vdrv 0 INV
+XB1BASE0A2 as2_0 BASE0A2_n vdrv 0 INV
+XB2BASE0A2 BASE0A2_n BASE0_a2 vdrv 0 INV
+XB3BASE0A2 BASE0_a2 BASE0_ab2 vdrv 0 INV
+XB1BASE0B2 bs2_0 BASE0B2_n vdrv 0 INV
+XB2BASE0B2 BASE0B2_n BASE0_b2 vdrv 0 INV
+XB3BASE0B2 BASE0_b2 BASE0_bb2 vdrv 0 INV
+XB1BASE0A3 as3_0 BASE0A3_n vdrv 0 INV
+XB2BASE0A3 BASE0A3_n BASE0_a3 vdrv 0 INV
+XB3BASE0A3 BASE0_a3 BASE0_ab3 vdrv 0 INV
+XB1BASE0B3 bs3_0 BASE0B3_n vdrv 0 INV
+XB2BASE0B3 BASE0B3_n BASE0_b3 vdrv 0 INV
+XB3BASE0B3 BASE0_b3 BASE0_bb3 vdrv 0 INV
+XB1BASE0A4 as4_0 BASE0A4_n vdrv 0 INV
+XB2BASE0A4 BASE0A4_n BASE0_a4 vdrv 0 INV
+XB3BASE0A4 BASE0_a4 BASE0_ab4 vdrv 0 INV
+XB1BASE0B4 bs4_0 BASE0B4_n vdrv 0 INV
+XB2BASE0B4 BASE0B4_n BASE0_b4 vdrv 0 INV
+XB3BASE0B4 BASE0_b4 BASE0_bb4 vdrv 0 INV
+XB1BASE0A5 as5_0 BASE0A5_n vdrv 0 INV
+XB2BASE0A5 BASE0A5_n BASE0_a5 vdrv 0 INV
+XB3BASE0A5 BASE0_a5 BASE0_ab5 vdrv 0 INV
+XB1BASE0B5 bs5_0 BASE0B5_n vdrv 0 INV
+XB2BASE0B5 BASE0B5_n BASE0_b5 vdrv 0 INV
+XB3BASE0B5 BASE0_b5 BASE0_bb5 vdrv 0 INV
+XB1BASE0A6 as6_0 BASE0A6_n vdrv 0 INV
+XB2BASE0A6 BASE0A6_n BASE0_a6 vdrv 0 INV
+XB3BASE0A6 BASE0_a6 BASE0_ab6 vdrv 0 INV
+XB1BASE0B6 bs6_0 BASE0B6_n vdrv 0 INV
+XB2BASE0B6 BASE0B6_n BASE0_b6 vdrv 0 INV
+XB3BASE0B6 BASE0_b6 BASE0_bb6 vdrv 0 INV
+XB1BASE0A7 as7_0 BASE0A7_n vdrv 0 INV
+XB2BASE0A7 BASE0A7_n BASE0_a7 vdrv 0 INV
+XB3BASE0A7 BASE0_a7 BASE0_ab7 vdrv 0 INV
+XB1BASE0B7 bs7_0 BASE0B7_n vdrv 0 INV
+XB2BASE0B7 BASE0B7_n BASE0_b7 vdrv 0 INV
+XB3BASE0B7 BASE0_b7 BASE0_bb7 vdrv 0 INV
+XB1BASE0C cs_0 BASE0C_n vdrv 0 INV
+XB2BASE0C BASE0C_n BASE0_c0 vdrv 0 INV
+XBASE0L BASE0_a0 BASE0_a1 BASE0_a2 BASE0_a3 BASE0_ab0 BASE0_ab1 BASE0_ab2 BASE0_ab3 BASE0_b0 BASE0_b1 BASE0_b2 BASE0_b3 BASE0_bb0 BASE0_bb1 BASE0_bb2 BASE0_bb3 BASE0_c0 BASE0_clkd BASE0_s0 BASE0_s1 BASE0_s2 BASE0_s3 BASE0_co0 BASE0_x40 vddBASE0 0 CLA4
+XBASE0H BASE0_a4 BASE0_a5 BASE0_a6 BASE0_a7 BASE0_ab4 BASE0_ab5 BASE0_ab6 BASE0_ab7 BASE0_b4 BASE0_b5 BASE0_b6 BASE0_b7 BASE0_bb4 BASE0_bb5 BASE0_bb6 BASE0_bb7 BASE0_co0 BASE0_clkd BASE0_s4 BASE0_s5 BASE0_s6 BASE0_s7 BASE0_co1 BASE0_x41 vddBASE0 0 CLA4
+XBASE0LD0 BASE0_s0 BASE0_sl0 vddBASE0 0 INV
+XBASE0LD1 BASE0_s1 BASE0_sl1 vddBASE0 0 INV
+XBASE0LD2 BASE0_s2 BASE0_sl2 vddBASE0 0 INV
+XBASE0LD3 BASE0_s3 BASE0_sl3 vddBASE0 0 INV
+XBASE0LD4 BASE0_s4 BASE0_sl4 vddBASE0 0 INV
+XBASE0LD5 BASE0_s5 BASE0_sl5 vddBASE0 0 INV
+XBASE0LD6 BASE0_s6 BASE0_sl6 vddBASE0 0 INV
+XBASE0LD7 BASE0_s7 BASE0_sl7 vddBASE0 0 INV
+XBASE0LDC0 BASE0_co0 BASE0_col0 vddBASE0 0 INV
+XBASE0LDC1 BASE0_co1 BASE0_col1 vddBASE0 0 INV
+VddM00 vddM00 0 DC 1.8
+XK1M00 cks0 M00_ckb vdrv 0 INV
+XK2M00 M00_ckb M00_ck vdrv 0 INV wp=3.6u wn=1.8u
+XK3M00 M00_ck M00_clkd vddM00 0 INV wp=14.4u wn=7.2u
+XB1M00A0 as0_0 M00A0_n vdrv 0 INV
+XB2M00A0 M00A0_n M00_a0 vdrv 0 INV
+XB3M00A0 M00_a0 M00_ab0 vdrv 0 INV
+XB1M00B0 bs0_0 M00B0_n vdrv 0 INV
+XB2M00B0 M00B0_n M00_b0 vdrv 0 INV
+XB3M00B0 M00_b0 M00_bb0 vdrv 0 INV
+XB1M00A1 as1_0 M00A1_n vdrv 0 INV
+XB2M00A1 M00A1_n M00_a1 vdrv 0 INV
+XB3M00A1 M00_a1 M00_ab1 vdrv 0 INV
+XB1M00B1 bs1_0 M00B1_n vdrv 0 INV
+XB2M00B1 M00B1_n M00_b1 vdrv 0 INV
+XB3M00B1 M00_b1 M00_bb1 vdrv 0 INV
+XB1M00A2 as2_0 M00A2_n vdrv 0 INV
+XB2M00A2 M00A2_n M00_a2 vdrv 0 INV
+XB3M00A2 M00_a2 M00_ab2 vdrv 0 INV
+XB1M00B2 bs2_0 M00B2_n vdrv 0 INV
+XB2M00B2 M00B2_n M00_b2 vdrv 0 INV
+XB3M00B2 M00_b2 M00_bb2 vdrv 0 INV
+XB1M00A3 as3_0 M00A3_n vdrv 0 INV
+XB2M00A3 M00A3_n M00_a3 vdrv 0 INV
+XB3M00A3 M00_a3 M00_ab3 vdrv 0 INV
+XB1M00B3 bs3_0 M00B3_n vdrv 0 INV
+XB2M00B3 M00B3_n M00_b3 vdrv 0 INV
+XB3M00B3 M00_b3 M00_bb3 vdrv 0 INV
+XB1M00A4 as4_0 M00A4_n vdrv 0 INV
+XB2M00A4 M00A4_n M00_a4 vdrv 0 INV
+XB3M00A4 M00_a4 M00_ab4 vdrv 0 INV
+XB1M00B4 bs4_0 M00B4_n vdrv 0 INV
+XB2M00B4 M00B4_n M00_b4 vdrv 0 INV
+XB3M00B4 M00_b4 M00_bb4 vdrv 0 INV
+XB1M00A5 as5_0 M00A5_n vdrv 0 INV
+XB2M00A5 M00A5_n M00_a5 vdrv 0 INV
+XB3M00A5 M00_a5 M00_ab5 vdrv 0 INV
+XB1M00B5 bs5_0 M00B5_n vdrv 0 INV
+XB2M00B5 M00B5_n M00_b5 vdrv 0 INV
+XB3M00B5 M00_b5 M00_bb5 vdrv 0 INV
+XB1M00A6 as6_0 M00A6_n vdrv 0 INV
+XB2M00A6 M00A6_n M00_a6 vdrv 0 INV
+XB3M00A6 M00_a6 M00_ab6 vdrv 0 INV
+XB1M00B6 bs6_0 M00B6_n vdrv 0 INV
+XB2M00B6 M00B6_n M00_b6 vdrv 0 INV
+XB3M00B6 M00_b6 M00_bb6 vdrv 0 INV
+XB1M00A7 as7_0 M00A7_n vdrv 0 INV
+XB2M00A7 M00A7_n M00_a7 vdrv 0 INV
+XB3M00A7 M00_a7 M00_ab7 vdrv 0 INV
+XB1M00B7 bs7_0 M00B7_n vdrv 0 INV
+XB2M00B7 M00B7_n M00_b7 vdrv 0 INV
+XB3M00B7 M00_b7 M00_bb7 vdrv 0 INV
+XB1M00C cs_0 M00C_n vdrv 0 INV
+XB2M00C M00C_n M00_c0 vdrv 0 INV
+XM00L M00_a0 M00_a1 M00_a2 M00_a3 M00_ab0 M00_ab1 M00_ab2 M00_ab3 M00_b0 M00_b1 M00_b2 M00_b3 M00_bb0 M00_bb1 M00_bb2 M00_bb3 M00_c0 M00_clkd M00_s0 M00_s1 M00_s2 M00_s3 M00_co0 M00_x40 vddM00 0 CLA4
+XM00G M00_x40 0 M00_cin1 vddM00 0 NOR2G
+XM00H M00_a4 M00_a5 M00_a6 M00_a7 M00_ab4 M00_ab5 M00_ab6 M00_ab7 M00_b4 M00_b5 M00_b6 M00_b7 M00_bb4 M00_bb5 M00_bb6 M00_bb7 M00_cin1 M00_clkd M00_s4 M00_s5 M00_s6 M00_s7 M00_co1 M00_x41 vddM00 0 CLA4
+XM00LD0 M00_s0 M00_sl0 vddM00 0 INV
+XM00LD1 M00_s1 M00_sl1 vddM00 0 INV
+XM00LD2 M00_s2 M00_sl2 vddM00 0 INV
+XM00LD3 M00_s3 M00_sl3 vddM00 0 INV
+XM00LD4 M00_s4 M00_sl4 vddM00 0 INV
+XM00LD5 M00_s5 M00_sl5 vddM00 0 INV
+XM00LD6 M00_s6 M00_sl6 vddM00 0 INV
+XM00LD7 M00_s7 M00_sl7 vddM00 0 INV
+XM00LDC0 M00_co0 M00_col0 vddM00 0 INV
+XM00LDC1 M00_co1 M00_col1 vddM00 0 INV
+VddM10 vddM10 0 DC 1.8
+XK1M10 cks0 M10_ckb vdrv 0 INV
+XK2M10 M10_ckb M10_ck vdrv 0 INV wp=3.6u wn=1.8u
+XK3M10 M10_ck M10_clkd vddM10 0 INV wp=14.4u wn=7.2u
+XB1M10A0 as0_0 M10A0_n vdrv 0 INV
+XB2M10A0 M10A0_n M10_a0 vdrv 0 INV
+XB3M10A0 M10_a0 M10_ab0 vdrv 0 INV
+XB1M10B0 bs0_0 M10B0_n vdrv 0 INV
+XB2M10B0 M10B0_n M10_b0 vdrv 0 INV
+XB3M10B0 M10_b0 M10_bb0 vdrv 0 INV
+XB1M10A1 as1_0 M10A1_n vdrv 0 INV
+XB2M10A1 M10A1_n M10_a1 vdrv 0 INV
+XB3M10A1 M10_a1 M10_ab1 vdrv 0 INV
+XB1M10B1 bs1_0 M10B1_n vdrv 0 INV
+XB2M10B1 M10B1_n M10_b1 vdrv 0 INV
+XB3M10B1 M10_b1 M10_bb1 vdrv 0 INV
+XB1M10A2 as2_0 M10A2_n vdrv 0 INV
+XB2M10A2 M10A2_n M10_a2 vdrv 0 INV
+XB3M10A2 M10_a2 M10_ab2 vdrv 0 INV
+XB1M10B2 bs2_0 M10B2_n vdrv 0 INV
+XB2M10B2 M10B2_n M10_b2 vdrv 0 INV
+XB3M10B2 M10_b2 M10_bb2 vdrv 0 INV
+XB1M10A3 as3_0 M10A3_n vdrv 0 INV
+XB2M10A3 M10A3_n M10_a3 vdrv 0 INV
+XB3M10A3 M10_a3 M10_ab3 vdrv 0 INV
+XB1M10B3 bs3_0 M10B3_n vdrv 0 INV
+XB2M10B3 M10B3_n M10_b3 vdrv 0 INV
+XB3M10B3 M10_b3 M10_bb3 vdrv 0 INV
+XB1M10A4 as4_0 M10A4_n vdrv 0 INV
+XB2M10A4 M10A4_n M10_a4 vdrv 0 INV
+XB3M10A4 M10_a4 M10_ab4 vdrv 0 INV
+XB1M10B4 bs4_0 M10B4_n vdrv 0 INV
+XB2M10B4 M10B4_n M10_b4 vdrv 0 INV
+XB3M10B4 M10_b4 M10_bb4 vdrv 0 INV
+XB1M10A5 as5_0 M10A5_n vdrv 0 INV
+XB2M10A5 M10A5_n M10_a5 vdrv 0 INV
+XB3M10A5 M10_a5 M10_ab5 vdrv 0 INV
+XB1M10B5 bs5_0 M10B5_n vdrv 0 INV
+XB2M10B5 M10B5_n M10_b5 vdrv 0 INV
+XB3M10B5 M10_b5 M10_bb5 vdrv 0 INV
+XB1M10A6 as6_0 M10A6_n vdrv 0 INV
+XB2M10A6 M10A6_n M10_a6 vdrv 0 INV
+XB3M10A6 M10_a6 M10_ab6 vdrv 0 INV
+XB1M10B6 bs6_0 M10B6_n vdrv 0 INV
+XB2M10B6 M10B6_n M10_b6 vdrv 0 INV
+XB3M10B6 M10_b6 M10_bb6 vdrv 0 INV
+XB1M10A7 as7_0 M10A7_n vdrv 0 INV
+XB2M10A7 M10A7_n M10_a7 vdrv 0 INV
+XB3M10A7 M10_a7 M10_ab7 vdrv 0 INV
+XB1M10B7 bs7_0 M10B7_n vdrv 0 INV
+XB2M10B7 M10B7_n M10_b7 vdrv 0 INV
+XB3M10B7 M10_b7 M10_bb7 vdrv 0 INV
+XB1M10C cs_0 M10C_n vdrv 0 INV
+XB2M10C M10C_n M10_c0 vdrv 0 INV
+XM10L M10_a0 M10_a1 M10_a2 M10_a3 M10_ab0 M10_ab1 M10_ab2 M10_ab3 M10_b0 M10_b1 M10_b2 M10_b3 M10_bb0 M10_bb1 M10_bb2 M10_bb3 M10_c0 M10_clkd M10_s0 M10_s1 M10_s2 M10_s3 M10_co0 M10_x40 vddM10 0 CLA4
+XM10G M10_x40 vddM10 M10_cin1 vddM10 0 NOR2G
+XM10H M10_a4 M10_a5 M10_a6 M10_a7 M10_ab4 M10_ab5 M10_ab6 M10_ab7 M10_b4 M10_b5 M10_b6 M10_b7 M10_bb4 M10_bb5 M10_bb6 M10_bb7 M10_cin1 M10_clkd M10_s4 M10_s5 M10_s6 M10_s7 M10_co1 M10_x41 vddM10 0 CLA4
+XM10LD0 M10_s0 M10_sl0 vddM10 0 INV
+XM10LD1 M10_s1 M10_sl1 vddM10 0 INV
+XM10LD2 M10_s2 M10_sl2 vddM10 0 INV
+XM10LD3 M10_s3 M10_sl3 vddM10 0 INV
+XM10LD4 M10_s4 M10_sl4 vddM10 0 INV
+XM10LD5 M10_s5 M10_sl5 vddM10 0 INV
+XM10LD6 M10_s6 M10_sl6 vddM10 0 INV
+XM10LD7 M10_s7 M10_sl7 vddM10 0 INV
+XM10LDC0 M10_co0 M10_col0 vddM10 0 INV
+XM10LDC1 M10_co1 M10_col1 vddM10 0 INV
+.tran 2p 1.5965e-08 0 2p
+.control
+run
+meas tran vBASE0_s0_0 FIND v(BASE0_s0) AT=1.5345e-09
+meas tran vBASE0_s1_0 FIND v(BASE0_s1) AT=1.5345e-09
+meas tran vBASE0_s2_0 FIND v(BASE0_s2) AT=1.5345e-09
+meas tran vBASE0_s3_0 FIND v(BASE0_s3) AT=1.5345e-09
+meas tran vBASE0_s4_0 FIND v(BASE0_s4) AT=1.5345e-09
+meas tran vBASE0_s5_0 FIND v(BASE0_s5) AT=1.5345e-09
+meas tran vBASE0_s6_0 FIND v(BASE0_s6) AT=1.5345e-09
+meas tran vBASE0_s7_0 FIND v(BASE0_s7) AT=1.5345e-09
+meas tran vBASE0_co0_0 FIND v(BASE0_co0) AT=1.5345e-09
+meas tran vBASE0_co1_0 FIND v(BASE0_co1) AT=1.5345e-09
+let gotBASE0_0 = 1*(vBASE0_s0_0 gt 0.9) + 2*(vBASE0_s1_0 gt 0.9) + 4*(vBASE0_s2_0 gt 0.9) + 8*(vBASE0_s3_0 gt 0.9) + 16*(vBASE0_s4_0 gt 0.9) + 32*(vBASE0_s5_0 gt 0.9) + 64*(vBASE0_s6_0 gt 0.9) + 128*(vBASE0_s7_0 gt 0.9) + 256*(vBASE0_co0_0 gt 0.9) + 512*(vBASE0_co1_0 gt 0.9)
+let okBASE0_0 = gotBASE0_0 eq 768
+meas tran vBASE0_s0_1 FIND v(BASE0_s0) AT=3.0845e-09
+meas tran vBASE0_s1_1 FIND v(BASE0_s1) AT=3.0845e-09
+meas tran vBASE0_s2_1 FIND v(BASE0_s2) AT=3.0845e-09
+meas tran vBASE0_s3_1 FIND v(BASE0_s3) AT=3.0845e-09
+meas tran vBASE0_s4_1 FIND v(BASE0_s4) AT=3.0845e-09
+meas tran vBASE0_s5_1 FIND v(BASE0_s5) AT=3.0845e-09
+meas tran vBASE0_s6_1 FIND v(BASE0_s6) AT=3.0845e-09
+meas tran vBASE0_s7_1 FIND v(BASE0_s7) AT=3.0845e-09
+meas tran vBASE0_co0_1 FIND v(BASE0_co0) AT=3.0845e-09
+meas tran vBASE0_co1_1 FIND v(BASE0_co1) AT=3.0845e-09
+let gotBASE0_1 = 1*(vBASE0_s0_1 gt 0.9) + 2*(vBASE0_s1_1 gt 0.9) + 4*(vBASE0_s2_1 gt 0.9) + 8*(vBASE0_s3_1 gt 0.9) + 16*(vBASE0_s4_1 gt 0.9) + 32*(vBASE0_s5_1 gt 0.9) + 64*(vBASE0_s6_1 gt 0.9) + 128*(vBASE0_s7_1 gt 0.9) + 256*(vBASE0_co0_1 gt 0.9) + 512*(vBASE0_co1_1 gt 0.9)
+let okBASE0_1 = gotBASE0_1 eq 0
+meas tran vBASE0_s0_2 FIND v(BASE0_s0) AT=4.6345e-09
+meas tran vBASE0_s1_2 FIND v(BASE0_s1) AT=4.6345e-09
+meas tran vBASE0_s2_2 FIND v(BASE0_s2) AT=4.6345e-09
+meas tran vBASE0_s3_2 FIND v(BASE0_s3) AT=4.6345e-09
+meas tran vBASE0_s4_2 FIND v(BASE0_s4) AT=4.6345e-09
+meas tran vBASE0_s5_2 FIND v(BASE0_s5) AT=4.6345e-09
+meas tran vBASE0_s6_2 FIND v(BASE0_s6) AT=4.6345e-09
+meas tran vBASE0_s7_2 FIND v(BASE0_s7) AT=4.6345e-09
+meas tran vBASE0_co0_2 FIND v(BASE0_co0) AT=4.6345e-09
+meas tran vBASE0_co1_2 FIND v(BASE0_co1) AT=4.6345e-09
+let gotBASE0_2 = 1*(vBASE0_s0_2 gt 0.9) + 2*(vBASE0_s1_2 gt 0.9) + 4*(vBASE0_s2_2 gt 0.9) + 8*(vBASE0_s3_2 gt 0.9) + 16*(vBASE0_s4_2 gt 0.9) + 32*(vBASE0_s5_2 gt 0.9) + 64*(vBASE0_s6_2 gt 0.9) + 128*(vBASE0_s7_2 gt 0.9) + 256*(vBASE0_co0_2 gt 0.9) + 512*(vBASE0_co1_2 gt 0.9)
+let okBASE0_2 = gotBASE0_2 eq 352
+meas tran vBASE0_s0_3 FIND v(BASE0_s0) AT=6.1845e-09
+meas tran vBASE0_s1_3 FIND v(BASE0_s1) AT=6.1845e-09
+meas tran vBASE0_s2_3 FIND v(BASE0_s2) AT=6.1845e-09
+meas tran vBASE0_s3_3 FIND v(BASE0_s3) AT=6.1845e-09
+meas tran vBASE0_s4_3 FIND v(BASE0_s4) AT=6.1845e-09
+meas tran vBASE0_s5_3 FIND v(BASE0_s5) AT=6.1845e-09
+meas tran vBASE0_s6_3 FIND v(BASE0_s6) AT=6.1845e-09
+meas tran vBASE0_s7_3 FIND v(BASE0_s7) AT=6.1845e-09
+meas tran vBASE0_co0_3 FIND v(BASE0_co0) AT=6.1845e-09
+meas tran vBASE0_co1_3 FIND v(BASE0_co1) AT=6.1845e-09
+let gotBASE0_3 = 1*(vBASE0_s0_3 gt 0.9) + 2*(vBASE0_s1_3 gt 0.9) + 4*(vBASE0_s2_3 gt 0.9) + 8*(vBASE0_s3_3 gt 0.9) + 16*(vBASE0_s4_3 gt 0.9) + 32*(vBASE0_s5_3 gt 0.9) + 64*(vBASE0_s6_3 gt 0.9) + 128*(vBASE0_s7_3 gt 0.9) + 256*(vBASE0_co0_3 gt 0.9) + 512*(vBASE0_co1_3 gt 0.9)
+let okBASE0_3 = gotBASE0_3 eq 512
+meas tran vBASE0_s0_4 FIND v(BASE0_s0) AT=7.7345e-09
+meas tran vBASE0_s1_4 FIND v(BASE0_s1) AT=7.7345e-09
+meas tran vBASE0_s2_4 FIND v(BASE0_s2) AT=7.7345e-09
+meas tran vBASE0_s3_4 FIND v(BASE0_s3) AT=7.7345e-09
+meas tran vBASE0_s4_4 FIND v(BASE0_s4) AT=7.7345e-09
+meas tran vBASE0_s5_4 FIND v(BASE0_s5) AT=7.7345e-09
+meas tran vBASE0_s6_4 FIND v(BASE0_s6) AT=7.7345e-09
+meas tran vBASE0_s7_4 FIND v(BASE0_s7) AT=7.7345e-09
+meas tran vBASE0_co0_4 FIND v(BASE0_co0) AT=7.7345e-09
+meas tran vBASE0_co1_4 FIND v(BASE0_co1) AT=7.7345e-09
+let gotBASE0_4 = 1*(vBASE0_s0_4 gt 0.9) + 2*(vBASE0_s1_4 gt 0.9) + 4*(vBASE0_s2_4 gt 0.9) + 8*(vBASE0_s3_4 gt 0.9) + 16*(vBASE0_s4_4 gt 0.9) + 32*(vBASE0_s5_4 gt 0.9) + 64*(vBASE0_s6_4 gt 0.9) + 128*(vBASE0_s7_4 gt 0.9) + 256*(vBASE0_co0_4 gt 0.9) + 512*(vBASE0_co1_4 gt 0.9)
+let okBASE0_4 = gotBASE0_4 eq 1023
+meas tran vBASE0_s0_5 FIND v(BASE0_s0) AT=9.2845e-09
+meas tran vBASE0_s1_5 FIND v(BASE0_s1) AT=9.2845e-09
+meas tran vBASE0_s2_5 FIND v(BASE0_s2) AT=9.2845e-09
+meas tran vBASE0_s3_5 FIND v(BASE0_s3) AT=9.2845e-09
+meas tran vBASE0_s4_5 FIND v(BASE0_s4) AT=9.2845e-09
+meas tran vBASE0_s5_5 FIND v(BASE0_s5) AT=9.2845e-09
+meas tran vBASE0_s6_5 FIND v(BASE0_s6) AT=9.2845e-09
+meas tran vBASE0_s7_5 FIND v(BASE0_s7) AT=9.2845e-09
+meas tran vBASE0_co0_5 FIND v(BASE0_co0) AT=9.2845e-09
+meas tran vBASE0_co1_5 FIND v(BASE0_co1) AT=9.2845e-09
+let gotBASE0_5 = 1*(vBASE0_s0_5 gt 0.9) + 2*(vBASE0_s1_5 gt 0.9) + 4*(vBASE0_s2_5 gt 0.9) + 8*(vBASE0_s3_5 gt 0.9) + 16*(vBASE0_s4_5 gt 0.9) + 32*(vBASE0_s5_5 gt 0.9) + 64*(vBASE0_s6_5 gt 0.9) + 128*(vBASE0_s7_5 gt 0.9) + 256*(vBASE0_co0_5 gt 0.9) + 512*(vBASE0_co1_5 gt 0.9)
+let okBASE0_5 = gotBASE0_5 eq 785
+meas tran vBASE0_s0_6 FIND v(BASE0_s0) AT=1.0835e-08
+meas tran vBASE0_s1_6 FIND v(BASE0_s1) AT=1.0835e-08
+meas tran vBASE0_s2_6 FIND v(BASE0_s2) AT=1.0835e-08
+meas tran vBASE0_s3_6 FIND v(BASE0_s3) AT=1.0835e-08
+meas tran vBASE0_s4_6 FIND v(BASE0_s4) AT=1.0835e-08
+meas tran vBASE0_s5_6 FIND v(BASE0_s5) AT=1.0835e-08
+meas tran vBASE0_s6_6 FIND v(BASE0_s6) AT=1.0835e-08
+meas tran vBASE0_s7_6 FIND v(BASE0_s7) AT=1.0835e-08
+meas tran vBASE0_co0_6 FIND v(BASE0_co0) AT=1.0835e-08
+meas tran vBASE0_co1_6 FIND v(BASE0_co1) AT=1.0835e-08
+let gotBASE0_6 = 1*(vBASE0_s0_6 gt 0.9) + 2*(vBASE0_s1_6 gt 0.9) + 4*(vBASE0_s2_6 gt 0.9) + 8*(vBASE0_s3_6 gt 0.9) + 16*(vBASE0_s4_6 gt 0.9) + 32*(vBASE0_s5_6 gt 0.9) + 64*(vBASE0_s6_6 gt 0.9) + 128*(vBASE0_s7_6 gt 0.9) + 256*(vBASE0_co0_6 gt 0.9) + 512*(vBASE0_co1_6 gt 0.9)
+let okBASE0_6 = gotBASE0_6 eq 768
+meas tran vBASE0_s0_7 FIND v(BASE0_s0) AT=1.2385e-08
+meas tran vBASE0_s1_7 FIND v(BASE0_s1) AT=1.2385e-08
+meas tran vBASE0_s2_7 FIND v(BASE0_s2) AT=1.2385e-08
+meas tran vBASE0_s3_7 FIND v(BASE0_s3) AT=1.2385e-08
+meas tran vBASE0_s4_7 FIND v(BASE0_s4) AT=1.2385e-08
+meas tran vBASE0_s5_7 FIND v(BASE0_s5) AT=1.2385e-08
+meas tran vBASE0_s6_7 FIND v(BASE0_s6) AT=1.2385e-08
+meas tran vBASE0_s7_7 FIND v(BASE0_s7) AT=1.2385e-08
+meas tran vBASE0_co0_7 FIND v(BASE0_co0) AT=1.2385e-08
+meas tran vBASE0_co1_7 FIND v(BASE0_co1) AT=1.2385e-08
+let gotBASE0_7 = 1*(vBASE0_s0_7 gt 0.9) + 2*(vBASE0_s1_7 gt 0.9) + 4*(vBASE0_s2_7 gt 0.9) + 8*(vBASE0_s3_7 gt 0.9) + 16*(vBASE0_s4_7 gt 0.9) + 32*(vBASE0_s5_7 gt 0.9) + 64*(vBASE0_s6_7 gt 0.9) + 128*(vBASE0_s7_7 gt 0.9) + 256*(vBASE0_co0_7 gt 0.9) + 512*(vBASE0_co1_7 gt 0.9)
+let okBASE0_7 = gotBASE0_7 eq 255
+meas tran vBASE0_s0_8 FIND v(BASE0_s0) AT=1.3934e-08
+meas tran vBASE0_s1_8 FIND v(BASE0_s1) AT=1.3934e-08
+meas tran vBASE0_s2_8 FIND v(BASE0_s2) AT=1.3934e-08
+meas tran vBASE0_s3_8 FIND v(BASE0_s3) AT=1.3934e-08
+meas tran vBASE0_s4_8 FIND v(BASE0_s4) AT=1.3934e-08
+meas tran vBASE0_s5_8 FIND v(BASE0_s5) AT=1.3934e-08
+meas tran vBASE0_s6_8 FIND v(BASE0_s6) AT=1.3934e-08
+meas tran vBASE0_s7_8 FIND v(BASE0_s7) AT=1.3934e-08
+meas tran vBASE0_co0_8 FIND v(BASE0_co0) AT=1.3934e-08
+meas tran vBASE0_co1_8 FIND v(BASE0_co1) AT=1.3934e-08
+let gotBASE0_8 = 1*(vBASE0_s0_8 gt 0.9) + 2*(vBASE0_s1_8 gt 0.9) + 4*(vBASE0_s2_8 gt 0.9) + 8*(vBASE0_s3_8 gt 0.9) + 16*(vBASE0_s4_8 gt 0.9) + 32*(vBASE0_s5_8 gt 0.9) + 64*(vBASE0_s6_8 gt 0.9) + 128*(vBASE0_s7_8 gt 0.9) + 256*(vBASE0_co0_8 gt 0.9) + 512*(vBASE0_co1_8 gt 0.9)
+let okBASE0_8 = gotBASE0_8 eq 768
+meas tran vBASE0_s0_9 FIND v(BASE0_s0) AT=1.5485e-08
+meas tran vBASE0_s1_9 FIND v(BASE0_s1) AT=1.5485e-08
+meas tran vBASE0_s2_9 FIND v(BASE0_s2) AT=1.5485e-08
+meas tran vBASE0_s3_9 FIND v(BASE0_s3) AT=1.5485e-08
+meas tran vBASE0_s4_9 FIND v(BASE0_s4) AT=1.5485e-08
+meas tran vBASE0_s5_9 FIND v(BASE0_s5) AT=1.5485e-08
+meas tran vBASE0_s6_9 FIND v(BASE0_s6) AT=1.5485e-08
+meas tran vBASE0_s7_9 FIND v(BASE0_s7) AT=1.5485e-08
+meas tran vBASE0_co0_9 FIND v(BASE0_co0) AT=1.5485e-08
+meas tran vBASE0_co1_9 FIND v(BASE0_co1) AT=1.5485e-08
+let gotBASE0_9 = 1*(vBASE0_s0_9 gt 0.9) + 2*(vBASE0_s1_9 gt 0.9) + 4*(vBASE0_s2_9 gt 0.9) + 8*(vBASE0_s3_9 gt 0.9) + 16*(vBASE0_s4_9 gt 0.9) + 32*(vBASE0_s5_9 gt 0.9) + 64*(vBASE0_s6_9 gt 0.9) + 128*(vBASE0_s7_9 gt 0.9) + 256*(vBASE0_co0_9 gt 0.9) + 512*(vBASE0_co1_9 gt 0.9)
+let okBASE0_9 = gotBASE0_9 eq 0
+let npassBASE0 = okBASE0_0 + okBASE0_1 + okBASE0_2 + okBASE0_3 + okBASE0_4 + okBASE0_5 + okBASE0_6 + okBASE0_7 + okBASE0_8 + okBASE0_9
+meas tran iavg_BASE0 AVG i(vddBASE0) FROM=0 TO=1.5500e-08
+let p_BASE0 = -1.8*iavg_BASE0
+meas tran vM00_s0_0 FIND v(M00_s0) AT=1.5345e-09
+meas tran vM00_s1_0 FIND v(M00_s1) AT=1.5345e-09
+meas tran vM00_s2_0 FIND v(M00_s2) AT=1.5345e-09
+meas tran vM00_s3_0 FIND v(M00_s3) AT=1.5345e-09
+meas tran vM00_s4_0 FIND v(M00_s4) AT=1.5345e-09
+meas tran vM00_s5_0 FIND v(M00_s5) AT=1.5345e-09
+meas tran vM00_s6_0 FIND v(M00_s6) AT=1.5345e-09
+meas tran vM00_s7_0 FIND v(M00_s7) AT=1.5345e-09
+meas tran vM00_co0_0 FIND v(M00_co0) AT=1.5345e-09
+meas tran vM00_co1_0 FIND v(M00_co1) AT=1.5345e-09
+let gotM00_0 = 1*(vM00_s0_0 gt 0.9) + 2*(vM00_s1_0 gt 0.9) + 4*(vM00_s2_0 gt 0.9) + 8*(vM00_s3_0 gt 0.9) + 16*(vM00_s4_0 gt 0.9) + 32*(vM00_s5_0 gt 0.9) + 64*(vM00_s6_0 gt 0.9) + 128*(vM00_s7_0 gt 0.9) + 256*(vM00_co0_0 gt 0.9) + 512*(vM00_co1_0 gt 0.9)
+let okM00_0 = gotM00_0 eq 768
+meas tran vM00_s0_1 FIND v(M00_s0) AT=3.0845e-09
+meas tran vM00_s1_1 FIND v(M00_s1) AT=3.0845e-09
+meas tran vM00_s2_1 FIND v(M00_s2) AT=3.0845e-09
+meas tran vM00_s3_1 FIND v(M00_s3) AT=3.0845e-09
+meas tran vM00_s4_1 FIND v(M00_s4) AT=3.0845e-09
+meas tran vM00_s5_1 FIND v(M00_s5) AT=3.0845e-09
+meas tran vM00_s6_1 FIND v(M00_s6) AT=3.0845e-09
+meas tran vM00_s7_1 FIND v(M00_s7) AT=3.0845e-09
+meas tran vM00_co0_1 FIND v(M00_co0) AT=3.0845e-09
+meas tran vM00_co1_1 FIND v(M00_co1) AT=3.0845e-09
+let gotM00_1 = 1*(vM00_s0_1 gt 0.9) + 2*(vM00_s1_1 gt 0.9) + 4*(vM00_s2_1 gt 0.9) + 8*(vM00_s3_1 gt 0.9) + 16*(vM00_s4_1 gt 0.9) + 32*(vM00_s5_1 gt 0.9) + 64*(vM00_s6_1 gt 0.9) + 128*(vM00_s7_1 gt 0.9) + 256*(vM00_co0_1 gt 0.9) + 512*(vM00_co1_1 gt 0.9)
+let okM00_1 = gotM00_1 eq 0
+meas tran vM00_s0_2 FIND v(M00_s0) AT=4.6345e-09
+meas tran vM00_s1_2 FIND v(M00_s1) AT=4.6345e-09
+meas tran vM00_s2_2 FIND v(M00_s2) AT=4.6345e-09
+meas tran vM00_s3_2 FIND v(M00_s3) AT=4.6345e-09
+meas tran vM00_s4_2 FIND v(M00_s4) AT=4.6345e-09
+meas tran vM00_s5_2 FIND v(M00_s5) AT=4.6345e-09
+meas tran vM00_s6_2 FIND v(M00_s6) AT=4.6345e-09
+meas tran vM00_s7_2 FIND v(M00_s7) AT=4.6345e-09
+meas tran vM00_co0_2 FIND v(M00_co0) AT=4.6345e-09
+meas tran vM00_co1_2 FIND v(M00_co1) AT=4.6345e-09
+let gotM00_2 = 1*(vM00_s0_2 gt 0.9) + 2*(vM00_s1_2 gt 0.9) + 4*(vM00_s2_2 gt 0.9) + 8*(vM00_s3_2 gt 0.9) + 16*(vM00_s4_2 gt 0.9) + 32*(vM00_s5_2 gt 0.9) + 64*(vM00_s6_2 gt 0.9) + 128*(vM00_s7_2 gt 0.9) + 256*(vM00_co0_2 gt 0.9) + 512*(vM00_co1_2 gt 0.9)
+let okM00_2 = gotM00_2 eq 352
+meas tran vM00_s0_3 FIND v(M00_s0) AT=6.1845e-09
+meas tran vM00_s1_3 FIND v(M00_s1) AT=6.1845e-09
+meas tran vM00_s2_3 FIND v(M00_s2) AT=6.1845e-09
+meas tran vM00_s3_3 FIND v(M00_s3) AT=6.1845e-09
+meas tran vM00_s4_3 FIND v(M00_s4) AT=6.1845e-09
+meas tran vM00_s5_3 FIND v(M00_s5) AT=6.1845e-09
+meas tran vM00_s6_3 FIND v(M00_s6) AT=6.1845e-09
+meas tran vM00_s7_3 FIND v(M00_s7) AT=6.1845e-09
+meas tran vM00_co0_3 FIND v(M00_co0) AT=6.1845e-09
+meas tran vM00_co1_3 FIND v(M00_co1) AT=6.1845e-09
+let gotM00_3 = 1*(vM00_s0_3 gt 0.9) + 2*(vM00_s1_3 gt 0.9) + 4*(vM00_s2_3 gt 0.9) + 8*(vM00_s3_3 gt 0.9) + 16*(vM00_s4_3 gt 0.9) + 32*(vM00_s5_3 gt 0.9) + 64*(vM00_s6_3 gt 0.9) + 128*(vM00_s7_3 gt 0.9) + 256*(vM00_co0_3 gt 0.9) + 512*(vM00_co1_3 gt 0.9)
+let okM00_3 = gotM00_3 eq 512
+meas tran vM00_s0_4 FIND v(M00_s0) AT=7.7345e-09
+meas tran vM00_s1_4 FIND v(M00_s1) AT=7.7345e-09
+meas tran vM00_s2_4 FIND v(M00_s2) AT=7.7345e-09
+meas tran vM00_s3_4 FIND v(M00_s3) AT=7.7345e-09
+meas tran vM00_s4_4 FIND v(M00_s4) AT=7.7345e-09
+meas tran vM00_s5_4 FIND v(M00_s5) AT=7.7345e-09
+meas tran vM00_s6_4 FIND v(M00_s6) AT=7.7345e-09
+meas tran vM00_s7_4 FIND v(M00_s7) AT=7.7345e-09
+meas tran vM00_co0_4 FIND v(M00_co0) AT=7.7345e-09
+meas tran vM00_co1_4 FIND v(M00_co1) AT=7.7345e-09
+let gotM00_4 = 1*(vM00_s0_4 gt 0.9) + 2*(vM00_s1_4 gt 0.9) + 4*(vM00_s2_4 gt 0.9) + 8*(vM00_s3_4 gt 0.9) + 16*(vM00_s4_4 gt 0.9) + 32*(vM00_s5_4 gt 0.9) + 64*(vM00_s6_4 gt 0.9) + 128*(vM00_s7_4 gt 0.9) + 256*(vM00_co0_4 gt 0.9) + 512*(vM00_co1_4 gt 0.9)
+let okM00_4 = gotM00_4 eq 1023
+meas tran vM00_s0_5 FIND v(M00_s0) AT=9.2845e-09
+meas tran vM00_s1_5 FIND v(M00_s1) AT=9.2845e-09
+meas tran vM00_s2_5 FIND v(M00_s2) AT=9.2845e-09
+meas tran vM00_s3_5 FIND v(M00_s3) AT=9.2845e-09
+meas tran vM00_s4_5 FIND v(M00_s4) AT=9.2845e-09
+meas tran vM00_s5_5 FIND v(M00_s5) AT=9.2845e-09
+meas tran vM00_s6_5 FIND v(M00_s6) AT=9.2845e-09
+meas tran vM00_s7_5 FIND v(M00_s7) AT=9.2845e-09
+meas tran vM00_co0_5 FIND v(M00_co0) AT=9.2845e-09
+meas tran vM00_co1_5 FIND v(M00_co1) AT=9.2845e-09
+let gotM00_5 = 1*(vM00_s0_5 gt 0.9) + 2*(vM00_s1_5 gt 0.9) + 4*(vM00_s2_5 gt 0.9) + 8*(vM00_s3_5 gt 0.9) + 16*(vM00_s4_5 gt 0.9) + 32*(vM00_s5_5 gt 0.9) + 64*(vM00_s6_5 gt 0.9) + 128*(vM00_s7_5 gt 0.9) + 256*(vM00_co0_5 gt 0.9) + 512*(vM00_co1_5 gt 0.9)
+let okM00_5 = gotM00_5 eq 785
+meas tran vM00_s0_6 FIND v(M00_s0) AT=1.0835e-08
+meas tran vM00_s1_6 FIND v(M00_s1) AT=1.0835e-08
+meas tran vM00_s2_6 FIND v(M00_s2) AT=1.0835e-08
+meas tran vM00_s3_6 FIND v(M00_s3) AT=1.0835e-08
+meas tran vM00_s4_6 FIND v(M00_s4) AT=1.0835e-08
+meas tran vM00_s5_6 FIND v(M00_s5) AT=1.0835e-08
+meas tran vM00_s6_6 FIND v(M00_s6) AT=1.0835e-08
+meas tran vM00_s7_6 FIND v(M00_s7) AT=1.0835e-08
+meas tran vM00_co0_6 FIND v(M00_co0) AT=1.0835e-08
+meas tran vM00_co1_6 FIND v(M00_co1) AT=1.0835e-08
+let gotM00_6 = 1*(vM00_s0_6 gt 0.9) + 2*(vM00_s1_6 gt 0.9) + 4*(vM00_s2_6 gt 0.9) + 8*(vM00_s3_6 gt 0.9) + 16*(vM00_s4_6 gt 0.9) + 32*(vM00_s5_6 gt 0.9) + 64*(vM00_s6_6 gt 0.9) + 128*(vM00_s7_6 gt 0.9) + 256*(vM00_co0_6 gt 0.9) + 512*(vM00_co1_6 gt 0.9)
+let okM00_6 = gotM00_6 eq 768
+meas tran vM00_s0_7 FIND v(M00_s0) AT=1.2385e-08
+meas tran vM00_s1_7 FIND v(M00_s1) AT=1.2385e-08
+meas tran vM00_s2_7 FIND v(M00_s2) AT=1.2385e-08
+meas tran vM00_s3_7 FIND v(M00_s3) AT=1.2385e-08
+meas tran vM00_s4_7 FIND v(M00_s4) AT=1.2385e-08
+meas tran vM00_s5_7 FIND v(M00_s5) AT=1.2385e-08
+meas tran vM00_s6_7 FIND v(M00_s6) AT=1.2385e-08
+meas tran vM00_s7_7 FIND v(M00_s7) AT=1.2385e-08
+meas tran vM00_co0_7 FIND v(M00_co0) AT=1.2385e-08
+meas tran vM00_co1_7 FIND v(M00_co1) AT=1.2385e-08
+let gotM00_7 = 1*(vM00_s0_7 gt 0.9) + 2*(vM00_s1_7 gt 0.9) + 4*(vM00_s2_7 gt 0.9) + 8*(vM00_s3_7 gt 0.9) + 16*(vM00_s4_7 gt 0.9) + 32*(vM00_s5_7 gt 0.9) + 64*(vM00_s6_7 gt 0.9) + 128*(vM00_s7_7 gt 0.9) + 256*(vM00_co0_7 gt 0.9) + 512*(vM00_co1_7 gt 0.9)
+let okM00_7 = gotM00_7 eq 255
+meas tran vM00_s0_8 FIND v(M00_s0) AT=1.3934e-08
+meas tran vM00_s1_8 FIND v(M00_s1) AT=1.3934e-08
+meas tran vM00_s2_8 FIND v(M00_s2) AT=1.3934e-08
+meas tran vM00_s3_8 FIND v(M00_s3) AT=1.3934e-08
+meas tran vM00_s4_8 FIND v(M00_s4) AT=1.3934e-08
+meas tran vM00_s5_8 FIND v(M00_s5) AT=1.3934e-08
+meas tran vM00_s6_8 FIND v(M00_s6) AT=1.3934e-08
+meas tran vM00_s7_8 FIND v(M00_s7) AT=1.3934e-08
+meas tran vM00_co0_8 FIND v(M00_co0) AT=1.3934e-08
+meas tran vM00_co1_8 FIND v(M00_co1) AT=1.3934e-08
+let gotM00_8 = 1*(vM00_s0_8 gt 0.9) + 2*(vM00_s1_8 gt 0.9) + 4*(vM00_s2_8 gt 0.9) + 8*(vM00_s3_8 gt 0.9) + 16*(vM00_s4_8 gt 0.9) + 32*(vM00_s5_8 gt 0.9) + 64*(vM00_s6_8 gt 0.9) + 128*(vM00_s7_8 gt 0.9) + 256*(vM00_co0_8 gt 0.9) + 512*(vM00_co1_8 gt 0.9)
+let okM00_8 = gotM00_8 eq 768
+meas tran vM00_s0_9 FIND v(M00_s0) AT=1.5485e-08
+meas tran vM00_s1_9 FIND v(M00_s1) AT=1.5485e-08
+meas tran vM00_s2_9 FIND v(M00_s2) AT=1.5485e-08
+meas tran vM00_s3_9 FIND v(M00_s3) AT=1.5485e-08
+meas tran vM00_s4_9 FIND v(M00_s4) AT=1.5485e-08
+meas tran vM00_s5_9 FIND v(M00_s5) AT=1.5485e-08
+meas tran vM00_s6_9 FIND v(M00_s6) AT=1.5485e-08
+meas tran vM00_s7_9 FIND v(M00_s7) AT=1.5485e-08
+meas tran vM00_co0_9 FIND v(M00_co0) AT=1.5485e-08
+meas tran vM00_co1_9 FIND v(M00_co1) AT=1.5485e-08
+let gotM00_9 = 1*(vM00_s0_9 gt 0.9) + 2*(vM00_s1_9 gt 0.9) + 4*(vM00_s2_9 gt 0.9) + 8*(vM00_s3_9 gt 0.9) + 16*(vM00_s4_9 gt 0.9) + 32*(vM00_s5_9 gt 0.9) + 64*(vM00_s6_9 gt 0.9) + 128*(vM00_s7_9 gt 0.9) + 256*(vM00_co0_9 gt 0.9) + 512*(vM00_co1_9 gt 0.9)
+let okM00_9 = gotM00_9 eq 0
+let npassM00 = okM00_0 + okM00_1 + okM00_2 + okM00_3 + okM00_4 + okM00_5 + okM00_6 + okM00_7 + okM00_8 + okM00_9
+meas tran iavg_M00 AVG i(vddM00) FROM=0 TO=1.5500e-08
+let p_M00 = -1.8*iavg_M00
+meas tran vM10_s0_0 FIND v(M10_s0) AT=1.5345e-09
+meas tran vM10_s1_0 FIND v(M10_s1) AT=1.5345e-09
+meas tran vM10_s2_0 FIND v(M10_s2) AT=1.5345e-09
+meas tran vM10_s3_0 FIND v(M10_s3) AT=1.5345e-09
+meas tran vM10_s4_0 FIND v(M10_s4) AT=1.5345e-09
+meas tran vM10_s5_0 FIND v(M10_s5) AT=1.5345e-09
+meas tran vM10_s6_0 FIND v(M10_s6) AT=1.5345e-09
+meas tran vM10_s7_0 FIND v(M10_s7) AT=1.5345e-09
+meas tran vM10_co0_0 FIND v(M10_co0) AT=1.5345e-09
+meas tran vM10_co1_0 FIND v(M10_co1) AT=1.5345e-09
+let gotM10_0 = 1*(vM10_s0_0 gt 0.9) + 2*(vM10_s1_0 gt 0.9) + 4*(vM10_s2_0 gt 0.9) + 8*(vM10_s3_0 gt 0.9) + 16*(vM10_s4_0 gt 0.9) + 32*(vM10_s5_0 gt 0.9) + 64*(vM10_s6_0 gt 0.9) + 128*(vM10_s7_0 gt 0.9) + 256*(vM10_co0_0 gt 0.9) + 512*(vM10_co1_0 gt 0.9)
+let okM10_0 = gotM10_0 eq 496
+meas tran vM10_s0_1 FIND v(M10_s0) AT=3.0845e-09
+meas tran vM10_s1_1 FIND v(M10_s1) AT=3.0845e-09
+meas tran vM10_s2_1 FIND v(M10_s2) AT=3.0845e-09
+meas tran vM10_s3_1 FIND v(M10_s3) AT=3.0845e-09
+meas tran vM10_s4_1 FIND v(M10_s4) AT=3.0845e-09
+meas tran vM10_s5_1 FIND v(M10_s5) AT=3.0845e-09
+meas tran vM10_s6_1 FIND v(M10_s6) AT=3.0845e-09
+meas tran vM10_s7_1 FIND v(M10_s7) AT=3.0845e-09
+meas tran vM10_co0_1 FIND v(M10_co0) AT=3.0845e-09
+meas tran vM10_co1_1 FIND v(M10_co1) AT=3.0845e-09
+let gotM10_1 = 1*(vM10_s0_1 gt 0.9) + 2*(vM10_s1_1 gt 0.9) + 4*(vM10_s2_1 gt 0.9) + 8*(vM10_s3_1 gt 0.9) + 16*(vM10_s4_1 gt 0.9) + 32*(vM10_s5_1 gt 0.9) + 64*(vM10_s6_1 gt 0.9) + 128*(vM10_s7_1 gt 0.9) + 256*(vM10_co0_1 gt 0.9) + 512*(vM10_co1_1 gt 0.9)
+let okM10_1 = gotM10_1 eq 0
+meas tran vM10_s0_2 FIND v(M10_s0) AT=4.6345e-09
+meas tran vM10_s1_2 FIND v(M10_s1) AT=4.6345e-09
+meas tran vM10_s2_2 FIND v(M10_s2) AT=4.6345e-09
+meas tran vM10_s3_2 FIND v(M10_s3) AT=4.6345e-09
+meas tran vM10_s4_2 FIND v(M10_s4) AT=4.6345e-09
+meas tran vM10_s5_2 FIND v(M10_s5) AT=4.6345e-09
+meas tran vM10_s6_2 FIND v(M10_s6) AT=4.6345e-09
+meas tran vM10_s7_2 FIND v(M10_s7) AT=4.6345e-09
+meas tran vM10_co0_2 FIND v(M10_co0) AT=4.6345e-09
+meas tran vM10_co1_2 FIND v(M10_co1) AT=4.6345e-09
+let gotM10_2 = 1*(vM10_s0_2 gt 0.9) + 2*(vM10_s1_2 gt 0.9) + 4*(vM10_s2_2 gt 0.9) + 8*(vM10_s3_2 gt 0.9) + 16*(vM10_s4_2 gt 0.9) + 32*(vM10_s5_2 gt 0.9) + 64*(vM10_s6_2 gt 0.9) + 128*(vM10_s7_2 gt 0.9) + 256*(vM10_co0_2 gt 0.9) + 512*(vM10_co1_2 gt 0.9)
+let okM10_2 = gotM10_2 eq 336
+meas tran vM10_s0_3 FIND v(M10_s0) AT=6.1845e-09
+meas tran vM10_s1_3 FIND v(M10_s1) AT=6.1845e-09
+meas tran vM10_s2_3 FIND v(M10_s2) AT=6.1845e-09
+meas tran vM10_s3_3 FIND v(M10_s3) AT=6.1845e-09
+meas tran vM10_s4_3 FIND v(M10_s4) AT=6.1845e-09
+meas tran vM10_s5_3 FIND v(M10_s5) AT=6.1845e-09
+meas tran vM10_s6_3 FIND v(M10_s6) AT=6.1845e-09
+meas tran vM10_s7_3 FIND v(M10_s7) AT=6.1845e-09
+meas tran vM10_co0_3 FIND v(M10_co0) AT=6.1845e-09
+meas tran vM10_co1_3 FIND v(M10_co1) AT=6.1845e-09
+let gotM10_3 = 1*(vM10_s0_3 gt 0.9) + 2*(vM10_s1_3 gt 0.9) + 4*(vM10_s2_3 gt 0.9) + 8*(vM10_s3_3 gt 0.9) + 16*(vM10_s4_3 gt 0.9) + 32*(vM10_s5_3 gt 0.9) + 64*(vM10_s6_3 gt 0.9) + 128*(vM10_s7_3 gt 0.9) + 256*(vM10_co0_3 gt 0.9) + 512*(vM10_co1_3 gt 0.9)
+let okM10_3 = gotM10_3 eq 512
+meas tran vM10_s0_4 FIND v(M10_s0) AT=7.7345e-09
+meas tran vM10_s1_4 FIND v(M10_s1) AT=7.7345e-09
+meas tran vM10_s2_4 FIND v(M10_s2) AT=7.7345e-09
+meas tran vM10_s3_4 FIND v(M10_s3) AT=7.7345e-09
+meas tran vM10_s4_4 FIND v(M10_s4) AT=7.7345e-09
+meas tran vM10_s5_4 FIND v(M10_s5) AT=7.7345e-09
+meas tran vM10_s6_4 FIND v(M10_s6) AT=7.7345e-09
+meas tran vM10_s7_4 FIND v(M10_s7) AT=7.7345e-09
+meas tran vM10_co0_4 FIND v(M10_co0) AT=7.7345e-09
+meas tran vM10_co1_4 FIND v(M10_co1) AT=7.7345e-09
+let gotM10_4 = 1*(vM10_s0_4 gt 0.9) + 2*(vM10_s1_4 gt 0.9) + 4*(vM10_s2_4 gt 0.9) + 8*(vM10_s3_4 gt 0.9) + 16*(vM10_s4_4 gt 0.9) + 32*(vM10_s5_4 gt 0.9) + 64*(vM10_s6_4 gt 0.9) + 128*(vM10_s7_4 gt 0.9) + 256*(vM10_co0_4 gt 0.9) + 512*(vM10_co1_4 gt 0.9)
+let okM10_4 = gotM10_4 eq 1007
+meas tran vM10_s0_5 FIND v(M10_s0) AT=9.2845e-09
+meas tran vM10_s1_5 FIND v(M10_s1) AT=9.2845e-09
+meas tran vM10_s2_5 FIND v(M10_s2) AT=9.2845e-09
+meas tran vM10_s3_5 FIND v(M10_s3) AT=9.2845e-09
+meas tran vM10_s4_5 FIND v(M10_s4) AT=9.2845e-09
+meas tran vM10_s5_5 FIND v(M10_s5) AT=9.2845e-09
+meas tran vM10_s6_5 FIND v(M10_s6) AT=9.2845e-09
+meas tran vM10_s7_5 FIND v(M10_s7) AT=9.2845e-09
+meas tran vM10_co0_5 FIND v(M10_co0) AT=9.2845e-09
+meas tran vM10_co1_5 FIND v(M10_co1) AT=9.2845e-09
+let gotM10_5 = 1*(vM10_s0_5 gt 0.9) + 2*(vM10_s1_5 gt 0.9) + 4*(vM10_s2_5 gt 0.9) + 8*(vM10_s3_5 gt 0.9) + 16*(vM10_s4_5 gt 0.9) + 32*(vM10_s5_5 gt 0.9) + 64*(vM10_s6_5 gt 0.9) + 128*(vM10_s7_5 gt 0.9) + 256*(vM10_co0_5 gt 0.9) + 512*(vM10_co1_5 gt 0.9)
+let okM10_5 = gotM10_5 eq 769
+meas tran vM10_s0_6 FIND v(M10_s0) AT=1.0835e-08
+meas tran vM10_s1_6 FIND v(M10_s1) AT=1.0835e-08
+meas tran vM10_s2_6 FIND v(M10_s2) AT=1.0835e-08
+meas tran vM10_s3_6 FIND v(M10_s3) AT=1.0835e-08
+meas tran vM10_s4_6 FIND v(M10_s4) AT=1.0835e-08
+meas tran vM10_s5_6 FIND v(M10_s5) AT=1.0835e-08
+meas tran vM10_s6_6 FIND v(M10_s6) AT=1.0835e-08
+meas tran vM10_s7_6 FIND v(M10_s7) AT=1.0835e-08
+meas tran vM10_co0_6 FIND v(M10_co0) AT=1.0835e-08
+meas tran vM10_co1_6 FIND v(M10_co1) AT=1.0835e-08
+let gotM10_6 = 1*(vM10_s0_6 gt 0.9) + 2*(vM10_s1_6 gt 0.9) + 4*(vM10_s2_6 gt 0.9) + 8*(vM10_s3_6 gt 0.9) + 16*(vM10_s4_6 gt 0.9) + 32*(vM10_s5_6 gt 0.9) + 64*(vM10_s6_6 gt 0.9) + 128*(vM10_s7_6 gt 0.9) + 256*(vM10_co0_6 gt 0.9) + 512*(vM10_co1_6 gt 0.9)
+let okM10_6 = gotM10_6 eq 496
+meas tran vM10_s0_7 FIND v(M10_s0) AT=1.2385e-08
+meas tran vM10_s1_7 FIND v(M10_s1) AT=1.2385e-08
+meas tran vM10_s2_7 FIND v(M10_s2) AT=1.2385e-08
+meas tran vM10_s3_7 FIND v(M10_s3) AT=1.2385e-08
+meas tran vM10_s4_7 FIND v(M10_s4) AT=1.2385e-08
+meas tran vM10_s5_7 FIND v(M10_s5) AT=1.2385e-08
+meas tran vM10_s6_7 FIND v(M10_s6) AT=1.2385e-08
+meas tran vM10_s7_7 FIND v(M10_s7) AT=1.2385e-08
+meas tran vM10_co0_7 FIND v(M10_co0) AT=1.2385e-08
+meas tran vM10_co1_7 FIND v(M10_co1) AT=1.2385e-08
+let gotM10_7 = 1*(vM10_s0_7 gt 0.9) + 2*(vM10_s1_7 gt 0.9) + 4*(vM10_s2_7 gt 0.9) + 8*(vM10_s3_7 gt 0.9) + 16*(vM10_s4_7 gt 0.9) + 32*(vM10_s5_7 gt 0.9) + 64*(vM10_s6_7 gt 0.9) + 128*(vM10_s7_7 gt 0.9) + 256*(vM10_co0_7 gt 0.9) + 512*(vM10_co1_7 gt 0.9)
+let okM10_7 = gotM10_7 eq 255
+meas tran vM10_s0_8 FIND v(M10_s0) AT=1.3934e-08
+meas tran vM10_s1_8 FIND v(M10_s1) AT=1.3934e-08
+meas tran vM10_s2_8 FIND v(M10_s2) AT=1.3934e-08
+meas tran vM10_s3_8 FIND v(M10_s3) AT=1.3934e-08
+meas tran vM10_s4_8 FIND v(M10_s4) AT=1.3934e-08
+meas tran vM10_s5_8 FIND v(M10_s5) AT=1.3934e-08
+meas tran vM10_s6_8 FIND v(M10_s6) AT=1.3934e-08
+meas tran vM10_s7_8 FIND v(M10_s7) AT=1.3934e-08
+meas tran vM10_co0_8 FIND v(M10_co0) AT=1.3934e-08
+meas tran vM10_co1_8 FIND v(M10_co1) AT=1.3934e-08
+let gotM10_8 = 1*(vM10_s0_8 gt 0.9) + 2*(vM10_s1_8 gt 0.9) + 4*(vM10_s2_8 gt 0.9) + 8*(vM10_s3_8 gt 0.9) + 16*(vM10_s4_8 gt 0.9) + 32*(vM10_s5_8 gt 0.9) + 64*(vM10_s6_8 gt 0.9) + 128*(vM10_s7_8 gt 0.9) + 256*(vM10_co0_8 gt 0.9) + 512*(vM10_co1_8 gt 0.9)
+let okM10_8 = gotM10_8 eq 496
+meas tran vM10_s0_9 FIND v(M10_s0) AT=1.5485e-08
+meas tran vM10_s1_9 FIND v(M10_s1) AT=1.5485e-08
+meas tran vM10_s2_9 FIND v(M10_s2) AT=1.5485e-08
+meas tran vM10_s3_9 FIND v(M10_s3) AT=1.5485e-08
+meas tran vM10_s4_9 FIND v(M10_s4) AT=1.5485e-08
+meas tran vM10_s5_9 FIND v(M10_s5) AT=1.5485e-08
+meas tran vM10_s6_9 FIND v(M10_s6) AT=1.5485e-08
+meas tran vM10_s7_9 FIND v(M10_s7) AT=1.5485e-08
+meas tran vM10_co0_9 FIND v(M10_co0) AT=1.5485e-08
+meas tran vM10_co1_9 FIND v(M10_co1) AT=1.5485e-08
+let gotM10_9 = 1*(vM10_s0_9 gt 0.9) + 2*(vM10_s1_9 gt 0.9) + 4*(vM10_s2_9 gt 0.9) + 8*(vM10_s3_9 gt 0.9) + 16*(vM10_s4_9 gt 0.9) + 32*(vM10_s5_9 gt 0.9) + 64*(vM10_s6_9 gt 0.9) + 128*(vM10_s7_9 gt 0.9) + 256*(vM10_co0_9 gt 0.9) + 512*(vM10_co1_9 gt 0.9)
+let okM10_9 = gotM10_9 eq 0
+let npassM10 = okM10_0 + okM10_1 + okM10_2 + okM10_3 + okM10_4 + okM10_5 + okM10_6 + okM10_7 + okM10_8 + okM10_9
+meas tran iavg_M10 AVG i(vddM10) FROM=0 TO=1.5500e-08
+let p_M10 = -1.8*iavg_M10
+let pen_pct0 = (p_M00 - p_BASE0)/p_BASE0*100
+print npassBASE0 p_BASE0 npassM00 p_M00 npassM10 p_M10 pen_pct0
+set curplottitle="Aditya-Narayan-Gaur-2025102104-PartII-Q4b-SIMD8-power-T1.55ns-duty0.4"
+plot v(BASE0_ck)+6 v(BASE0_s7)+4 v(M00_s7)+2 v(M10_s7)
+.endc
+.end

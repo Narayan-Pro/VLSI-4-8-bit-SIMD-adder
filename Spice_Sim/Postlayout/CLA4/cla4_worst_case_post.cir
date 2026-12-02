@@ -1,0 +1,38 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../cells_post.lib
+.include ../../../Layout/netlists/CLA4_TOP.spice
+
+Vdd vdd 0 DC 1.8
+Vah ahi 0 DC 1.8
+Val alo 0 DC 0
+Vck cks 0 PWL(0 0 1n 0 1.05n 1.8 4n 1.8 4.05n 0 6n 0 6.05n 1.8)
+XCB1 cks ckn vdd 0 INV
+XCB2 ckn clkd vdd 0 INV wp=14.4u wn=7.2u
+Vc0 cs 0 PWL(0 0 2n 0 2.05n 1.8 4.5n 1.8 4.55n 0 7n 0 7.05n 1.8)
+XB1C0 cs C0_n vdd 0 INV
+XB2C0 C0_n c0 vdd 0 INV
+
+XCORE vdd 0 ahi ahi ahi ahi alo alo alo alo alo alo alo alo ahi ahi ahi ahi c0 clkd s0 s1 s2 s3 c4 x4 CLA4_TOP
+XLS0 s0 sl0 vdd 0 INV
+XLS1 s1 sl1 vdd 0 INV
+XLS2 s2 sl2 vdd 0 INV
+XLS3 s3 sl3 vdd 0 INV
+XLC4 c4 c4l vdd 0 INV
+
+.tran 1p 9n
+.control
+run
+meas tran tphl_s0 TRIG v(c0) VAL=0.9 RISE=1 TARG v(s0) VAL=0.9 FALL=1
+meas tran tphl_s1 TRIG v(c0) VAL=0.9 RISE=1 TARG v(s1) VAL=0.9 FALL=1
+meas tran tphl_s2 TRIG v(c0) VAL=0.9 RISE=1 TARG v(s2) VAL=0.9 FALL=1
+meas tran tphl_s3 TRIG v(c0) VAL=0.9 RISE=1 TARG v(s3) VAL=0.9 FALL=1
+meas tran tplh_c4 TRIG v(c0) VAL=0.9 RISE=1 TARG v(c4) VAL=0.9 RISE=1
+let tpd_max = max(tphl_s0, max(tphl_s1, max(tphl_s2, max(tphl_s3, tplh_c4))))
+print tphl_s0 tphl_s1 tphl_s2 tphl_s3 tplh_c4 tpd_max
+print tphl_s0 tphl_s1 tphl_s2 tphl_s3 tplh_c4 tpd_max > cla4_worst_case_post_results.txt
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q9-CLA4-worst-case-C0-rise-POSTLAYOUT"
+plot v(c0)+10 v(c4)+8 v(s3)+6 v(s2)+4 v(s1)+2 v(s0) xlimit 1.5n 3n
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q9-CLA4-worst-case-full-run-POSTLAYOUT"
+plot v(clkd)+10 v(c0)+8 v(c4)+6 v(s3)+4 v(s2)+2 v(s0)
+.endc
+.end

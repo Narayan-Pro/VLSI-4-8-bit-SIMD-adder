@@ -1,0 +1,86 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../cells_post.lib
+.include ../../../Layout/netlists/BASE8_TOP.spice
+.include ../../../Layout/netlists/SIMD8_TOP.spice
+
+Vdd vdd 0 DC 1.8
+Vah ahi 0 DC 1.8
+Val alo 0 DC 0
+Vck cks 0 PWL(0 0 1n 0 1.05n 1.8 5n 1.8 5.05n 0)
+Vc0 cs 0 PWL(0 0 2n 0 2.05n 1.8)
+
+XK1BASE cks BASE_ckn vdd 0 INV
+XB1CBASE cs CBASE_n vdd 0 INV
+XB2CBASE CBASE_n BASE_c0 vdd 0 INV
+XBASE vdd 0 ahi ahi ahi ahi ahi ahi ahi ahi alo alo alo alo alo alo alo alo
++ alo alo alo alo alo alo alo alo ahi ahi ahi ahi ahi ahi ahi ahi BASE_c0 BASE_ckn
++ BASE_s0 BASE_s1 BASE_s2 BASE_s3 BASE_s4 BASE_s5 BASE_s6 BASE_s7 BASE_co0 BASE_co1 BASE_x40 BASE_clkd BASE8_TOP
+XLBASE0 BASE_s0 BASE_sl0 vdd 0 INV
+XLBASE1 BASE_s1 BASE_sl1 vdd 0 INV
+XLBASE2 BASE_s2 BASE_sl2 vdd 0 INV
+XLBASE3 BASE_s3 BASE_sl3 vdd 0 INV
+XLBASE4 BASE_s4 BASE_sl4 vdd 0 INV
+XLBASE5 BASE_s5 BASE_sl5 vdd 0 INV
+XLBASE6 BASE_s6 BASE_sl6 vdd 0 INV
+XLBASE7 BASE_s7 BASE_sl7 vdd 0 INV
+XLBASEC0 BASE_co0 BASE_col0 vdd 0 INV
+XLBASEC1 BASE_co1 BASE_col1 vdd 0 INV
+
+XK1M0 cks M0_ckn vdd 0 INV
+XB1CM0 cs CM0_n vdd 0 INV
+XB2CM0 CM0_n M0_c0 vdd 0 INV
+XM0 vdd 0 ahi ahi ahi ahi ahi ahi ahi ahi alo alo alo alo alo alo alo alo
++ alo alo alo alo alo alo alo alo ahi ahi ahi ahi ahi ahi ahi ahi M0_c0 0 M0_ckn
++ M0_s0 M0_s1 M0_s2 M0_s3 M0_s4 M0_s5 M0_s6 M0_s7 M0_co0 M0_co1 M0_cin1 M0_x40 M0_clkd SIMD8_TOP
+XLM00 M0_s0 M0_sl0 vdd 0 INV
+XLM01 M0_s1 M0_sl1 vdd 0 INV
+XLM02 M0_s2 M0_sl2 vdd 0 INV
+XLM03 M0_s3 M0_sl3 vdd 0 INV
+XLM04 M0_s4 M0_sl4 vdd 0 INV
+XLM05 M0_s5 M0_sl5 vdd 0 INV
+XLM06 M0_s6 M0_sl6 vdd 0 INV
+XLM07 M0_s7 M0_sl7 vdd 0 INV
+XLM0C0 M0_co0 M0_col0 vdd 0 INV
+XLM0C1 M0_co1 M0_col1 vdd 0 INV
+
+XK1M1 cks M1_ckn vdd 0 INV
+XB1CM1 cs CM1_n vdd 0 INV
+XB2CM1 CM1_n M1_c0 vdd 0 INV
+XM1 vdd 0 ahi ahi ahi ahi ahi ahi ahi ahi alo alo alo alo alo alo alo alo
++ alo alo alo alo alo alo alo alo ahi ahi ahi ahi ahi ahi ahi ahi M1_c0 vdd M1_ckn
++ M1_s0 M1_s1 M1_s2 M1_s3 M1_s4 M1_s5 M1_s6 M1_s7 M1_co0 M1_co1 M1_cin1 M1_x40 M1_clkd SIMD8_TOP
+XLM10 M1_s0 M1_sl0 vdd 0 INV
+XLM11 M1_s1 M1_sl1 vdd 0 INV
+XLM12 M1_s2 M1_sl2 vdd 0 INV
+XLM13 M1_s3 M1_sl3 vdd 0 INV
+XLM14 M1_s4 M1_sl4 vdd 0 INV
+XLM15 M1_s5 M1_sl5 vdd 0 INV
+XLM16 M1_s6 M1_sl6 vdd 0 INV
+XLM17 M1_s7 M1_sl7 vdd 0 INV
+XLM1C0 M1_co0 M1_col0 vdd 0 INV
+XLM1C1 M1_co1 M1_col1 vdd 0 INV
+
+.tran 1p 5n
+.control
+run
+meas tran tpd_base_s7 TRIG v(BASE_c0) VAL=0.9 RISE=1 TARG v(BASE_s7) VAL=0.9 FALL=1
+meas tran tpd_m0_s7   TRIG v(M0_c0)   VAL=0.9 RISE=1 TARG v(M0_s7)   VAL=0.9 FALL=1
+meas tran tpd_base_co1 TRIG v(BASE_c0) VAL=0.9 RISE=1 TARG v(BASE_co1) VAL=0.9 RISE=1
+meas tran tpd_m0_co1   TRIG v(M0_c0)   VAL=0.9 RISE=1 TARG v(M0_co1)   VAL=0.9 RISE=1
+
+meas tran tpd_base_cin1 TRIG v(BASE_c0) VAL=0.9 RISE=1 TARG v(BASE_co0) VAL=0.9 RISE=1
+meas tran tpd_m0_cin1   TRIG v(M0_c0)   VAL=0.9 RISE=1 TARG v(M0_cin1)  VAL=0.9 RISE=1
+
+meas tran tpd_m1_s3   TRIG v(M1_c0) VAL=0.9 RISE=1 TARG v(M1_s3)  VAL=0.9 FALL=1
+meas tran tpd_m1_co0  TRIG v(M1_c0) VAL=0.9 RISE=1 TARG v(M1_co0) VAL=0.9 RISE=1
+meas tran m1_s7_min   MIN v(M1_s7)   FROM=2n TO=5n
+meas tran m1_cin1_max MAX v(M1_cin1) FROM=1.2n TO=5n
+let penalty_ps = (tpd_m0_s7 - tpd_base_s7)*1e12
+let penalty_pct = (tpd_m0_s7 - tpd_base_s7)/tpd_base_s7*100
+print tpd_base_s7 tpd_m0_s7 penalty_ps penalty_pct tpd_base_co1 tpd_m0_co1 tpd_base_cin1 tpd_m0_cin1 tpd_m1_s3 tpd_m1_co0 m1_s7_min m1_cin1_max
+set curplottitle="Aditya-Narayan-Gaur-2025102104-PartII-Q4a-SIMD8-Cin0-to-S7-base-vs-mode0-POSTLAYOUT"
+plot v(BASE_c0)+6 v(BASE_s7)+4 v(M0_s7)+4 v(BASE_co0)+2 v(M0_cin1)+2 v(BASE_co1) v(M0_co1) xlimit 1.8n 3.2n
+set curplottitle="Aditya-Narayan-Gaur-2025102104-PartII-Q3-SIMD8-mode1-carry-blocked-POSTLAYOUT"
+plot v(M1_c0)+6 v(M1_co0)+4 v(M1_cin1)+2 v(M1_s3)+2 v(M1_s7) xlimit 1.8n 3.2n
+.endc
+.end

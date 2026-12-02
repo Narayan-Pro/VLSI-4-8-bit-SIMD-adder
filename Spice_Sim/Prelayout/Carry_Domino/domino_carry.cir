@@ -1,0 +1,67 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../TSMC_180nm.txt
+.include ../cells.lib
+
+Vdd vdd 0 DC 1.8
+Vck cks 0 PULSE(0 1.8 1n 50p 50p 0.95n 2n)
+XCB1 cks ckn vdd 0 INV
+XCB2 ckn clkd vdd 0 INV wp=14.4u wn=7.2u
+Vp0 ps0 0 PWL(0.0000e+00 0 4.0000e-10 0 4.5000e-10 1.8 4.4000e-09 1.8 4.4500e-09 0 8.4000e-09 0 8.4500e-09 1.8 1.0400e-08 1.8 1.0450e-08 0)
+Vp1 ps1 0 PWL(0.0000e+00 0 4.0000e-10 0 4.5000e-10 1.8 4.4000e-09 1.8 4.4500e-09 0 6.4000e-09 0 6.4500e-09 1.8 1.0400e-08 1.8 1.0450e-08 0)
+Vp2 ps2 0 PWL(0.0000e+00 0 4.0000e-10 0 4.5000e-10 1.8 4.4000e-09 1.8 4.4500e-09 0 6.4000e-09 0 6.4500e-09 1.8 1.0400e-08 1.8 1.0450e-08 0)
+Vp3 ps3 0 PWL(0.0000e+00 0 4.0000e-10 0 4.5000e-10 1.8 4.4000e-09 1.8 4.4500e-09 0 6.4000e-09 0 6.4500e-09 1.8 8.4000e-09 1.8 8.4500e-09 0)
+Vg0 gs0 0 PWL(0.0000e+00 0 4.4000e-09 0 4.4500e-09 1.8 8.4000e-09 1.8 8.4500e-09 0)
+Vg1 gs1 0 PWL(0.0000e+00 0 4.4000e-09 0 4.4500e-09 1.8 6.4000e-09 1.8 6.4500e-09 0)
+Vg2 gs2 0 PWL(0.0000e+00 0 4.4000e-09 0 4.4500e-09 1.8 6.4000e-09 1.8 6.4500e-09 0)
+Vg3 gs3 0 PWL(0.0000e+00 0 4.4000e-09 0 4.4500e-09 1.8 6.4000e-09 1.8 6.4500e-09 0 1.0400e-08 0 1.0450e-08 1.8 1.2400e-08 1.8 1.2450e-08 0)
+Vc0 cs0 0 PWL(0.0000e+00 0 4.0000e-10 0 4.5000e-10 1.8 2.4000e-09 1.8 2.4500e-09 0 8.4000e-09 0 8.4500e-09 1.8 1.2400e-08 1.8 1.2450e-08 0)
+XB1P0 ps0 P0_n vdd 0 INV
+XB2P0 P0_n p0 vdd 0 INV
+XB1G0 gs0 G0_n vdd 0 INV
+XB2G0 G0_n g0 vdd 0 INV
+XB1P1 ps1 P1_n vdd 0 INV
+XB2P1 P1_n p1 vdd 0 INV
+XB1G1 gs1 G1_n vdd 0 INV
+XB2G1 G1_n g1 vdd 0 INV
+XB1P2 ps2 P2_n vdd 0 INV
+XB2P2 P2_n p2 vdd 0 INV
+XB1G2 gs2 G2_n vdd 0 INV
+XB2G2 G2_n g2 vdd 0 INV
+XB1P3 ps3 P3_n vdd 0 INV
+XB2P3 P3_n p3 vdd 0 INV
+XB1G3 gs3 G3_n vdd 0 INV
+XB2G3 G3_n g3 vdd 0 INV
+XB1C0 cs0 C0_n vdd 0 INV
+XB2C0 C0_n c0 vdd 0 INV
+
+XC1 g0 p0 c0 clkd c1 x1 vdd 0 DOMC1
+XC2 g0 g1 p0 p1 c0 clkd c2 x2 vdd 0 DOMC2
+XC3 g0 g1 g2 p0 p1 p2 c0 clkd c3 x3 vdd 0 DOMC3
+XC4 g0 g1 g2 g3 p0 p1 p2 p3 c0 clkd c4 x4 vdd 0 DOMC4
+
+XL1 c1 0 vdd s1 vdd 0 TGXOR
+XL2 c2 0 vdd s2 vdd 0 TGXOR
+XL3 c3 0 vdd s3 vdd 0 TGXOR
+XLI1 s1 s1l vdd 0 INV
+XLI2 s2 s2l vdd 0 INV
+XLI3 s3 s3l vdd 0 INV
+XL4 c4 0 q4 q4b vdd 0 DFF_TG
+
+.tran 1p 14n
+.control
+run
+meas tran td_c1 TRIG v(clkd) VAL=0.9 RISE=1 TARG v(c1) VAL=0.9 RISE=1
+meas tran td_c2 TRIG v(clkd) VAL=0.9 RISE=1 TARG v(c2) VAL=0.9 RISE=1
+meas tran td_c3 TRIG v(clkd) VAL=0.9 RISE=1 TARG v(c3) VAL=0.9 RISE=1
+meas tran td_c4 TRIG v(clkd) VAL=0.9 RISE=1 TARG v(c4) VAL=0.9 RISE=1
+
+meas tran x4_min MIN v(x4) FROM=3.1n TO=4n
+meas tran c4_max MAX v(c4) FROM=3.1n TO=4n
+print td_c1 td_c2 td_c3 td_c4 x4_min c4_max
+print td_c1 td_c2 td_c3 td_c4 x4_min c4_max > domino_carry_results.txt
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q3-Domino-carries-c1-c4"
+plot v(clkd)+10 v(c0)+8 v(c1)+6 v(c2)+4 v(c3)+2 v(c4)
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q3-Domino-c4-dynamic-node"
+plot v(clkd) v(x4) v(c4)
+.endc
+.end

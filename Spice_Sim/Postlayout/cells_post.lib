@@ -1,0 +1,22 @@
+.include ../../Prelayout/TSMC_180nm.txt
+.include ../models_magic.txt
+
+.subckt INV in out vdd gnd wp=1.8u wn=0.9u
+MP out in vdd vdd CMOSP L=0.18u W={wp} AS={wp*0.45u} AD={wp*0.45u} PS={2*(wp+0.45u)} PD={2*(wp+0.45u)}
+MN out in gnd gnd CMOSN L=0.18u W={wn} AS={wn*0.45u} AD={wn*0.45u} PS={2*(wn+0.45u)} PD={2*(wn+0.45u)}
+.ends INV
+
+.subckt TG a b en enb vdd gnd wn=0.9u wp=0.9u
+MN a en b gnd CMOSN L=0.18u W={wn} AS={wn*0.45u} AD={wn*0.45u} PS={2*(wn+0.45u)} PD={2*(wn+0.45u)}
+MP a enb b vdd CMOSP L=0.18u W={wp} AS={wp*0.45u} AD={wp*0.45u} PS={2*(wp+0.45u)} PD={2*(wp+0.45u)}
+.ends TG
+
+.include ../../../Layout/netlists/GEN.spice
+.include ../../../Layout/netlists/CPLXOR.spice
+.include ../../../Layout/netlists/TGXOR.spice
+.include ../../../Layout/netlists/NOR2G.spice
+.include ../../../Layout/netlists/DFF_TG.spice
+.include ../../../Layout/netlists/DOMC1.spice
+.include ../../../Layout/netlists/DOMC2.spice
+.include ../../../Layout/netlists/DOMC3.spice
+.include ../../../Layout/netlists/DOMC4.spice

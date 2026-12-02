@@ -1,0 +1,30 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../TSMC_180nm.txt
+.include ../cells.lib
+
+Vdd vdd 0 DC 1.8
+Vck ck0 0 PULSE(0 1.8 1n 50p 50p 1.95n 4n)
+Vd  d0  0 PULSE(0 1.8 3.5n 50p 50p 3.95n 8n)
+XBc1 ck0 ckn vdd 0 INV
+XBc2 ckn clk vdd 0 INV
+XBd1 d0 dn vdd 0 INV
+XBd2 dn d  vdd 0 INV
+
+XDUT d clk q qb vdd 0 DFF_TG
+XLq  q  ql  vdd 0 INV
+XLqb qb qbl vdd 0 INV
+
+.ic v(q)=0 v(qb)=1.8 v(xdut.s1)=1.8 v(xdut.m1)=0 v(xdut.m2)=1.8
+.tran 1p 20n
+
+.control
+run
+meas tran tcq_lh TRIG v(clk) VAL=0.9 RISE=2 TARG v(q) VAL=0.9 RISE=1
+meas tran tcq_hl TRIG v(clk) VAL=0.9 RISE=3 TARG v(q) VAL=0.9 FALL=1
+let tcq_avg = (tcq_lh + tcq_hl)/2
+print tcq_lh tcq_hl tcq_avg
+print tcq_lh tcq_hl tcq_avg > dff_tg_func_results.txt
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q4-TG-DFF-function"
+plot v(clk)+6 v(d)+4 v(q)+2 v(qb)
+.endc
+.end

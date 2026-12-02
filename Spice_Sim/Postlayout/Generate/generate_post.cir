@@ -1,0 +1,34 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../cells_post.lib
+
+Vdd vdd 0 DC 1.8
+Va as 0 PULSE(0 1.8 1n 50p 50p 1.95n 4n)
+Vb bs 0 PULSE(0 1.8 2n 50p 50p 3.95n 8n)
+XBa1 as an vdd 0 INV
+XBa2 an a  vdd 0 INV
+XBb1 bs bn vdd 0 INV
+XBb2 bn b  vdd 0 INV
+
+XGEN a b g vdd 0 GEN
+
+ML1 0 g 0 0 CMOSN L=0.18u W=1.8u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+ML2 0 g 0 0 CMOSN L=0.18u W=1.8u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+ML3 0 g 0 0 CMOSN L=0.18u W=2.7u AS=1.215p AD=1.215p PS=6.3u PD=6.3u
+ML4 0 g 0 0 CMOSN L=0.18u W=2.7u AS=1.215p AD=1.215p PS=6.3u PD=6.3u
+
+.tran 1p 9n
+
+.control
+run
+meas tran tplh_a TRIG v(a) VAL=0.9 RISE=2 TARG v(g) VAL=0.9 RISE=2
+meas tran tphl_a TRIG v(a) VAL=0.9 FALL=1 TARG v(g) VAL=0.9 FALL=1
+meas tran tplh_b TRIG v(b) VAL=0.9 RISE=1 TARG v(g) VAL=0.9 RISE=1
+meas tran tphl_b TRIG v(b) VAL=0.9 FALL=1 TARG v(g) VAL=0.9 FALL=2
+let tpd_a = (tplh_a + tphl_a)/2
+let tpd_b = (tplh_b + tphl_b)/2
+print tplh_a tphl_a tpd_a tplh_b tphl_b tpd_b
+print tplh_a tphl_a tpd_a tplh_b tphl_b tpd_b > generate_post_results.txt
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q3-Generate-block-POSTLAYOUT"
+plot v(a)+4 v(b)+2 v(g)
+.endc
+.end

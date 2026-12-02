@@ -1,0 +1,1006 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../cells_post.lib
+
+Vdd vdd 0 DC 1.8
+Vck ck0 0 PULSE(0 1.8 1n 50p 50p 0.95n 2n)
+VSR0 d0_SR0 0 PWL(0 0 2.8000e-09 0 2.8500e-09 1.8)
+XB1CSR0 ck0 CSR0_n vdd 0 INV
+XB2CSR0 CSR0_n clk_SR0 vdd 0 INV
+XB1DSR0 d0_SR0 DSR0_n vdd 0 INV
+XB2DSR0 DSR0_n d_SR0 vdd 0 INV
+XSR0 d_SR0 clk_SR0 q_SR0 qb_SR0 vdd 0 DFF_TG
+XLSR0 q_SR0 ql_SR0 vdd 0 INV
+XLbSR0 qb_SR0 qbl_SR0 vdd 0 INV
+VSR1 d0_SR1 0 PWL(0 0 2.8100e-09 0 2.8600e-09 1.8)
+XB1CSR1 ck0 CSR1_n vdd 0 INV
+XB2CSR1 CSR1_n clk_SR1 vdd 0 INV
+XB1DSR1 d0_SR1 DSR1_n vdd 0 INV
+XB2DSR1 DSR1_n d_SR1 vdd 0 INV
+XSR1 d_SR1 clk_SR1 q_SR1 qb_SR1 vdd 0 DFF_TG
+XLSR1 q_SR1 ql_SR1 vdd 0 INV
+XLbSR1 qb_SR1 qbl_SR1 vdd 0 INV
+VSR2 d0_SR2 0 PWL(0 0 2.8200e-09 0 2.8700e-09 1.8)
+XB1CSR2 ck0 CSR2_n vdd 0 INV
+XB2CSR2 CSR2_n clk_SR2 vdd 0 INV
+XB1DSR2 d0_SR2 DSR2_n vdd 0 INV
+XB2DSR2 DSR2_n d_SR2 vdd 0 INV
+XSR2 d_SR2 clk_SR2 q_SR2 qb_SR2 vdd 0 DFF_TG
+XLSR2 q_SR2 ql_SR2 vdd 0 INV
+XLbSR2 qb_SR2 qbl_SR2 vdd 0 INV
+VSR3 d0_SR3 0 PWL(0 0 2.8300e-09 0 2.8800e-09 1.8)
+XB1CSR3 ck0 CSR3_n vdd 0 INV
+XB2CSR3 CSR3_n clk_SR3 vdd 0 INV
+XB1DSR3 d0_SR3 DSR3_n vdd 0 INV
+XB2DSR3 DSR3_n d_SR3 vdd 0 INV
+XSR3 d_SR3 clk_SR3 q_SR3 qb_SR3 vdd 0 DFF_TG
+XLSR3 q_SR3 ql_SR3 vdd 0 INV
+XLbSR3 qb_SR3 qbl_SR3 vdd 0 INV
+VSR4 d0_SR4 0 PWL(0 0 2.8400e-09 0 2.8900e-09 1.8)
+XB1CSR4 ck0 CSR4_n vdd 0 INV
+XB2CSR4 CSR4_n clk_SR4 vdd 0 INV
+XB1DSR4 d0_SR4 DSR4_n vdd 0 INV
+XB2DSR4 DSR4_n d_SR4 vdd 0 INV
+XSR4 d_SR4 clk_SR4 q_SR4 qb_SR4 vdd 0 DFF_TG
+XLSR4 q_SR4 ql_SR4 vdd 0 INV
+XLbSR4 qb_SR4 qbl_SR4 vdd 0 INV
+VSR5 d0_SR5 0 PWL(0 0 2.8500e-09 0 2.9000e-09 1.8)
+XB1CSR5 ck0 CSR5_n vdd 0 INV
+XB2CSR5 CSR5_n clk_SR5 vdd 0 INV
+XB1DSR5 d0_SR5 DSR5_n vdd 0 INV
+XB2DSR5 DSR5_n d_SR5 vdd 0 INV
+XSR5 d_SR5 clk_SR5 q_SR5 qb_SR5 vdd 0 DFF_TG
+XLSR5 q_SR5 ql_SR5 vdd 0 INV
+XLbSR5 qb_SR5 qbl_SR5 vdd 0 INV
+VSR6 d0_SR6 0 PWL(0 0 2.8600e-09 0 2.9100e-09 1.8)
+XB1CSR6 ck0 CSR6_n vdd 0 INV
+XB2CSR6 CSR6_n clk_SR6 vdd 0 INV
+XB1DSR6 d0_SR6 DSR6_n vdd 0 INV
+XB2DSR6 DSR6_n d_SR6 vdd 0 INV
+XSR6 d_SR6 clk_SR6 q_SR6 qb_SR6 vdd 0 DFF_TG
+XLSR6 q_SR6 ql_SR6 vdd 0 INV
+XLbSR6 qb_SR6 qbl_SR6 vdd 0 INV
+VSR7 d0_SR7 0 PWL(0 0 2.8700e-09 0 2.9200e-09 1.8)
+XB1CSR7 ck0 CSR7_n vdd 0 INV
+XB2CSR7 CSR7_n clk_SR7 vdd 0 INV
+XB1DSR7 d0_SR7 DSR7_n vdd 0 INV
+XB2DSR7 DSR7_n d_SR7 vdd 0 INV
+XSR7 d_SR7 clk_SR7 q_SR7 qb_SR7 vdd 0 DFF_TG
+XLSR7 q_SR7 ql_SR7 vdd 0 INV
+XLbSR7 qb_SR7 qbl_SR7 vdd 0 INV
+VSR8 d0_SR8 0 PWL(0 0 2.8800e-09 0 2.9300e-09 1.8)
+XB1CSR8 ck0 CSR8_n vdd 0 INV
+XB2CSR8 CSR8_n clk_SR8 vdd 0 INV
+XB1DSR8 d0_SR8 DSR8_n vdd 0 INV
+XB2DSR8 DSR8_n d_SR8 vdd 0 INV
+XSR8 d_SR8 clk_SR8 q_SR8 qb_SR8 vdd 0 DFF_TG
+XLSR8 q_SR8 ql_SR8 vdd 0 INV
+XLbSR8 qb_SR8 qbl_SR8 vdd 0 INV
+VSR9 d0_SR9 0 PWL(0 0 2.8900e-09 0 2.9400e-09 1.8)
+XB1CSR9 ck0 CSR9_n vdd 0 INV
+XB2CSR9 CSR9_n clk_SR9 vdd 0 INV
+XB1DSR9 d0_SR9 DSR9_n vdd 0 INV
+XB2DSR9 DSR9_n d_SR9 vdd 0 INV
+XSR9 d_SR9 clk_SR9 q_SR9 qb_SR9 vdd 0 DFF_TG
+XLSR9 q_SR9 ql_SR9 vdd 0 INV
+XLbSR9 qb_SR9 qbl_SR9 vdd 0 INV
+VSR10 d0_SR10 0 PWL(0 0 2.9000e-09 0 2.9500e-09 1.8)
+XB1CSR10 ck0 CSR10_n vdd 0 INV
+XB2CSR10 CSR10_n clk_SR10 vdd 0 INV
+XB1DSR10 d0_SR10 DSR10_n vdd 0 INV
+XB2DSR10 DSR10_n d_SR10 vdd 0 INV
+XSR10 d_SR10 clk_SR10 q_SR10 qb_SR10 vdd 0 DFF_TG
+XLSR10 q_SR10 ql_SR10 vdd 0 INV
+XLbSR10 qb_SR10 qbl_SR10 vdd 0 INV
+VSR11 d0_SR11 0 PWL(0 0 2.9100e-09 0 2.9600e-09 1.8)
+XB1CSR11 ck0 CSR11_n vdd 0 INV
+XB2CSR11 CSR11_n clk_SR11 vdd 0 INV
+XB1DSR11 d0_SR11 DSR11_n vdd 0 INV
+XB2DSR11 DSR11_n d_SR11 vdd 0 INV
+XSR11 d_SR11 clk_SR11 q_SR11 qb_SR11 vdd 0 DFF_TG
+XLSR11 q_SR11 ql_SR11 vdd 0 INV
+XLbSR11 qb_SR11 qbl_SR11 vdd 0 INV
+VSR12 d0_SR12 0 PWL(0 0 2.9200e-09 0 2.9700e-09 1.8)
+XB1CSR12 ck0 CSR12_n vdd 0 INV
+XB2CSR12 CSR12_n clk_SR12 vdd 0 INV
+XB1DSR12 d0_SR12 DSR12_n vdd 0 INV
+XB2DSR12 DSR12_n d_SR12 vdd 0 INV
+XSR12 d_SR12 clk_SR12 q_SR12 qb_SR12 vdd 0 DFF_TG
+XLSR12 q_SR12 ql_SR12 vdd 0 INV
+XLbSR12 qb_SR12 qbl_SR12 vdd 0 INV
+VSR13 d0_SR13 0 PWL(0 0 2.9300e-09 0 2.9800e-09 1.8)
+XB1CSR13 ck0 CSR13_n vdd 0 INV
+XB2CSR13 CSR13_n clk_SR13 vdd 0 INV
+XB1DSR13 d0_SR13 DSR13_n vdd 0 INV
+XB2DSR13 DSR13_n d_SR13 vdd 0 INV
+XSR13 d_SR13 clk_SR13 q_SR13 qb_SR13 vdd 0 DFF_TG
+XLSR13 q_SR13 ql_SR13 vdd 0 INV
+XLbSR13 qb_SR13 qbl_SR13 vdd 0 INV
+VSR14 d0_SR14 0 PWL(0 0 2.9400e-09 0 2.9900e-09 1.8)
+XB1CSR14 ck0 CSR14_n vdd 0 INV
+XB2CSR14 CSR14_n clk_SR14 vdd 0 INV
+XB1DSR14 d0_SR14 DSR14_n vdd 0 INV
+XB2DSR14 DSR14_n d_SR14 vdd 0 INV
+XSR14 d_SR14 clk_SR14 q_SR14 qb_SR14 vdd 0 DFF_TG
+XLSR14 q_SR14 ql_SR14 vdd 0 INV
+XLbSR14 qb_SR14 qbl_SR14 vdd 0 INV
+VSR15 d0_SR15 0 PWL(0 0 2.9500e-09 0 3.0000e-09 1.8)
+XB1CSR15 ck0 CSR15_n vdd 0 INV
+XB2CSR15 CSR15_n clk_SR15 vdd 0 INV
+XB1DSR15 d0_SR15 DSR15_n vdd 0 INV
+XB2DSR15 DSR15_n d_SR15 vdd 0 INV
+XSR15 d_SR15 clk_SR15 q_SR15 qb_SR15 vdd 0 DFF_TG
+XLSR15 q_SR15 ql_SR15 vdd 0 INV
+XLbSR15 qb_SR15 qbl_SR15 vdd 0 INV
+VSR16 d0_SR16 0 PWL(0 0 2.9600e-09 0 3.0100e-09 1.8)
+XB1CSR16 ck0 CSR16_n vdd 0 INV
+XB2CSR16 CSR16_n clk_SR16 vdd 0 INV
+XB1DSR16 d0_SR16 DSR16_n vdd 0 INV
+XB2DSR16 DSR16_n d_SR16 vdd 0 INV
+XSR16 d_SR16 clk_SR16 q_SR16 qb_SR16 vdd 0 DFF_TG
+XLSR16 q_SR16 ql_SR16 vdd 0 INV
+XLbSR16 qb_SR16 qbl_SR16 vdd 0 INV
+VSR17 d0_SR17 0 PWL(0 0 2.9700e-09 0 3.0200e-09 1.8)
+XB1CSR17 ck0 CSR17_n vdd 0 INV
+XB2CSR17 CSR17_n clk_SR17 vdd 0 INV
+XB1DSR17 d0_SR17 DSR17_n vdd 0 INV
+XB2DSR17 DSR17_n d_SR17 vdd 0 INV
+XSR17 d_SR17 clk_SR17 q_SR17 qb_SR17 vdd 0 DFF_TG
+XLSR17 q_SR17 ql_SR17 vdd 0 INV
+XLbSR17 qb_SR17 qbl_SR17 vdd 0 INV
+VSR18 d0_SR18 0 PWL(0 0 2.9800e-09 0 3.0300e-09 1.8)
+XB1CSR18 ck0 CSR18_n vdd 0 INV
+XB2CSR18 CSR18_n clk_SR18 vdd 0 INV
+XB1DSR18 d0_SR18 DSR18_n vdd 0 INV
+XB2DSR18 DSR18_n d_SR18 vdd 0 INV
+XSR18 d_SR18 clk_SR18 q_SR18 qb_SR18 vdd 0 DFF_TG
+XLSR18 q_SR18 ql_SR18 vdd 0 INV
+XLbSR18 qb_SR18 qbl_SR18 vdd 0 INV
+VSR19 d0_SR19 0 PWL(0 0 2.9900e-09 0 3.0400e-09 1.8)
+XB1CSR19 ck0 CSR19_n vdd 0 INV
+XB2CSR19 CSR19_n clk_SR19 vdd 0 INV
+XB1DSR19 d0_SR19 DSR19_n vdd 0 INV
+XB2DSR19 DSR19_n d_SR19 vdd 0 INV
+XSR19 d_SR19 clk_SR19 q_SR19 qb_SR19 vdd 0 DFF_TG
+XLSR19 q_SR19 ql_SR19 vdd 0 INV
+XLbSR19 qb_SR19 qbl_SR19 vdd 0 INV
+VSR20 d0_SR20 0 PWL(0 0 3.0000e-09 0 3.0500e-09 1.8)
+XB1CSR20 ck0 CSR20_n vdd 0 INV
+XB2CSR20 CSR20_n clk_SR20 vdd 0 INV
+XB1DSR20 d0_SR20 DSR20_n vdd 0 INV
+XB2DSR20 DSR20_n d_SR20 vdd 0 INV
+XSR20 d_SR20 clk_SR20 q_SR20 qb_SR20 vdd 0 DFF_TG
+XLSR20 q_SR20 ql_SR20 vdd 0 INV
+XLbSR20 qb_SR20 qbl_SR20 vdd 0 INV
+VSR21 d0_SR21 0 PWL(0 0 3.0100e-09 0 3.0600e-09 1.8)
+XB1CSR21 ck0 CSR21_n vdd 0 INV
+XB2CSR21 CSR21_n clk_SR21 vdd 0 INV
+XB1DSR21 d0_SR21 DSR21_n vdd 0 INV
+XB2DSR21 DSR21_n d_SR21 vdd 0 INV
+XSR21 d_SR21 clk_SR21 q_SR21 qb_SR21 vdd 0 DFF_TG
+XLSR21 q_SR21 ql_SR21 vdd 0 INV
+XLbSR21 qb_SR21 qbl_SR21 vdd 0 INV
+VSR22 d0_SR22 0 PWL(0 0 3.0200e-09 0 3.0700e-09 1.8)
+XB1CSR22 ck0 CSR22_n vdd 0 INV
+XB2CSR22 CSR22_n clk_SR22 vdd 0 INV
+XB1DSR22 d0_SR22 DSR22_n vdd 0 INV
+XB2DSR22 DSR22_n d_SR22 vdd 0 INV
+XSR22 d_SR22 clk_SR22 q_SR22 qb_SR22 vdd 0 DFF_TG
+XLSR22 q_SR22 ql_SR22 vdd 0 INV
+XLbSR22 qb_SR22 qbl_SR22 vdd 0 INV
+VSR23 d0_SR23 0 PWL(0 0 3.0300e-09 0 3.0800e-09 1.8)
+XB1CSR23 ck0 CSR23_n vdd 0 INV
+XB2CSR23 CSR23_n clk_SR23 vdd 0 INV
+XB1DSR23 d0_SR23 DSR23_n vdd 0 INV
+XB2DSR23 DSR23_n d_SR23 vdd 0 INV
+XSR23 d_SR23 clk_SR23 q_SR23 qb_SR23 vdd 0 DFF_TG
+XLSR23 q_SR23 ql_SR23 vdd 0 INV
+XLbSR23 qb_SR23 qbl_SR23 vdd 0 INV
+VSR24 d0_SR24 0 PWL(0 0 3.0400e-09 0 3.0900e-09 1.8)
+XB1CSR24 ck0 CSR24_n vdd 0 INV
+XB2CSR24 CSR24_n clk_SR24 vdd 0 INV
+XB1DSR24 d0_SR24 DSR24_n vdd 0 INV
+XB2DSR24 DSR24_n d_SR24 vdd 0 INV
+XSR24 d_SR24 clk_SR24 q_SR24 qb_SR24 vdd 0 DFF_TG
+XLSR24 q_SR24 ql_SR24 vdd 0 INV
+XLbSR24 qb_SR24 qbl_SR24 vdd 0 INV
+VSR25 d0_SR25 0 PWL(0 0 3.0500e-09 0 3.1000e-09 1.8)
+XB1CSR25 ck0 CSR25_n vdd 0 INV
+XB2CSR25 CSR25_n clk_SR25 vdd 0 INV
+XB1DSR25 d0_SR25 DSR25_n vdd 0 INV
+XB2DSR25 DSR25_n d_SR25 vdd 0 INV
+XSR25 d_SR25 clk_SR25 q_SR25 qb_SR25 vdd 0 DFF_TG
+XLSR25 q_SR25 ql_SR25 vdd 0 INV
+XLbSR25 qb_SR25 qbl_SR25 vdd 0 INV
+VSF0 d0_SF0 0 PWL(0 1.8 2.8000e-09 1.8 2.8500e-09 0)
+XB1CSF0 ck0 CSF0_n vdd 0 INV
+XB2CSF0 CSF0_n clk_SF0 vdd 0 INV
+XB1DSF0 d0_SF0 DSF0_n vdd 0 INV
+XB2DSF0 DSF0_n d_SF0 vdd 0 INV
+XSF0 d_SF0 clk_SF0 q_SF0 qb_SF0 vdd 0 DFF_TG
+XLSF0 q_SF0 ql_SF0 vdd 0 INV
+XLbSF0 qb_SF0 qbl_SF0 vdd 0 INV
+VSF1 d0_SF1 0 PWL(0 1.8 2.8100e-09 1.8 2.8600e-09 0)
+XB1CSF1 ck0 CSF1_n vdd 0 INV
+XB2CSF1 CSF1_n clk_SF1 vdd 0 INV
+XB1DSF1 d0_SF1 DSF1_n vdd 0 INV
+XB2DSF1 DSF1_n d_SF1 vdd 0 INV
+XSF1 d_SF1 clk_SF1 q_SF1 qb_SF1 vdd 0 DFF_TG
+XLSF1 q_SF1 ql_SF1 vdd 0 INV
+XLbSF1 qb_SF1 qbl_SF1 vdd 0 INV
+VSF2 d0_SF2 0 PWL(0 1.8 2.8200e-09 1.8 2.8700e-09 0)
+XB1CSF2 ck0 CSF2_n vdd 0 INV
+XB2CSF2 CSF2_n clk_SF2 vdd 0 INV
+XB1DSF2 d0_SF2 DSF2_n vdd 0 INV
+XB2DSF2 DSF2_n d_SF2 vdd 0 INV
+XSF2 d_SF2 clk_SF2 q_SF2 qb_SF2 vdd 0 DFF_TG
+XLSF2 q_SF2 ql_SF2 vdd 0 INV
+XLbSF2 qb_SF2 qbl_SF2 vdd 0 INV
+VSF3 d0_SF3 0 PWL(0 1.8 2.8300e-09 1.8 2.8800e-09 0)
+XB1CSF3 ck0 CSF3_n vdd 0 INV
+XB2CSF3 CSF3_n clk_SF3 vdd 0 INV
+XB1DSF3 d0_SF3 DSF3_n vdd 0 INV
+XB2DSF3 DSF3_n d_SF3 vdd 0 INV
+XSF3 d_SF3 clk_SF3 q_SF3 qb_SF3 vdd 0 DFF_TG
+XLSF3 q_SF3 ql_SF3 vdd 0 INV
+XLbSF3 qb_SF3 qbl_SF3 vdd 0 INV
+VSF4 d0_SF4 0 PWL(0 1.8 2.8400e-09 1.8 2.8900e-09 0)
+XB1CSF4 ck0 CSF4_n vdd 0 INV
+XB2CSF4 CSF4_n clk_SF4 vdd 0 INV
+XB1DSF4 d0_SF4 DSF4_n vdd 0 INV
+XB2DSF4 DSF4_n d_SF4 vdd 0 INV
+XSF4 d_SF4 clk_SF4 q_SF4 qb_SF4 vdd 0 DFF_TG
+XLSF4 q_SF4 ql_SF4 vdd 0 INV
+XLbSF4 qb_SF4 qbl_SF4 vdd 0 INV
+VSF5 d0_SF5 0 PWL(0 1.8 2.8500e-09 1.8 2.9000e-09 0)
+XB1CSF5 ck0 CSF5_n vdd 0 INV
+XB2CSF5 CSF5_n clk_SF5 vdd 0 INV
+XB1DSF5 d0_SF5 DSF5_n vdd 0 INV
+XB2DSF5 DSF5_n d_SF5 vdd 0 INV
+XSF5 d_SF5 clk_SF5 q_SF5 qb_SF5 vdd 0 DFF_TG
+XLSF5 q_SF5 ql_SF5 vdd 0 INV
+XLbSF5 qb_SF5 qbl_SF5 vdd 0 INV
+VSF6 d0_SF6 0 PWL(0 1.8 2.8600e-09 1.8 2.9100e-09 0)
+XB1CSF6 ck0 CSF6_n vdd 0 INV
+XB2CSF6 CSF6_n clk_SF6 vdd 0 INV
+XB1DSF6 d0_SF6 DSF6_n vdd 0 INV
+XB2DSF6 DSF6_n d_SF6 vdd 0 INV
+XSF6 d_SF6 clk_SF6 q_SF6 qb_SF6 vdd 0 DFF_TG
+XLSF6 q_SF6 ql_SF6 vdd 0 INV
+XLbSF6 qb_SF6 qbl_SF6 vdd 0 INV
+VSF7 d0_SF7 0 PWL(0 1.8 2.8700e-09 1.8 2.9200e-09 0)
+XB1CSF7 ck0 CSF7_n vdd 0 INV
+XB2CSF7 CSF7_n clk_SF7 vdd 0 INV
+XB1DSF7 d0_SF7 DSF7_n vdd 0 INV
+XB2DSF7 DSF7_n d_SF7 vdd 0 INV
+XSF7 d_SF7 clk_SF7 q_SF7 qb_SF7 vdd 0 DFF_TG
+XLSF7 q_SF7 ql_SF7 vdd 0 INV
+XLbSF7 qb_SF7 qbl_SF7 vdd 0 INV
+VSF8 d0_SF8 0 PWL(0 1.8 2.8800e-09 1.8 2.9300e-09 0)
+XB1CSF8 ck0 CSF8_n vdd 0 INV
+XB2CSF8 CSF8_n clk_SF8 vdd 0 INV
+XB1DSF8 d0_SF8 DSF8_n vdd 0 INV
+XB2DSF8 DSF8_n d_SF8 vdd 0 INV
+XSF8 d_SF8 clk_SF8 q_SF8 qb_SF8 vdd 0 DFF_TG
+XLSF8 q_SF8 ql_SF8 vdd 0 INV
+XLbSF8 qb_SF8 qbl_SF8 vdd 0 INV
+VSF9 d0_SF9 0 PWL(0 1.8 2.8900e-09 1.8 2.9400e-09 0)
+XB1CSF9 ck0 CSF9_n vdd 0 INV
+XB2CSF9 CSF9_n clk_SF9 vdd 0 INV
+XB1DSF9 d0_SF9 DSF9_n vdd 0 INV
+XB2DSF9 DSF9_n d_SF9 vdd 0 INV
+XSF9 d_SF9 clk_SF9 q_SF9 qb_SF9 vdd 0 DFF_TG
+XLSF9 q_SF9 ql_SF9 vdd 0 INV
+XLbSF9 qb_SF9 qbl_SF9 vdd 0 INV
+VSF10 d0_SF10 0 PWL(0 1.8 2.9000e-09 1.8 2.9500e-09 0)
+XB1CSF10 ck0 CSF10_n vdd 0 INV
+XB2CSF10 CSF10_n clk_SF10 vdd 0 INV
+XB1DSF10 d0_SF10 DSF10_n vdd 0 INV
+XB2DSF10 DSF10_n d_SF10 vdd 0 INV
+XSF10 d_SF10 clk_SF10 q_SF10 qb_SF10 vdd 0 DFF_TG
+XLSF10 q_SF10 ql_SF10 vdd 0 INV
+XLbSF10 qb_SF10 qbl_SF10 vdd 0 INV
+VSF11 d0_SF11 0 PWL(0 1.8 2.9100e-09 1.8 2.9600e-09 0)
+XB1CSF11 ck0 CSF11_n vdd 0 INV
+XB2CSF11 CSF11_n clk_SF11 vdd 0 INV
+XB1DSF11 d0_SF11 DSF11_n vdd 0 INV
+XB2DSF11 DSF11_n d_SF11 vdd 0 INV
+XSF11 d_SF11 clk_SF11 q_SF11 qb_SF11 vdd 0 DFF_TG
+XLSF11 q_SF11 ql_SF11 vdd 0 INV
+XLbSF11 qb_SF11 qbl_SF11 vdd 0 INV
+VSF12 d0_SF12 0 PWL(0 1.8 2.9200e-09 1.8 2.9700e-09 0)
+XB1CSF12 ck0 CSF12_n vdd 0 INV
+XB2CSF12 CSF12_n clk_SF12 vdd 0 INV
+XB1DSF12 d0_SF12 DSF12_n vdd 0 INV
+XB2DSF12 DSF12_n d_SF12 vdd 0 INV
+XSF12 d_SF12 clk_SF12 q_SF12 qb_SF12 vdd 0 DFF_TG
+XLSF12 q_SF12 ql_SF12 vdd 0 INV
+XLbSF12 qb_SF12 qbl_SF12 vdd 0 INV
+VSF13 d0_SF13 0 PWL(0 1.8 2.9300e-09 1.8 2.9800e-09 0)
+XB1CSF13 ck0 CSF13_n vdd 0 INV
+XB2CSF13 CSF13_n clk_SF13 vdd 0 INV
+XB1DSF13 d0_SF13 DSF13_n vdd 0 INV
+XB2DSF13 DSF13_n d_SF13 vdd 0 INV
+XSF13 d_SF13 clk_SF13 q_SF13 qb_SF13 vdd 0 DFF_TG
+XLSF13 q_SF13 ql_SF13 vdd 0 INV
+XLbSF13 qb_SF13 qbl_SF13 vdd 0 INV
+VSF14 d0_SF14 0 PWL(0 1.8 2.9400e-09 1.8 2.9900e-09 0)
+XB1CSF14 ck0 CSF14_n vdd 0 INV
+XB2CSF14 CSF14_n clk_SF14 vdd 0 INV
+XB1DSF14 d0_SF14 DSF14_n vdd 0 INV
+XB2DSF14 DSF14_n d_SF14 vdd 0 INV
+XSF14 d_SF14 clk_SF14 q_SF14 qb_SF14 vdd 0 DFF_TG
+XLSF14 q_SF14 ql_SF14 vdd 0 INV
+XLbSF14 qb_SF14 qbl_SF14 vdd 0 INV
+VSF15 d0_SF15 0 PWL(0 1.8 2.9500e-09 1.8 3.0000e-09 0)
+XB1CSF15 ck0 CSF15_n vdd 0 INV
+XB2CSF15 CSF15_n clk_SF15 vdd 0 INV
+XB1DSF15 d0_SF15 DSF15_n vdd 0 INV
+XB2DSF15 DSF15_n d_SF15 vdd 0 INV
+XSF15 d_SF15 clk_SF15 q_SF15 qb_SF15 vdd 0 DFF_TG
+XLSF15 q_SF15 ql_SF15 vdd 0 INV
+XLbSF15 qb_SF15 qbl_SF15 vdd 0 INV
+VSF16 d0_SF16 0 PWL(0 1.8 2.9600e-09 1.8 3.0100e-09 0)
+XB1CSF16 ck0 CSF16_n vdd 0 INV
+XB2CSF16 CSF16_n clk_SF16 vdd 0 INV
+XB1DSF16 d0_SF16 DSF16_n vdd 0 INV
+XB2DSF16 DSF16_n d_SF16 vdd 0 INV
+XSF16 d_SF16 clk_SF16 q_SF16 qb_SF16 vdd 0 DFF_TG
+XLSF16 q_SF16 ql_SF16 vdd 0 INV
+XLbSF16 qb_SF16 qbl_SF16 vdd 0 INV
+VSF17 d0_SF17 0 PWL(0 1.8 2.9700e-09 1.8 3.0200e-09 0)
+XB1CSF17 ck0 CSF17_n vdd 0 INV
+XB2CSF17 CSF17_n clk_SF17 vdd 0 INV
+XB1DSF17 d0_SF17 DSF17_n vdd 0 INV
+XB2DSF17 DSF17_n d_SF17 vdd 0 INV
+XSF17 d_SF17 clk_SF17 q_SF17 qb_SF17 vdd 0 DFF_TG
+XLSF17 q_SF17 ql_SF17 vdd 0 INV
+XLbSF17 qb_SF17 qbl_SF17 vdd 0 INV
+VSF18 d0_SF18 0 PWL(0 1.8 2.9800e-09 1.8 3.0300e-09 0)
+XB1CSF18 ck0 CSF18_n vdd 0 INV
+XB2CSF18 CSF18_n clk_SF18 vdd 0 INV
+XB1DSF18 d0_SF18 DSF18_n vdd 0 INV
+XB2DSF18 DSF18_n d_SF18 vdd 0 INV
+XSF18 d_SF18 clk_SF18 q_SF18 qb_SF18 vdd 0 DFF_TG
+XLSF18 q_SF18 ql_SF18 vdd 0 INV
+XLbSF18 qb_SF18 qbl_SF18 vdd 0 INV
+VSF19 d0_SF19 0 PWL(0 1.8 2.9900e-09 1.8 3.0400e-09 0)
+XB1CSF19 ck0 CSF19_n vdd 0 INV
+XB2CSF19 CSF19_n clk_SF19 vdd 0 INV
+XB1DSF19 d0_SF19 DSF19_n vdd 0 INV
+XB2DSF19 DSF19_n d_SF19 vdd 0 INV
+XSF19 d_SF19 clk_SF19 q_SF19 qb_SF19 vdd 0 DFF_TG
+XLSF19 q_SF19 ql_SF19 vdd 0 INV
+XLbSF19 qb_SF19 qbl_SF19 vdd 0 INV
+VSF20 d0_SF20 0 PWL(0 1.8 3.0000e-09 1.8 3.0500e-09 0)
+XB1CSF20 ck0 CSF20_n vdd 0 INV
+XB2CSF20 CSF20_n clk_SF20 vdd 0 INV
+XB1DSF20 d0_SF20 DSF20_n vdd 0 INV
+XB2DSF20 DSF20_n d_SF20 vdd 0 INV
+XSF20 d_SF20 clk_SF20 q_SF20 qb_SF20 vdd 0 DFF_TG
+XLSF20 q_SF20 ql_SF20 vdd 0 INV
+XLbSF20 qb_SF20 qbl_SF20 vdd 0 INV
+VSF21 d0_SF21 0 PWL(0 1.8 3.0100e-09 1.8 3.0600e-09 0)
+XB1CSF21 ck0 CSF21_n vdd 0 INV
+XB2CSF21 CSF21_n clk_SF21 vdd 0 INV
+XB1DSF21 d0_SF21 DSF21_n vdd 0 INV
+XB2DSF21 DSF21_n d_SF21 vdd 0 INV
+XSF21 d_SF21 clk_SF21 q_SF21 qb_SF21 vdd 0 DFF_TG
+XLSF21 q_SF21 ql_SF21 vdd 0 INV
+XLbSF21 qb_SF21 qbl_SF21 vdd 0 INV
+VSF22 d0_SF22 0 PWL(0 1.8 3.0200e-09 1.8 3.0700e-09 0)
+XB1CSF22 ck0 CSF22_n vdd 0 INV
+XB2CSF22 CSF22_n clk_SF22 vdd 0 INV
+XB1DSF22 d0_SF22 DSF22_n vdd 0 INV
+XB2DSF22 DSF22_n d_SF22 vdd 0 INV
+XSF22 d_SF22 clk_SF22 q_SF22 qb_SF22 vdd 0 DFF_TG
+XLSF22 q_SF22 ql_SF22 vdd 0 INV
+XLbSF22 qb_SF22 qbl_SF22 vdd 0 INV
+VSF23 d0_SF23 0 PWL(0 1.8 3.0300e-09 1.8 3.0800e-09 0)
+XB1CSF23 ck0 CSF23_n vdd 0 INV
+XB2CSF23 CSF23_n clk_SF23 vdd 0 INV
+XB1DSF23 d0_SF23 DSF23_n vdd 0 INV
+XB2DSF23 DSF23_n d_SF23 vdd 0 INV
+XSF23 d_SF23 clk_SF23 q_SF23 qb_SF23 vdd 0 DFF_TG
+XLSF23 q_SF23 ql_SF23 vdd 0 INV
+XLbSF23 qb_SF23 qbl_SF23 vdd 0 INV
+VSF24 d0_SF24 0 PWL(0 1.8 3.0400e-09 1.8 3.0900e-09 0)
+XB1CSF24 ck0 CSF24_n vdd 0 INV
+XB2CSF24 CSF24_n clk_SF24 vdd 0 INV
+XB1DSF24 d0_SF24 DSF24_n vdd 0 INV
+XB2DSF24 DSF24_n d_SF24 vdd 0 INV
+XSF24 d_SF24 clk_SF24 q_SF24 qb_SF24 vdd 0 DFF_TG
+XLSF24 q_SF24 ql_SF24 vdd 0 INV
+XLbSF24 qb_SF24 qbl_SF24 vdd 0 INV
+VSF25 d0_SF25 0 PWL(0 1.8 3.0500e-09 1.8 3.1000e-09 0)
+XB1CSF25 ck0 CSF25_n vdd 0 INV
+XB2CSF25 CSF25_n clk_SF25 vdd 0 INV
+XB1DSF25 d0_SF25 DSF25_n vdd 0 INV
+XB2DSF25 DSF25_n d_SF25 vdd 0 INV
+XSF25 d_SF25 clk_SF25 q_SF25 qb_SF25 vdd 0 DFF_TG
+XLSF25 q_SF25 ql_SF25 vdd 0 INV
+XLbSF25 qb_SF25 qbl_SF25 vdd 0 INV
+.tran 1p 4n
+.control
+run
+meas tran tclk_SR WHEN v(clk_SR0)=0.9 RISE=2
+meas tran tcq_SR TRIG v(clk_SR0) VAL=0.9 RISE=2 TARG v(q_SR0) VAL=0.9 RISE=1 TD=2.5n
+let tlim_SR = tclk_SR + 1.1*tcq_SR
+let tlate_SR = tclk_SR + 0.85e-9
+meas tran sk_SR0 TRIG v(d_SR0) VAL=0.9 RISE=1 TARG v(clk_SR0) VAL=0.9 RISE=2
+meas tran vq_SR0 FIND v(q_SR0) AT=$&tlim_SR
+meas tran vl_SR0 FIND v(q_SR0) AT=$&tlate_SR
+let ok_SR0 = (vq_SR0 gt 0.9) * (vl_SR0 gt 0.9)
+meas tran sk_SR1 TRIG v(d_SR1) VAL=0.9 RISE=1 TARG v(clk_SR1) VAL=0.9 RISE=2
+meas tran vq_SR1 FIND v(q_SR1) AT=$&tlim_SR
+meas tran vl_SR1 FIND v(q_SR1) AT=$&tlate_SR
+let ok_SR1 = (vq_SR1 gt 0.9) * (vl_SR1 gt 0.9)
+meas tran sk_SR2 TRIG v(d_SR2) VAL=0.9 RISE=1 TARG v(clk_SR2) VAL=0.9 RISE=2
+meas tran vq_SR2 FIND v(q_SR2) AT=$&tlim_SR
+meas tran vl_SR2 FIND v(q_SR2) AT=$&tlate_SR
+let ok_SR2 = (vq_SR2 gt 0.9) * (vl_SR2 gt 0.9)
+meas tran sk_SR3 TRIG v(d_SR3) VAL=0.9 RISE=1 TARG v(clk_SR3) VAL=0.9 RISE=2
+meas tran vq_SR3 FIND v(q_SR3) AT=$&tlim_SR
+meas tran vl_SR3 FIND v(q_SR3) AT=$&tlate_SR
+let ok_SR3 = (vq_SR3 gt 0.9) * (vl_SR3 gt 0.9)
+meas tran sk_SR4 TRIG v(d_SR4) VAL=0.9 RISE=1 TARG v(clk_SR4) VAL=0.9 RISE=2
+meas tran vq_SR4 FIND v(q_SR4) AT=$&tlim_SR
+meas tran vl_SR4 FIND v(q_SR4) AT=$&tlate_SR
+let ok_SR4 = (vq_SR4 gt 0.9) * (vl_SR4 gt 0.9)
+meas tran sk_SR5 TRIG v(d_SR5) VAL=0.9 RISE=1 TARG v(clk_SR5) VAL=0.9 RISE=2
+meas tran vq_SR5 FIND v(q_SR5) AT=$&tlim_SR
+meas tran vl_SR5 FIND v(q_SR5) AT=$&tlate_SR
+let ok_SR5 = (vq_SR5 gt 0.9) * (vl_SR5 gt 0.9)
+meas tran sk_SR6 TRIG v(d_SR6) VAL=0.9 RISE=1 TARG v(clk_SR6) VAL=0.9 RISE=2
+meas tran vq_SR6 FIND v(q_SR6) AT=$&tlim_SR
+meas tran vl_SR6 FIND v(q_SR6) AT=$&tlate_SR
+let ok_SR6 = (vq_SR6 gt 0.9) * (vl_SR6 gt 0.9)
+meas tran sk_SR7 TRIG v(d_SR7) VAL=0.9 RISE=1 TARG v(clk_SR7) VAL=0.9 RISE=2
+meas tran vq_SR7 FIND v(q_SR7) AT=$&tlim_SR
+meas tran vl_SR7 FIND v(q_SR7) AT=$&tlate_SR
+let ok_SR7 = (vq_SR7 gt 0.9) * (vl_SR7 gt 0.9)
+meas tran sk_SR8 TRIG v(d_SR8) VAL=0.9 RISE=1 TARG v(clk_SR8) VAL=0.9 RISE=2
+meas tran vq_SR8 FIND v(q_SR8) AT=$&tlim_SR
+meas tran vl_SR8 FIND v(q_SR8) AT=$&tlate_SR
+let ok_SR8 = (vq_SR8 gt 0.9) * (vl_SR8 gt 0.9)
+meas tran sk_SR9 TRIG v(d_SR9) VAL=0.9 RISE=1 TARG v(clk_SR9) VAL=0.9 RISE=2
+meas tran vq_SR9 FIND v(q_SR9) AT=$&tlim_SR
+meas tran vl_SR9 FIND v(q_SR9) AT=$&tlate_SR
+let ok_SR9 = (vq_SR9 gt 0.9) * (vl_SR9 gt 0.9)
+meas tran sk_SR10 TRIG v(d_SR10) VAL=0.9 RISE=1 TARG v(clk_SR10) VAL=0.9 RISE=2
+meas tran vq_SR10 FIND v(q_SR10) AT=$&tlim_SR
+meas tran vl_SR10 FIND v(q_SR10) AT=$&tlate_SR
+let ok_SR10 = (vq_SR10 gt 0.9) * (vl_SR10 gt 0.9)
+meas tran sk_SR11 TRIG v(d_SR11) VAL=0.9 RISE=1 TARG v(clk_SR11) VAL=0.9 RISE=2
+meas tran vq_SR11 FIND v(q_SR11) AT=$&tlim_SR
+meas tran vl_SR11 FIND v(q_SR11) AT=$&tlate_SR
+let ok_SR11 = (vq_SR11 gt 0.9) * (vl_SR11 gt 0.9)
+meas tran sk_SR12 TRIG v(d_SR12) VAL=0.9 RISE=1 TARG v(clk_SR12) VAL=0.9 RISE=2
+meas tran vq_SR12 FIND v(q_SR12) AT=$&tlim_SR
+meas tran vl_SR12 FIND v(q_SR12) AT=$&tlate_SR
+let ok_SR12 = (vq_SR12 gt 0.9) * (vl_SR12 gt 0.9)
+meas tran sk_SR13 TRIG v(d_SR13) VAL=0.9 RISE=1 TARG v(clk_SR13) VAL=0.9 RISE=2
+meas tran vq_SR13 FIND v(q_SR13) AT=$&tlim_SR
+meas tran vl_SR13 FIND v(q_SR13) AT=$&tlate_SR
+let ok_SR13 = (vq_SR13 gt 0.9) * (vl_SR13 gt 0.9)
+meas tran sk_SR14 TRIG v(d_SR14) VAL=0.9 RISE=1 TARG v(clk_SR14) VAL=0.9 RISE=2
+meas tran vq_SR14 FIND v(q_SR14) AT=$&tlim_SR
+meas tran vl_SR14 FIND v(q_SR14) AT=$&tlate_SR
+let ok_SR14 = (vq_SR14 gt 0.9) * (vl_SR14 gt 0.9)
+meas tran sk_SR15 TRIG v(d_SR15) VAL=0.9 RISE=1 TARG v(clk_SR15) VAL=0.9 RISE=2
+meas tran vq_SR15 FIND v(q_SR15) AT=$&tlim_SR
+meas tran vl_SR15 FIND v(q_SR15) AT=$&tlate_SR
+let ok_SR15 = (vq_SR15 gt 0.9) * (vl_SR15 gt 0.9)
+meas tran sk_SR16 TRIG v(d_SR16) VAL=0.9 RISE=1 TARG v(clk_SR16) VAL=0.9 RISE=2
+meas tran vq_SR16 FIND v(q_SR16) AT=$&tlim_SR
+meas tran vl_SR16 FIND v(q_SR16) AT=$&tlate_SR
+let ok_SR16 = (vq_SR16 gt 0.9) * (vl_SR16 gt 0.9)
+meas tran sk_SR17 TRIG v(d_SR17) VAL=0.9 RISE=1 TARG v(clk_SR17) VAL=0.9 RISE=2
+meas tran vq_SR17 FIND v(q_SR17) AT=$&tlim_SR
+meas tran vl_SR17 FIND v(q_SR17) AT=$&tlate_SR
+let ok_SR17 = (vq_SR17 gt 0.9) * (vl_SR17 gt 0.9)
+meas tran sk_SR18 TRIG v(d_SR18) VAL=0.9 RISE=1 TARG v(clk_SR18) VAL=0.9 RISE=2
+meas tran vq_SR18 FIND v(q_SR18) AT=$&tlim_SR
+meas tran vl_SR18 FIND v(q_SR18) AT=$&tlate_SR
+let ok_SR18 = (vq_SR18 gt 0.9) * (vl_SR18 gt 0.9)
+meas tran sk_SR19 TRIG v(d_SR19) VAL=0.9 RISE=1 TARG v(clk_SR19) VAL=0.9 RISE=2
+meas tran vq_SR19 FIND v(q_SR19) AT=$&tlim_SR
+meas tran vl_SR19 FIND v(q_SR19) AT=$&tlate_SR
+let ok_SR19 = (vq_SR19 gt 0.9) * (vl_SR19 gt 0.9)
+meas tran sk_SR20 TRIG v(d_SR20) VAL=0.9 RISE=1 TARG v(clk_SR20) VAL=0.9 RISE=2
+meas tran vq_SR20 FIND v(q_SR20) AT=$&tlim_SR
+meas tran vl_SR20 FIND v(q_SR20) AT=$&tlate_SR
+let ok_SR20 = (vq_SR20 gt 0.9) * (vl_SR20 gt 0.9)
+meas tran sk_SR21 TRIG v(d_SR21) VAL=0.9 RISE=1 TARG v(clk_SR21) VAL=0.9 RISE=2
+meas tran vq_SR21 FIND v(q_SR21) AT=$&tlim_SR
+meas tran vl_SR21 FIND v(q_SR21) AT=$&tlate_SR
+let ok_SR21 = (vq_SR21 gt 0.9) * (vl_SR21 gt 0.9)
+meas tran sk_SR22 TRIG v(d_SR22) VAL=0.9 RISE=1 TARG v(clk_SR22) VAL=0.9 RISE=2
+meas tran vq_SR22 FIND v(q_SR22) AT=$&tlim_SR
+meas tran vl_SR22 FIND v(q_SR22) AT=$&tlate_SR
+let ok_SR22 = (vq_SR22 gt 0.9) * (vl_SR22 gt 0.9)
+meas tran sk_SR23 TRIG v(d_SR23) VAL=0.9 RISE=1 TARG v(clk_SR23) VAL=0.9 RISE=2
+meas tran vq_SR23 FIND v(q_SR23) AT=$&tlim_SR
+meas tran vl_SR23 FIND v(q_SR23) AT=$&tlate_SR
+let ok_SR23 = (vq_SR23 gt 0.9) * (vl_SR23 gt 0.9)
+meas tran sk_SR24 TRIG v(d_SR24) VAL=0.9 RISE=1 TARG v(clk_SR24) VAL=0.9 RISE=2
+meas tran vq_SR24 FIND v(q_SR24) AT=$&tlim_SR
+meas tran vl_SR24 FIND v(q_SR24) AT=$&tlate_SR
+let ok_SR24 = (vq_SR24 gt 0.9) * (vl_SR24 gt 0.9)
+meas tran sk_SR25 TRIG v(d_SR25) VAL=0.9 RISE=1 TARG v(clk_SR25) VAL=0.9 RISE=2
+meas tran vq_SR25 FIND v(q_SR25) AT=$&tlim_SR
+meas tran vl_SR25 FIND v(q_SR25) AT=$&tlate_SR
+let ok_SR25 = (vq_SR25 gt 0.9) * (vl_SR25 gt 0.9)
+let tsetup_SR = sk_SR0
+let run_SR = 1
+if run_SR gt 0.5
+  if ok_SR1 gt 0.5
+    let tsetup_SR = sk_SR1
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR2 gt 0.5
+    let tsetup_SR = sk_SR2
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR3 gt 0.5
+    let tsetup_SR = sk_SR3
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR4 gt 0.5
+    let tsetup_SR = sk_SR4
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR5 gt 0.5
+    let tsetup_SR = sk_SR5
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR6 gt 0.5
+    let tsetup_SR = sk_SR6
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR7 gt 0.5
+    let tsetup_SR = sk_SR7
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR8 gt 0.5
+    let tsetup_SR = sk_SR8
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR9 gt 0.5
+    let tsetup_SR = sk_SR9
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR10 gt 0.5
+    let tsetup_SR = sk_SR10
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR11 gt 0.5
+    let tsetup_SR = sk_SR11
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR12 gt 0.5
+    let tsetup_SR = sk_SR12
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR13 gt 0.5
+    let tsetup_SR = sk_SR13
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR14 gt 0.5
+    let tsetup_SR = sk_SR14
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR15 gt 0.5
+    let tsetup_SR = sk_SR15
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR16 gt 0.5
+    let tsetup_SR = sk_SR16
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR17 gt 0.5
+    let tsetup_SR = sk_SR17
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR18 gt 0.5
+    let tsetup_SR = sk_SR18
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR19 gt 0.5
+    let tsetup_SR = sk_SR19
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR20 gt 0.5
+    let tsetup_SR = sk_SR20
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR21 gt 0.5
+    let tsetup_SR = sk_SR21
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR22 gt 0.5
+    let tsetup_SR = sk_SR22
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR23 gt 0.5
+    let tsetup_SR = sk_SR23
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR24 gt 0.5
+    let tsetup_SR = sk_SR24
+  else
+    let run_SR = 0
+  end
+end
+if run_SR gt 0.5
+  if ok_SR25 gt 0.5
+    let tsetup_SR = sk_SR25
+  else
+    let run_SR = 0
+  end
+end
+meas tran tclk_SF WHEN v(clk_SF0)=0.9 RISE=2
+meas tran tcq_SF TRIG v(clk_SF0) VAL=0.9 RISE=2 TARG v(q_SF0) VAL=0.9 FALL=1 TD=2.5n
+let tlim_SF = tclk_SF + 1.1*tcq_SF
+let tlate_SF = tclk_SF + 0.85e-9
+meas tran sk_SF0 TRIG v(d_SF0) VAL=0.9 FALL=1 TARG v(clk_SF0) VAL=0.9 RISE=2
+meas tran vq_SF0 FIND v(q_SF0) AT=$&tlim_SF
+meas tran vl_SF0 FIND v(q_SF0) AT=$&tlate_SF
+let ok_SF0 = (vq_SF0 lt 0.9) * (vl_SF0 lt 0.9)
+meas tran sk_SF1 TRIG v(d_SF1) VAL=0.9 FALL=1 TARG v(clk_SF1) VAL=0.9 RISE=2
+meas tran vq_SF1 FIND v(q_SF1) AT=$&tlim_SF
+meas tran vl_SF1 FIND v(q_SF1) AT=$&tlate_SF
+let ok_SF1 = (vq_SF1 lt 0.9) * (vl_SF1 lt 0.9)
+meas tran sk_SF2 TRIG v(d_SF2) VAL=0.9 FALL=1 TARG v(clk_SF2) VAL=0.9 RISE=2
+meas tran vq_SF2 FIND v(q_SF2) AT=$&tlim_SF
+meas tran vl_SF2 FIND v(q_SF2) AT=$&tlate_SF
+let ok_SF2 = (vq_SF2 lt 0.9) * (vl_SF2 lt 0.9)
+meas tran sk_SF3 TRIG v(d_SF3) VAL=0.9 FALL=1 TARG v(clk_SF3) VAL=0.9 RISE=2
+meas tran vq_SF3 FIND v(q_SF3) AT=$&tlim_SF
+meas tran vl_SF3 FIND v(q_SF3) AT=$&tlate_SF
+let ok_SF3 = (vq_SF3 lt 0.9) * (vl_SF3 lt 0.9)
+meas tran sk_SF4 TRIG v(d_SF4) VAL=0.9 FALL=1 TARG v(clk_SF4) VAL=0.9 RISE=2
+meas tran vq_SF4 FIND v(q_SF4) AT=$&tlim_SF
+meas tran vl_SF4 FIND v(q_SF4) AT=$&tlate_SF
+let ok_SF4 = (vq_SF4 lt 0.9) * (vl_SF4 lt 0.9)
+meas tran sk_SF5 TRIG v(d_SF5) VAL=0.9 FALL=1 TARG v(clk_SF5) VAL=0.9 RISE=2
+meas tran vq_SF5 FIND v(q_SF5) AT=$&tlim_SF
+meas tran vl_SF5 FIND v(q_SF5) AT=$&tlate_SF
+let ok_SF5 = (vq_SF5 lt 0.9) * (vl_SF5 lt 0.9)
+meas tran sk_SF6 TRIG v(d_SF6) VAL=0.9 FALL=1 TARG v(clk_SF6) VAL=0.9 RISE=2
+meas tran vq_SF6 FIND v(q_SF6) AT=$&tlim_SF
+meas tran vl_SF6 FIND v(q_SF6) AT=$&tlate_SF
+let ok_SF6 = (vq_SF6 lt 0.9) * (vl_SF6 lt 0.9)
+meas tran sk_SF7 TRIG v(d_SF7) VAL=0.9 FALL=1 TARG v(clk_SF7) VAL=0.9 RISE=2
+meas tran vq_SF7 FIND v(q_SF7) AT=$&tlim_SF
+meas tran vl_SF7 FIND v(q_SF7) AT=$&tlate_SF
+let ok_SF7 = (vq_SF7 lt 0.9) * (vl_SF7 lt 0.9)
+meas tran sk_SF8 TRIG v(d_SF8) VAL=0.9 FALL=1 TARG v(clk_SF8) VAL=0.9 RISE=2
+meas tran vq_SF8 FIND v(q_SF8) AT=$&tlim_SF
+meas tran vl_SF8 FIND v(q_SF8) AT=$&tlate_SF
+let ok_SF8 = (vq_SF8 lt 0.9) * (vl_SF8 lt 0.9)
+meas tran sk_SF9 TRIG v(d_SF9) VAL=0.9 FALL=1 TARG v(clk_SF9) VAL=0.9 RISE=2
+meas tran vq_SF9 FIND v(q_SF9) AT=$&tlim_SF
+meas tran vl_SF9 FIND v(q_SF9) AT=$&tlate_SF
+let ok_SF9 = (vq_SF9 lt 0.9) * (vl_SF9 lt 0.9)
+meas tran sk_SF10 TRIG v(d_SF10) VAL=0.9 FALL=1 TARG v(clk_SF10) VAL=0.9 RISE=2
+meas tran vq_SF10 FIND v(q_SF10) AT=$&tlim_SF
+meas tran vl_SF10 FIND v(q_SF10) AT=$&tlate_SF
+let ok_SF10 = (vq_SF10 lt 0.9) * (vl_SF10 lt 0.9)
+meas tran sk_SF11 TRIG v(d_SF11) VAL=0.9 FALL=1 TARG v(clk_SF11) VAL=0.9 RISE=2
+meas tran vq_SF11 FIND v(q_SF11) AT=$&tlim_SF
+meas tran vl_SF11 FIND v(q_SF11) AT=$&tlate_SF
+let ok_SF11 = (vq_SF11 lt 0.9) * (vl_SF11 lt 0.9)
+meas tran sk_SF12 TRIG v(d_SF12) VAL=0.9 FALL=1 TARG v(clk_SF12) VAL=0.9 RISE=2
+meas tran vq_SF12 FIND v(q_SF12) AT=$&tlim_SF
+meas tran vl_SF12 FIND v(q_SF12) AT=$&tlate_SF
+let ok_SF12 = (vq_SF12 lt 0.9) * (vl_SF12 lt 0.9)
+meas tran sk_SF13 TRIG v(d_SF13) VAL=0.9 FALL=1 TARG v(clk_SF13) VAL=0.9 RISE=2
+meas tran vq_SF13 FIND v(q_SF13) AT=$&tlim_SF
+meas tran vl_SF13 FIND v(q_SF13) AT=$&tlate_SF
+let ok_SF13 = (vq_SF13 lt 0.9) * (vl_SF13 lt 0.9)
+meas tran sk_SF14 TRIG v(d_SF14) VAL=0.9 FALL=1 TARG v(clk_SF14) VAL=0.9 RISE=2
+meas tran vq_SF14 FIND v(q_SF14) AT=$&tlim_SF
+meas tran vl_SF14 FIND v(q_SF14) AT=$&tlate_SF
+let ok_SF14 = (vq_SF14 lt 0.9) * (vl_SF14 lt 0.9)
+meas tran sk_SF15 TRIG v(d_SF15) VAL=0.9 FALL=1 TARG v(clk_SF15) VAL=0.9 RISE=2
+meas tran vq_SF15 FIND v(q_SF15) AT=$&tlim_SF
+meas tran vl_SF15 FIND v(q_SF15) AT=$&tlate_SF
+let ok_SF15 = (vq_SF15 lt 0.9) * (vl_SF15 lt 0.9)
+meas tran sk_SF16 TRIG v(d_SF16) VAL=0.9 FALL=1 TARG v(clk_SF16) VAL=0.9 RISE=2
+meas tran vq_SF16 FIND v(q_SF16) AT=$&tlim_SF
+meas tran vl_SF16 FIND v(q_SF16) AT=$&tlate_SF
+let ok_SF16 = (vq_SF16 lt 0.9) * (vl_SF16 lt 0.9)
+meas tran sk_SF17 TRIG v(d_SF17) VAL=0.9 FALL=1 TARG v(clk_SF17) VAL=0.9 RISE=2
+meas tran vq_SF17 FIND v(q_SF17) AT=$&tlim_SF
+meas tran vl_SF17 FIND v(q_SF17) AT=$&tlate_SF
+let ok_SF17 = (vq_SF17 lt 0.9) * (vl_SF17 lt 0.9)
+meas tran sk_SF18 TRIG v(d_SF18) VAL=0.9 FALL=1 TARG v(clk_SF18) VAL=0.9 RISE=2
+meas tran vq_SF18 FIND v(q_SF18) AT=$&tlim_SF
+meas tran vl_SF18 FIND v(q_SF18) AT=$&tlate_SF
+let ok_SF18 = (vq_SF18 lt 0.9) * (vl_SF18 lt 0.9)
+meas tran sk_SF19 TRIG v(d_SF19) VAL=0.9 FALL=1 TARG v(clk_SF19) VAL=0.9 RISE=2
+meas tran vq_SF19 FIND v(q_SF19) AT=$&tlim_SF
+meas tran vl_SF19 FIND v(q_SF19) AT=$&tlate_SF
+let ok_SF19 = (vq_SF19 lt 0.9) * (vl_SF19 lt 0.9)
+meas tran sk_SF20 TRIG v(d_SF20) VAL=0.9 FALL=1 TARG v(clk_SF20) VAL=0.9 RISE=2
+meas tran vq_SF20 FIND v(q_SF20) AT=$&tlim_SF
+meas tran vl_SF20 FIND v(q_SF20) AT=$&tlate_SF
+let ok_SF20 = (vq_SF20 lt 0.9) * (vl_SF20 lt 0.9)
+meas tran sk_SF21 TRIG v(d_SF21) VAL=0.9 FALL=1 TARG v(clk_SF21) VAL=0.9 RISE=2
+meas tran vq_SF21 FIND v(q_SF21) AT=$&tlim_SF
+meas tran vl_SF21 FIND v(q_SF21) AT=$&tlate_SF
+let ok_SF21 = (vq_SF21 lt 0.9) * (vl_SF21 lt 0.9)
+meas tran sk_SF22 TRIG v(d_SF22) VAL=0.9 FALL=1 TARG v(clk_SF22) VAL=0.9 RISE=2
+meas tran vq_SF22 FIND v(q_SF22) AT=$&tlim_SF
+meas tran vl_SF22 FIND v(q_SF22) AT=$&tlate_SF
+let ok_SF22 = (vq_SF22 lt 0.9) * (vl_SF22 lt 0.9)
+meas tran sk_SF23 TRIG v(d_SF23) VAL=0.9 FALL=1 TARG v(clk_SF23) VAL=0.9 RISE=2
+meas tran vq_SF23 FIND v(q_SF23) AT=$&tlim_SF
+meas tran vl_SF23 FIND v(q_SF23) AT=$&tlate_SF
+let ok_SF23 = (vq_SF23 lt 0.9) * (vl_SF23 lt 0.9)
+meas tran sk_SF24 TRIG v(d_SF24) VAL=0.9 FALL=1 TARG v(clk_SF24) VAL=0.9 RISE=2
+meas tran vq_SF24 FIND v(q_SF24) AT=$&tlim_SF
+meas tran vl_SF24 FIND v(q_SF24) AT=$&tlate_SF
+let ok_SF24 = (vq_SF24 lt 0.9) * (vl_SF24 lt 0.9)
+meas tran sk_SF25 TRIG v(d_SF25) VAL=0.9 FALL=1 TARG v(clk_SF25) VAL=0.9 RISE=2
+meas tran vq_SF25 FIND v(q_SF25) AT=$&tlim_SF
+meas tran vl_SF25 FIND v(q_SF25) AT=$&tlate_SF
+let ok_SF25 = (vq_SF25 lt 0.9) * (vl_SF25 lt 0.9)
+let tsetup_SF = sk_SF0
+let run_SF = 1
+if run_SF gt 0.5
+  if ok_SF1 gt 0.5
+    let tsetup_SF = sk_SF1
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF2 gt 0.5
+    let tsetup_SF = sk_SF2
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF3 gt 0.5
+    let tsetup_SF = sk_SF3
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF4 gt 0.5
+    let tsetup_SF = sk_SF4
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF5 gt 0.5
+    let tsetup_SF = sk_SF5
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF6 gt 0.5
+    let tsetup_SF = sk_SF6
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF7 gt 0.5
+    let tsetup_SF = sk_SF7
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF8 gt 0.5
+    let tsetup_SF = sk_SF8
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF9 gt 0.5
+    let tsetup_SF = sk_SF9
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF10 gt 0.5
+    let tsetup_SF = sk_SF10
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF11 gt 0.5
+    let tsetup_SF = sk_SF11
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF12 gt 0.5
+    let tsetup_SF = sk_SF12
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF13 gt 0.5
+    let tsetup_SF = sk_SF13
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF14 gt 0.5
+    let tsetup_SF = sk_SF14
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF15 gt 0.5
+    let tsetup_SF = sk_SF15
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF16 gt 0.5
+    let tsetup_SF = sk_SF16
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF17 gt 0.5
+    let tsetup_SF = sk_SF17
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF18 gt 0.5
+    let tsetup_SF = sk_SF18
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF19 gt 0.5
+    let tsetup_SF = sk_SF19
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF20 gt 0.5
+    let tsetup_SF = sk_SF20
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF21 gt 0.5
+    let tsetup_SF = sk_SF21
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF22 gt 0.5
+    let tsetup_SF = sk_SF22
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF23 gt 0.5
+    let tsetup_SF = sk_SF23
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF24 gt 0.5
+    let tsetup_SF = sk_SF24
+  else
+    let run_SF = 0
+  end
+end
+if run_SF gt 0.5
+  if ok_SF25 gt 0.5
+    let tsetup_SF = sk_SF25
+  else
+    let run_SF = 0
+  end
+end
+let tsetup = tsetup_SR
+if tsetup_SF gt tsetup
+  let tsetup = tsetup_SF
+end
+print tcq_SR tsetup_SR tcq_SF tsetup_SF tsetup
+print tcq_SR tsetup_SR tcq_SF tsetup_SF tsetup sk_SR0 ok_SR0 sk_SR1 ok_SR1 sk_SR2 ok_SR2 sk_SR3 ok_SR3 sk_SR4 ok_SR4 sk_SR5 ok_SR5 sk_SR6 ok_SR6 sk_SR7 ok_SR7 sk_SR8 ok_SR8 sk_SR9 ok_SR9 sk_SR10 ok_SR10 sk_SR11 ok_SR11 sk_SR12 ok_SR12 sk_SR13 ok_SR13 sk_SR14 ok_SR14 sk_SR15 ok_SR15 sk_SR16 ok_SR16 sk_SR17 ok_SR17 sk_SR18 ok_SR18 sk_SR19 ok_SR19 sk_SR20 ok_SR20 sk_SR21 ok_SR21 sk_SR22 ok_SR22 sk_SR23 ok_SR23 sk_SR24 ok_SR24 sk_SR25 ok_SR25 sk_SF0 ok_SF0 sk_SF1 ok_SF1 sk_SF2 ok_SF2 sk_SF3 ok_SF3 sk_SF4 ok_SF4 sk_SF5 ok_SF5 sk_SF6 ok_SF6 sk_SF7 ok_SF7 sk_SF8 ok_SF8 sk_SF9 ok_SF9 sk_SF10 ok_SF10 sk_SF11 ok_SF11 sk_SF12 ok_SF12 sk_SF13 ok_SF13 sk_SF14 ok_SF14 sk_SF15 ok_SF15 sk_SF16 ok_SF16 sk_SF17 ok_SF17 sk_SF18 ok_SF18 sk_SF19 ok_SF19 sk_SF20 ok_SF20 sk_SF21 ok_SF21 sk_SF22 ok_SF22 sk_SF23 ok_SF23 sk_SF24 ok_SF24 sk_SF25 ok_SF25 > dff_tg_setup_post_results.txt
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q4-TG-DFF-setup-SR-POSTLAYOUT"
+plot v(clk_SR0) v(q_SR0) v(q_SR4) v(q_SR8) v(q_SR12) v(q_SR16) v(q_SR18) v(q_SR20) v(q_SR22) v(q_SR24) xlimit 2.7n 3.8n
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q4-TG-DFF-setup-SF-POSTLAYOUT"
+plot v(clk_SF0) v(q_SF0) v(q_SF4) v(q_SF8) v(q_SF12) v(q_SF16) v(q_SF18) v(q_SF20) v(q_SF22) v(q_SF24) xlimit 2.7n 3.8n
+.endc
+.end

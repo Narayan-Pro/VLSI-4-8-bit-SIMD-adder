@@ -1,0 +1,160 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../cells_post.lib
+.include ../../../Layout/netlists/CLA4REG_TOP.spice
+
+Vdrv vdrv 0 DC 1.8
+VddT0 vddT0 0 DC 1.8
+VckT0 cksT0 0 PULSE(0 1.8 1.1995e-09 50p 50p 5.6250e-10 1.2250e-09)
+XCK1T0 cksT0 cknT0 vdrv 0 INV wp=3.6u wn=1.8u
+XCK2T0 cknT0 clkT0 vdrv 0 INV wp=14.4u wn=7.2u
+VA0T0 as0T0 0 PWL(0.0000e+00 0 1.8375e-09 0 1.8885e-09 1.8 7.9625e-09 1.8 8.0135e-09 0 9.1875e-09 0 9.2385e-09 1.8 1.0412e-08 1.8 1.0464e-08 0 1.1637e-08 0 1.1689e-08 1.8 1.2862e-08 1.8 1.2914e-08 0 1.4087e-08 0 1.4139e-08 1.8 1.6537e-08 1.8 1.6589e-08 0)
+VB0T0 bs0T0 0 PWL(0.0000e+00 0 5.5125e-09 0 5.5635e-09 1.8 6.7375e-09 1.8 6.7885e-09 0 1.1637e-08 0 1.1689e-08 1.8 1.2862e-08 1.8 1.2914e-08 0 1.5312e-08 0 1.5364e-08 1.8 1.7762e-08 1.8 1.7814e-08 0)
+XB1IA0T0 as0T0 IA0T0_n vdrv 0 INV
+XB2IA0T0 IA0T0_n A0T0 vdrv 0 INV
+XB1IB0T0 bs0T0 IB0T0_n vdrv 0 INV
+XB2IB0T0 IB0T0_n B0T0 vdrv 0 INV
+VA1T0 as1T0 0 PWL(0.0000e+00 0 1.8375e-09 0 1.8885e-09 1.8 1.2862e-08 1.8 1.2914e-08 0 1.5312e-08 0 1.5364e-08 1.8 1.7762e-08 1.8 1.7814e-08 0)
+VB1T0 bs1T0 0 PWL(0.0000e+00 0 1.4087e-08 0 1.4139e-08 1.8 1.7762e-08 1.8 1.7814e-08 0)
+XB1IA1T0 as1T0 IA1T0_n vdrv 0 INV
+XB2IA1T0 IA1T0_n A1T0 vdrv 0 INV
+XB1IB1T0 bs1T0 IB1T0_n vdrv 0 INV
+XB2IB1T0 IB1T0_n B1T0 vdrv 0 INV
+VA2T0 as2T0 0 PWL(0.0000e+00 0 1.8375e-09 0 1.8885e-09 1.8 1.2862e-08 1.8 1.2914e-08 0 1.4087e-08 0 1.4139e-08 1.8 1.7762e-08 1.8 1.7814e-08 0)
+VB2T0 bs2T0 0 PWL(0.0000e+00 0 1.5312e-08 0 1.5364e-08 1.8 1.6537e-08 1.8 1.6589e-08 0)
+XB1IA2T0 as2T0 IA2T0_n vdrv 0 INV
+XB2IA2T0 IA2T0_n A2T0 vdrv 0 INV
+XB1IB2T0 bs2T0 IB2T0_n vdrv 0 INV
+XB2IB2T0 IB2T0_n B2T0 vdrv 0 INV
+VA3T0 as3T0 0 PWL(0.0000e+00 0 1.8375e-09 0 1.8885e-09 1.8 1.1637e-08 1.8 1.1689e-08 0 1.2862e-08 0 1.2914e-08 1.8 1.4087e-08 1.8 1.4139e-08 0 1.5312e-08 0 1.5364e-08 1.8 1.6537e-08 1.8 1.6589e-08 0)
+VB3T0 bs3T0 0 PWL(0.0000e+00 0 1.2862e-08 0 1.2914e-08 1.8 1.6537e-08 1.8 1.6589e-08 0)
+XB1IA3T0 as3T0 IA3T0_n vdrv 0 INV
+XB2IA3T0 IA3T0_n A3T0 vdrv 0 INV
+XB1IB3T0 bs3T0 IB3T0_n vdrv 0 INV
+XB2IB3T0 IB3T0_n B3T0 vdrv 0 INV
+VC0T0 cs0T0 0 PWL(0.0000e+00 0 3.0625e-09 0 3.1135e-09 1.8 4.2875e-09 1.8 4.3385e-09 0 7.9625e-09 0 8.0135e-09 1.8 1.1637e-08 1.8 1.1689e-08 0 1.4087e-08 0 1.4139e-08 1.8 1.6537e-08 1.8 1.6589e-08 0)
+XB1IC0T0 cs0T0 IC0T0_n vdrv 0 INV
+XB2IC0T0 IC0T0_n C0T0 vdrv 0 INV
+XDUTT0 vddT0 0 A0T0 A1T0 A2T0 A3T0 B0T0 B1T0 B2T0 B3T0 C0T0 clkT0 S0T0 S1T0 S2T0 S3T0 C4T0 CLA4REG_TOP
+XLS0T0 S0T0 SL0T0 vddT0 0 INV
+XLS1T0 S1T0 SL1T0 vddT0 0 INV
+XLS2T0 S2T0 SL2T0 vddT0 0 INV
+XLS3T0 S3T0 SL3T0 vddT0 0 INV
+XLC4T0 C4T0 C4LT0 vddT0 0 INV
+
+.tran 1p 2.2417e-08 0 2p
+.control
+run
+meas tran vS0_0T0 FIND v(S0T0) AT=3.6750e-09
+meas tran vS1_0T0 FIND v(S1T0) AT=3.6750e-09
+meas tran vS2_0T0 FIND v(S2T0) AT=3.6750e-09
+meas tran vS3_0T0 FIND v(S3T0) AT=3.6750e-09
+meas tran vC4_0T0 FIND v(C4T0) AT=3.6750e-09
+let got_0T0 = (vS0_0T0 gt 0.9) + 2*(vS1_0T0 gt 0.9) + 4*(vS2_0T0 gt 0.9) + 8*(vS3_0T0 gt 0.9) + 16*(vC4_0T0 gt 0.9)
+let ok_0T0 = got_0T0 eq 0
+meas tran vS0_1T0 FIND v(S0T0) AT=4.9000e-09
+meas tran vS1_1T0 FIND v(S1T0) AT=4.9000e-09
+meas tran vS2_1T0 FIND v(S2T0) AT=4.9000e-09
+meas tran vS3_1T0 FIND v(S3T0) AT=4.9000e-09
+meas tran vC4_1T0 FIND v(C4T0) AT=4.9000e-09
+let got_1T0 = (vS0_1T0 gt 0.9) + 2*(vS1_1T0 gt 0.9) + 4*(vS2_1T0 gt 0.9) + 8*(vS3_1T0 gt 0.9) + 16*(vC4_1T0 gt 0.9)
+let ok_1T0 = got_1T0 eq 15
+meas tran vS0_2T0 FIND v(S0T0) AT=6.1250e-09
+meas tran vS1_2T0 FIND v(S1T0) AT=6.1250e-09
+meas tran vS2_2T0 FIND v(S2T0) AT=6.1250e-09
+meas tran vS3_2T0 FIND v(S3T0) AT=6.1250e-09
+meas tran vC4_2T0 FIND v(C4T0) AT=6.1250e-09
+let got_2T0 = (vS0_2T0 gt 0.9) + 2*(vS1_2T0 gt 0.9) + 4*(vS2_2T0 gt 0.9) + 8*(vS3_2T0 gt 0.9) + 16*(vC4_2T0 gt 0.9)
+let ok_2T0 = got_2T0 eq 16
+meas tran vS0_3T0 FIND v(S0T0) AT=7.3500e-09
+meas tran vS1_3T0 FIND v(S1T0) AT=7.3500e-09
+meas tran vS2_3T0 FIND v(S2T0) AT=7.3500e-09
+meas tran vS3_3T0 FIND v(S3T0) AT=7.3500e-09
+meas tran vC4_3T0 FIND v(C4T0) AT=7.3500e-09
+let got_3T0 = (vS0_3T0 gt 0.9) + 2*(vS1_3T0 gt 0.9) + 4*(vS2_3T0 gt 0.9) + 8*(vS3_3T0 gt 0.9) + 16*(vC4_3T0 gt 0.9)
+let ok_3T0 = got_3T0 eq 15
+meas tran vS0_4T0 FIND v(S0T0) AT=8.5750e-09
+meas tran vS1_4T0 FIND v(S1T0) AT=8.5750e-09
+meas tran vS2_4T0 FIND v(S2T0) AT=8.5750e-09
+meas tran vS3_4T0 FIND v(S3T0) AT=8.5750e-09
+meas tran vC4_4T0 FIND v(C4T0) AT=8.5750e-09
+let got_4T0 = (vS0_4T0 gt 0.9) + 2*(vS1_4T0 gt 0.9) + 4*(vS2_4T0 gt 0.9) + 8*(vS3_4T0 gt 0.9) + 16*(vC4_4T0 gt 0.9)
+let ok_4T0 = got_4T0 eq 16
+meas tran vS0_5T0 FIND v(S0T0) AT=9.8000e-09
+meas tran vS1_5T0 FIND v(S1T0) AT=9.8000e-09
+meas tran vS2_5T0 FIND v(S2T0) AT=9.8000e-09
+meas tran vS3_5T0 FIND v(S3T0) AT=9.8000e-09
+meas tran vC4_5T0 FIND v(C4T0) AT=9.8000e-09
+let got_5T0 = (vS0_5T0 gt 0.9) + 2*(vS1_5T0 gt 0.9) + 4*(vS2_5T0 gt 0.9) + 8*(vS3_5T0 gt 0.9) + 16*(vC4_5T0 gt 0.9)
+let ok_5T0 = got_5T0 eq 15
+meas tran vS0_6T0 FIND v(S0T0) AT=1.1025e-08
+meas tran vS1_6T0 FIND v(S1T0) AT=1.1025e-08
+meas tran vS2_6T0 FIND v(S2T0) AT=1.1025e-08
+meas tran vS3_6T0 FIND v(S3T0) AT=1.1025e-08
+meas tran vC4_6T0 FIND v(C4T0) AT=1.1025e-08
+let got_6T0 = (vS0_6T0 gt 0.9) + 2*(vS1_6T0 gt 0.9) + 4*(vS2_6T0 gt 0.9) + 8*(vS3_6T0 gt 0.9) + 16*(vC4_6T0 gt 0.9)
+let ok_6T0 = got_6T0 eq 15
+meas tran vS0_7T0 FIND v(S0T0) AT=1.2250e-08
+meas tran vS1_7T0 FIND v(S1T0) AT=1.2250e-08
+meas tran vS2_7T0 FIND v(S2T0) AT=1.2250e-08
+meas tran vS3_7T0 FIND v(S3T0) AT=1.2250e-08
+meas tran vC4_7T0 FIND v(C4T0) AT=1.2250e-08
+let got_7T0 = (vS0_7T0 gt 0.9) + 2*(vS1_7T0 gt 0.9) + 4*(vS2_7T0 gt 0.9) + 8*(vS3_7T0 gt 0.9) + 16*(vC4_7T0 gt 0.9)
+let ok_7T0 = got_7T0 eq 16
+meas tran vS0_8T0 FIND v(S0T0) AT=1.3475e-08
+meas tran vS1_8T0 FIND v(S1T0) AT=1.3475e-08
+meas tran vS2_8T0 FIND v(S2T0) AT=1.3475e-08
+meas tran vS3_8T0 FIND v(S3T0) AT=1.3475e-08
+meas tran vC4_8T0 FIND v(C4T0) AT=1.3475e-08
+let got_8T0 = (vS0_8T0 gt 0.9) + 2*(vS1_8T0 gt 0.9) + 4*(vS2_8T0 gt 0.9) + 8*(vS3_8T0 gt 0.9) + 16*(vC4_8T0 gt 0.9)
+let ok_8T0 = got_8T0 eq 15
+meas tran vS0_9T0 FIND v(S0T0) AT=1.4700e-08
+meas tran vS1_9T0 FIND v(S1T0) AT=1.4700e-08
+meas tran vS2_9T0 FIND v(S2T0) AT=1.4700e-08
+meas tran vS3_9T0 FIND v(S3T0) AT=1.4700e-08
+meas tran vC4_9T0 FIND v(C4T0) AT=1.4700e-08
+let got_9T0 = (vS0_9T0 gt 0.9) + 2*(vS1_9T0 gt 0.9) + 4*(vS2_9T0 gt 0.9) + 8*(vS3_9T0 gt 0.9) + 16*(vC4_9T0 gt 0.9)
+let ok_9T0 = got_9T0 eq 8
+meas tran vS0_10T0 FIND v(S0T0) AT=1.5925e-08
+meas tran vS1_10T0 FIND v(S1T0) AT=1.5925e-08
+meas tran vS2_10T0 FIND v(S2T0) AT=1.5925e-08
+meas tran vS3_10T0 FIND v(S3T0) AT=1.5925e-08
+meas tran vC4_10T0 FIND v(C4T0) AT=1.5925e-08
+let got_10T0 = (vS0_10T0 gt 0.9) + 2*(vS1_10T0 gt 0.9) + 4*(vS2_10T0 gt 0.9) + 8*(vS3_10T0 gt 0.9) + 16*(vC4_10T0 gt 0.9)
+let ok_10T0 = got_10T0 eq 16
+meas tran vS0_11T0 FIND v(S0T0) AT=1.7150e-08
+meas tran vS1_11T0 FIND v(S1T0) AT=1.7150e-08
+meas tran vS2_11T0 FIND v(S2T0) AT=1.7150e-08
+meas tran vS3_11T0 FIND v(S3T0) AT=1.7150e-08
+meas tran vC4_11T0 FIND v(C4T0) AT=1.7150e-08
+let got_11T0 = (vS0_11T0 gt 0.9) + 2*(vS1_11T0 gt 0.9) + 4*(vS2_11T0 gt 0.9) + 8*(vS3_11T0 gt 0.9) + 16*(vC4_11T0 gt 0.9)
+let ok_11T0 = got_11T0 eq 16
+meas tran vS0_12T0 FIND v(S0T0) AT=1.8375e-08
+meas tran vS1_12T0 FIND v(S1T0) AT=1.8375e-08
+meas tran vS2_12T0 FIND v(S2T0) AT=1.8375e-08
+meas tran vS3_12T0 FIND v(S3T0) AT=1.8375e-08
+meas tran vC4_12T0 FIND v(C4T0) AT=1.8375e-08
+let got_12T0 = (vS0_12T0 gt 0.9) + 2*(vS1_12T0 gt 0.9) + 4*(vS2_12T0 gt 0.9) + 8*(vS3_12T0 gt 0.9) + 16*(vC4_12T0 gt 0.9)
+let ok_12T0 = got_12T0 eq 31
+meas tran vS0_13T0 FIND v(S0T0) AT=1.9600e-08
+meas tran vS1_13T0 FIND v(S1T0) AT=1.9600e-08
+meas tran vS2_13T0 FIND v(S2T0) AT=1.9600e-08
+meas tran vS3_13T0 FIND v(S3T0) AT=1.9600e-08
+meas tran vC4_13T0 FIND v(C4T0) AT=1.9600e-08
+let got_13T0 = (vS0_13T0 gt 0.9) + 2*(vS1_13T0 gt 0.9) + 4*(vS2_13T0 gt 0.9) + 8*(vS3_13T0 gt 0.9) + 16*(vC4_13T0 gt 0.9)
+let ok_13T0 = got_13T0 eq 9
+meas tran vS0_14T0 FIND v(S0T0) AT=2.0825e-08
+meas tran vS1_14T0 FIND v(S1T0) AT=2.0825e-08
+meas tran vS2_14T0 FIND v(S2T0) AT=2.0825e-08
+meas tran vS3_14T0 FIND v(S3T0) AT=2.0825e-08
+meas tran vC4_14T0 FIND v(C4T0) AT=2.0825e-08
+let got_14T0 = (vS0_14T0 gt 0.9) + 2*(vS1_14T0 gt 0.9) + 4*(vS2_14T0 gt 0.9) + 8*(vS3_14T0 gt 0.9) + 16*(vC4_14T0 gt 0.9)
+let ok_14T0 = got_14T0 eq 0
+let npassT0 = ok_0T0 + ok_1T0 + ok_2T0 + ok_3T0 + ok_4T0 + ok_5T0 + ok_6T0 + ok_7T0 + ok_8T0 + ok_9T0 + ok_10T0 + ok_11T0 + ok_12T0 + ok_13T0 + ok_14T0
+meas tran iavg_T0 AVG i(vddT0) FROM=1.2250e-09 TO=2.0825e-08
+let p_T0 = -1.8*iavg_T0
+print npassT0 p_T0
+print npassT0 p_T0 > cla4reg_post_T1.225_D0.5_results.txt
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q10-CLA4REG-T1.225ns-duty0.5-POSTLAYOUT"
+plot v(clkT0)+10 v(C0T0)+8 v(C4T0)+6 v(S3T0)+4 v(S1T0)+2 v(S0T0)
+.endc
+.end

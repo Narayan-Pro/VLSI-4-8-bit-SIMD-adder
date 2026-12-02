@@ -1,0 +1,29 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../cells_post.lib
+
+Vdd vdd 0 DC 1.8
+Vc cs 0 PULSE(0 1.8 0.5n 50p 50p 0.95n 2n)
+Vp ps 0 PULSE(0 1.8 4.25n 50p 50p 3.95n 8n)
+XCB1 cs cn vdd 0 INV
+XCB2 cn c vdd 0 INV wp=3.6u wn=0.45u
+XB1P ps P_n vdd 0 INV
+XB2P P_n p vdd 0 INV
+XB3P p pb vdd 0 INV
+
+XDUT c p pb s vdd 0 TGXOR
+XL s 0 q qb vdd 0 DFF_TG
+
+.tran 1p 8.5n
+.control
+run
+meas tran tc_lh_p0 TRIG v(c) VAL=0.9 RISE=1 TARG v(s) VAL=0.9 RISE=1
+meas tran tc_hl_p0 TRIG v(c) VAL=0.9 FALL=1 TARG v(s) VAL=0.9 FALL=1
+
+meas tran tc_hl_p1 TRIG v(c) VAL=0.9 RISE=3 TARG v(s) VAL=0.9 FALL=3
+meas tran tc_lh_p1 TRIG v(c) VAL=0.9 FALL=3 TARG v(s) VAL=0.9 RISE=4
+print tc_lh_p0 tc_hl_p0 tc_lh_p1 tc_hl_p1
+print tc_lh_p0 tc_hl_p0 tc_lh_p1 tc_hl_p1 > sum_xor_post_results.txt
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q3-Sum-TG-XOR-POSTLAYOUT"
+plot v(p)+6 v(pb)+4 v(c)+2 v(s)
+.endc
+.end

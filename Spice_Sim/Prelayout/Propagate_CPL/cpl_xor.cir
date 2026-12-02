@@ -1,0 +1,40 @@
+* Aditya Narayan Gaur - 2025102104
+.include ../TSMC_180nm.txt
+.include ../cells.lib
+
+Vdd vdd 0 DC 1.8
+Va as 0 PULSE(0 1.8 1n 50p 50p 1.95n 4n)
+Vb bs 0 PULSE(0 1.8 2n 50p 50p 3.95n 8n)
+XB1A as A_n vdd 0 INV
+XB2A A_n a vdd 0 INV
+XB3A a ab vdd 0 INV
+XB1B bs B_n vdd 0 INV
+XB2B B_n b vdd 0 INV
+XB3B b bb vdd 0 INV
+
+XDUT a ab b bb p pb vdd 0 CPLXOR
+
+ML1 0 p 0 0 CMOSN L=0.18u W=1.8u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+ML2 0 p 0 0 CMOSN L=0.18u W=1.8u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+ML3 0 p 0 0 CMOSN L=0.18u W=2.7u AS=1.215p AD=1.215p PS=6.3u PD=6.3u
+ML4 0 p 0 0 CMOSN L=0.18u W=2.7u AS=1.215p AD=1.215p PS=6.3u PD=6.3u
+XLS 0 p pb sx vdd 0 TGXOR
+XLSI sx sxl vdd 0 INV
+
+.tran 1p 9n
+.control
+run
+meas tran tplh_a TRIG v(a) VAL=0.9 RISE=1 TARG v(p) VAL=0.9 RISE=1
+meas tran tphl_b TRIG v(b) VAL=0.9 RISE=1 TARG v(p) VAL=0.9 FALL=1
+meas tran tplh_a2 TRIG v(a) VAL=0.9 FALL=1 TARG v(p) VAL=0.9 RISE=2
+meas tran tphl_a TRIG v(a) VAL=0.9 RISE=2 TARG v(p) VAL=0.9 FALL=2
+meas tran tplh_b TRIG v(b) VAL=0.9 FALL=1 TARG v(p) VAL=0.9 RISE=3
+meas tran tphl_a2 TRIG v(a) VAL=0.9 FALL=2 TARG v(p) VAL=0.9 FALL=3
+print tplh_a tplh_a2 tplh_b tphl_a tphl_a2 tphl_b
+print tplh_a tplh_a2 tplh_b tphl_a tphl_a2 tphl_b > cpl_xor_results.txt
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q3-Propagate-CPL-XOR"
+plot v(a)+6 v(b)+4 v(p)+2 v(pb)
+set curplottitle="Aditya-Narayan-Gaur-2025102104-Q3-Propagate-CPL-internal-nodes"
+plot v(xdut.z)+2 v(xdut.zb) xlimit 0.5n 7.5n
+.endc
+.end
