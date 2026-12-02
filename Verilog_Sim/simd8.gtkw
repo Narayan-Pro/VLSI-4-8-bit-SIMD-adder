@@ -1,0 +1,38 @@
+[*] GTKWave save file - Aditya Narayan Gaur - 2025102104
+[dumpfile] "tb_simd8.vcd"
+[timestart] 0
+[size] 1600 900
+[sst_width] 200
+[signals_width] 260
+@200
+-Clock & inputs
+@28
+tb_simd8.clk
+@28
+tb_simd8.simd_mode
+@22
+tb_simd8.a[7:0]
+@22
+tb_simd8.b[7:0]
+@28
+tb_simd8.cin0
+@200
+-Carry gating (after input FFs)
+@28
+tb_simd8.dut.u_simd.cout0
+@28
+tb_simd8.dut.u_simd.cin1
+@200
+-Registered outputs
+@28
+tb_simd8.cout1
+@28
+tb_simd8.cout0
+@22
+tb_simd8.sum[7:0]
+@200
+-Golden model
+@22
+tb_simd8.exp2[9:0]
+@22
+tb_simd8.errors

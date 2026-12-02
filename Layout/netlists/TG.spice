@@ -1,0 +1,22 @@
+.subckt TG a b en enb vdd gnd
+M1000 b enb a vdd pfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.729p ps=3.42u
+M1001 b en a Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.729p ps=3.42u
+C0 vdd enb 0.09136f
+C1 vdd a 0.05065f
+C2 vdd b 0.05065f
+C3 enb a 0.06186f
+C4 enb b 0.14401f
+C5 enb en 0.03106f
+C6 a en 0.2471f
+C7 a gnd 0.01375f
+C8 b en 0.24919f
+C9 b gnd 0.01375f
+C10 gnd 0 0.23313f
+C11 en 0 0.28981f
+C12 b 0 0.29314f
+C13 a 0 0.24462f
+C14 enb 0 0.1331f
+C15 vdd 0 1.6785f
+.ends

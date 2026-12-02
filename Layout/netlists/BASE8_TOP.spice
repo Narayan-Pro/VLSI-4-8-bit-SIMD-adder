@@ -1,0 +1,1855 @@
+.subckt BASE8_TOP vdd gnd a0 a1 a2 a3 a4 a5 a6 a7 ab0 ab1 ab2 ab3 ab4 ab5 ab6 ab7
++ b0 b1 b2 b3 b4 b5 b6 b7 bb0 bb1 bb2 bb3 bb4 bb5 bb6 bb7 c0 ck s0 s1 s2 s3 s4 s5
++ s6 s7 co0 co1 x40 clkd
+M1000 s3 XL_XS3/p XL_XS3/c vdd pfet w=0.9u l=0.18u
++  ad=0.9315p pd=3.06u as=0.729p ps=3.42u
+M1001 XL_XS3/p XL_XS3/c s3 vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0.9315p ps=3.06u
+M1002 XL_XS3/pb XL_XS3/c s3 Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.567p ps=2.16u
+M1003 s3 XL_XS3/pb XL_XS3/c Gnd nfet w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.729p ps=3.42u
+M1004 XL_XP0/zb b0 ab0 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1005 ab0 bb0 XL_XP0/z Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1006 a0 bb0 XL_XP0/zb Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1007 XL_XS0/pb XL_XP0/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=2.268p ps=4.86u
+M1008 XL_XP0/z b0 a0 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1009 XL_XP0/zb XL_XP0/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0.2268p ps=1.62u
+M1010 XL_XS0/pb XL_XP0/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1011 gnd XL_XP0/z XL_XS0/p Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1012 vdd XL_XP0/z XL_XS0/p vdd pfet w=3.6u l=0.18u
++  ad=2.268p pd=4.86u as=2.916p ps=8.82u
+M1013 vdd XL_XP0/zb XL_XP0/z vdd pfet w=0.36u l=0.18u
++  ad=0.2268p pd=1.62u as=0.2916p ps=2.34u
+M1014 XL_XP1/zb b1 ab1 Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=2.268p ps=6.12u
+M1015 ab1 bb1 XL_XP1/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1016 a1 bb1 XL_XP1/zb Gnd nfet w=1.8u l=0.18u
++  ad=2.916p pd=10.44u as=0 ps=0
+M1017 XL_XS1/pb XL_XP1/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0.11658n ps=0.36864m
+M1018 XL_XP1/z b1 a1 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1019 XL_XP1/zb XL_XP1/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1020 XL_XS1/pb XL_XP1/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=2.187p pd=8.64u as=60.91201p ps=0.19584m
+M1021 gnd XL_XP1/z XL_XS1/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1022 vdd XL_XP1/z XL_XS1/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=4.374p ps=14.04u
+M1023 vdd XL_XP1/zb XL_XP1/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1024 XL_XP3/zb b3 ab3 Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=2.268p ps=6.12u
+M1025 ab3 bb3 XL_XP3/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1026 a3 bb3 XL_XP3/zb Gnd nfet w=1.8u l=0.18u
++  ad=2.916p pd=10.44u as=0 ps=0
+M1027 XL_XS3/pb XL_XP3/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1028 XL_XP3/z b3 a3 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1029 XL_XP3/zb XL_XP3/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1030 XL_XS3/pb XL_XP3/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=2.187p pd=8.64u as=0 ps=0
+M1031 gnd XL_XP3/z XL_XS3/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1032 vdd XL_XP3/z XL_XS3/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=4.374p ps=14.04u
+M1033 vdd XL_XP3/zb XL_XP3/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1034 XL_XP2/zb b2 ab2 Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=2.268p ps=6.12u
+M1035 ab2 bb2 XL_XP2/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1036 a2 bb2 XL_XP2/zb Gnd nfet w=1.8u l=0.18u
++  ad=2.916p pd=10.44u as=0 ps=0
+M1037 XL_XS2/pb XL_XP2/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1038 XL_XP2/z b2 a2 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1039 XL_XP2/zb XL_XP2/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1040 XL_XS2/pb XL_XP2/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=2.187p pd=8.64u as=0 ps=0
+M1041 gnd XL_XP2/z XL_XS2/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1042 vdd XL_XP2/z XL_XS2/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=4.374p ps=14.04u
+M1043 vdd XL_XP2/zb XL_XP2/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1044 s4 XH_XS0/p co0 vdd pfet w=0.9u l=0.18u
++  ad=1.863p pd=6.12u as=3.645p ps=12.24u
+M1045 XH_XS0/p co0 s4 vdd pfet w=1.8u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1046 XH_XS0/pb co0 s4 Gnd nfet w=0.9u l=0.18u
++  ad=2.187p pd=8.64u as=1.134p ps=4.32u
+M1047 s4 XH_XS0/pb co0 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+M1048 s5 XH_XS1/p XH_XS1/c vdd pfet w=0.9u l=0.18u
++  ad=1.863p pd=6.12u as=3.645p ps=12.24u
+M1049 XH_XS1/p XH_XS1/c s5 vdd pfet w=1.8u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1050 XH_XS1/pb XH_XS1/c s5 Gnd nfet w=0.9u l=0.18u
++  ad=2.187p pd=8.64u as=1.134p ps=4.32u
+M1051 s5 XH_XS1/pb XH_XS1/c Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+M1052 s6 XH_XS2/p XH_XS2/c vdd pfet w=0.9u l=0.18u
++  ad=1.863p pd=6.12u as=3.645p ps=12.24u
+M1053 XH_XS2/p XH_XS2/c s6 vdd pfet w=1.8u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1054 XH_XS2/pb XH_XS2/c s6 Gnd nfet w=0.9u l=0.18u
++  ad=2.187p pd=8.64u as=1.134p ps=4.32u
+M1055 s6 XH_XS2/pb XH_XS2/c Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+M1056 s7 XH_XS3/p XH_XS3/c vdd pfet w=0.9u l=0.18u
++  ad=1.863p pd=6.12u as=3.645p ps=12.24u
+M1057 XH_XS3/p XH_XS3/c s7 vdd pfet w=1.8u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1058 XH_XS3/pb XH_XS3/c s7 Gnd nfet w=0.9u l=0.18u
++  ad=2.187p pd=8.64u as=1.134p ps=4.32u
+M1059 s7 XH_XS3/pb XH_XS3/c Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+M1060 XH_XP0/zb b4 ab4 Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=2.268p ps=6.12u
+M1061 ab4 bb4 XH_XP0/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1062 a4 bb4 XH_XP0/zb Gnd nfet w=1.8u l=0.18u
++  ad=2.916p pd=10.44u as=0 ps=0
+M1063 XH_XS0/pb XH_XP0/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1064 XH_XP0/z b4 a4 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1065 XH_XP0/zb XH_XP0/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1066 XH_XS0/pb XH_XP0/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1067 gnd XH_XP0/z XH_XS0/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1068 vdd XH_XP0/z XH_XS0/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1069 vdd XH_XP0/zb XH_XP0/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1070 XH_XP1/zb b5 ab5 Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=2.268p ps=6.12u
+M1071 ab5 bb5 XH_XP1/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1072 a5 bb5 XH_XP1/zb Gnd nfet w=1.8u l=0.18u
++  ad=2.916p pd=10.44u as=0 ps=0
+M1073 XH_XS1/pb XH_XP1/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1074 XH_XP1/z b5 a5 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1075 XH_XP1/zb XH_XP1/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1076 XH_XS1/pb XH_XP1/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1077 gnd XH_XP1/z XH_XS1/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1078 vdd XH_XP1/z XH_XS1/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1079 vdd XH_XP1/zb XH_XP1/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1080 XL_XG0/g XL_XG0/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.9315p ps=3.06u
+M1081 vdd b0 XL_XG0/gb vdd pfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1082 XL_XG0/gb a0 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1083 gnd b0 XL_XG0/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0.9315p pd=3.06u as=1.134p ps=3.06u
+M1084 XL_XG0/a_35_20# a0 XL_XG0/gb Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1085 XL_XG0/g XL_XG0/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1086 XH_XP2/zb b6 ab6 Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=2.268p ps=6.12u
+M1087 ab6 bb6 XH_XP2/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1088 a6 bb6 XH_XP2/zb Gnd nfet w=1.8u l=0.18u
++  ad=2.916p pd=10.44u as=0 ps=0
+M1089 XH_XS2/pb XH_XP2/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1090 XH_XP2/z b6 a6 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1091 XH_XP2/zb XH_XP2/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1092 XH_XS2/pb XH_XP2/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1093 gnd XH_XP2/z XH_XS2/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1094 vdd XH_XP2/z XH_XS2/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1095 vdd XH_XP2/zb XH_XP2/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1096 XL_XG1/g XL_XG1/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1097 vdd b1 XL_XG1/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1098 XL_XG1/gb a1 vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1099 gnd b1 XL_XG1/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1100 XL_XG1/a_35_20# a1 XL_XG1/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1101 XL_XG1/g XL_XG1/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1102 XH_XP3/zb b7 ab7 Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=2.268p ps=6.12u
+M1103 ab7 bb7 XH_XP3/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1104 a7 bb7 XH_XP3/zb Gnd nfet w=1.8u l=0.18u
++  ad=2.916p pd=10.44u as=0 ps=0
+M1105 XH_XS3/pb XH_XP3/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1106 XH_XP3/z b7 a7 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1107 XH_XP3/zb XH_XP3/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1108 XH_XS3/pb XH_XP3/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1109 gnd XH_XP3/z XH_XS3/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1110 vdd XH_XP3/z XH_XS3/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1111 vdd XH_XP3/zb XH_XP3/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1112 XL_XG3/g XL_XG3/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1113 vdd b3 XL_XG3/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1114 XL_XG3/gb a3 vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1115 gnd b3 XL_XG3/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1116 XL_XG3/a_35_20# a3 XL_XG3/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1117 XL_XG3/g XL_XG3/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1118 XL_XG2/g XL_XG2/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1119 vdd b2 XL_XG2/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1120 XL_XG2/gb a2 vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1121 gnd b2 XL_XG2/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1122 XL_XG2/a_35_20# a2 XL_XG2/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1123 XL_XG2/g XL_XG2/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1124 XL_XC1/x clkd vdd vdd pfet w=0.9u l=0.18u
++  ad=0.4131p pd=2.07u as=1.6605p ps=4.86u
+M1125 XL_XC1/f XL_XG0/g XL_XC1/x Gnd nfet w=1.8u l=0.18u
++  ad=1.4985p pd=3.96u as=1.134p ps=3.06u
+M1126 vdd XL_XC1/x XL_XS1/c vdd pfet w=3.6u l=0.18u
++  ad=1.6605p pd=4.86u as=2.916p ps=8.82u
+M1127 vdd XL_XS1/c XL_XC1/x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.4131p ps=2.07u
+M1128 vdd clkd XL_XC1/m1 vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.3645p ps=2.52u
+M1129 XL_XS1/c XL_XC1/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.1907p ps=3.96u
+M1130 XL_XC1/x XL_XS0/p XL_XC1/m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1131 gnd clkd XL_XC1/f Gnd nfet w=2.7u l=0.18u
++  ad=1.1907p pd=3.96u as=1.4985p ps=3.96u
+M1132 XL_XC1/f c0 XL_XC1/m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.458p ps=5.22u
+M1133 clkd ck vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.458p ps=5.22u
+M1134 clkd ck gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.729p ps=3.42u
+M1135 XL_XC2/f XL_XG1/g XL_XC2/x Gnd nfet w=1.8u l=0.18u
++  ad=1.4985p pd=3.96u as=1.134p ps=3.06u
+M1136 vdd XL_XS2/c XL_XC2/x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.4131p ps=2.07u
+M1137 vdd XL_XC2/x XL_XS2/c vdd pfet w=3.6u l=0.18u
++  ad=1.6605p pd=4.86u as=2.916p ps=8.82u
+M1138 XL_XC2/m2 c0 XL_XC2/f Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1139 vdd clkd XL_XC2/m1 vdd pfet w=0.45u l=0.18u
++  ad=0.2835p pd=1.71u as=0.3645p ps=2.52u
+M1140 XL_XS2/c XL_XC2/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.1907p ps=3.96u
+M1141 XL_XC2/x XL_XS1/p XL_XC2/m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1142 gnd clkd XL_XC2/f Gnd nfet w=2.7u l=0.18u
++  ad=1.1907p pd=3.96u as=1.4985p ps=3.96u
+M1143 XL_XC2/m1 XL_XS0/p XL_XC2/m2 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1144 XL_XC2/f XL_XG0/g XL_XC2/m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1145 XL_XC2/x clkd vdd vdd pfet w=0.9u l=0.18u
++  ad=0.4131p pd=2.07u as=1.6605p ps=4.86u
+M1146 XL_XC2/m2 clkd vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.2835p ps=1.71u
+M1147 clkd ck vdd vdd pfet w=1.8u l=0.18u
++  ad=11.664p pd=41.76u as=0 ps=0
+M1148 clkd ck gnd Gnd nfet w=0.9u l=0.18u
++  ad=5.832p pd=27.36u as=0 ps=0
+M1149 clkd ck vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1150 clkd ck gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1151 XL_XS3/c XL_XC3/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.5552p ps=4.86u
+M1152 vdd clkd XL_XC3/m1 vdd pfet w=0.45u l=0.18u
++  ad=0.2835p pd=1.71u as=0.3645p ps=2.52u
+M1153 vdd clkd XL_XC3/m3 vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.3645p ps=2.52u
+M1154 XL_XC3/f XL_XG2/g XL_XC3/x Gnd nfet w=2.7u l=0.18u
++  ad=2.0655p pd=4.86u as=1.701p ps=3.96u
+M1155 XL_XC3/x XL_XS2/p XL_XC3/m1 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1156 XL_XC3/f c0 XL_XC3/m3 Gnd nfet w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=2.187p ps=7.02u
+M1157 XL_XC3/m1 XL_XG1/g XL_XC3/f Gnd nfet w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=1.701p ps=3.96u
+M1158 XL_XC3/f XL_XG0/g XL_XC3/m2 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1159 gnd clkd XL_XC3/f Gnd nfet w=3.6u l=0.18u
++  ad=1.5552p pd=4.86u as=2.0655p ps=4.86u
+M1160 XL_XC3/m2 clkd vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.2835p ps=1.71u
+M1161 vdd XL_XC3/x XL_XS3/c vdd pfet w=3.6u l=0.18u
++  ad=1.7577p pd=4.86u as=2.916p ps=8.82u
+M1162 XL_XC3/m1 XL_XS1/p XL_XC3/m2 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1163 XL_XC3/m2 XL_XS0/p XL_XC3/m3 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1164 vdd XL_XS3/c XL_XC3/x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.5913p ps=2.52u
+M1165 XL_XC3/x clkd vdd vdd pfet w=1.35u l=0.18u
++  ad=0.5913p pd=2.52u as=1.7577p ps=4.86u
+M1166 clkd ck vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1167 clkd ck gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1168 XH_XG0/g XH_XG0/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1169 vdd b4 XH_XG0/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1170 XH_XG0/gb a4 vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1171 gnd b4 XH_XG0/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1172 XH_XG0/a_35_20# a4 XH_XG0/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1173 XH_XG0/g XH_XG0/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1174 vdd co0 XL_XC4/x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.5913p ps=2.52u
+M1175 XL_XC4/x clkd vdd vdd pfet w=1.35u l=0.18u
++  ad=0.5913p pd=2.52u as=1.7577p ps=4.86u
+M1176 vdd clkd XL_XC4/m1 vdd pfet w=0.45u l=0.18u
++  ad=0.2835p pd=1.71u as=0.3645p ps=2.52u
+M1177 XL_XC4/m1 XL_XS2/p XL_XC4/m2 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1178 XL_XC4/f XL_XG2/g XL_XC4/m1 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1179 XL_XC4/m4 clkd vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.2835p ps=1.71u
+M1180 vdd clkd XL_XC4/m3 vdd pfet w=0.45u l=0.18u
++  ad=0.2835p pd=1.71u as=0.3645p ps=2.52u
+M1181 XL_XC4/f XL_XG3/g XL_XC4/x Gnd nfet w=2.7u l=0.18u
++  ad=2.0655p pd=4.86u as=1.701p ps=3.96u
+M1182 XL_XC4/m2 XL_XS1/p XL_XC4/m3 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1183 XL_XC4/x XL_XS3/p XL_XC4/m1 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1184 XL_XC4/m4 c0 XL_XC4/f Gnd nfet w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=1.701p ps=3.96u
+M1185 XL_XC4/m3 XL_XS0/p XL_XC4/m4 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1186 XL_XC4/m2 XL_XG1/g XL_XC4/f Gnd nfet w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=1.701p ps=3.96u
+M1187 co0 XL_XC4/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.5552p ps=4.86u
+M1188 XL_XC4/f XL_XG0/g XL_XC4/m3 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1189 gnd clkd XL_XC4/f Gnd nfet w=3.6u l=0.18u
++  ad=1.5552p pd=4.86u as=2.0655p ps=4.86u
+M1190 XL_XC4/m2 clkd vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.2835p ps=1.71u
+M1191 vdd XL_XC4/x co0 vdd pfet w=3.6u l=0.18u
++  ad=1.7577p pd=4.86u as=2.916p ps=8.82u
+M1192 clkd ck vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1193 clkd ck gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1194 XH_XG1/g XH_XG1/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1195 vdd b5 XH_XG1/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1196 XH_XG1/gb a5 vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1197 gnd b5 XH_XG1/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1198 XH_XG1/a_35_20# a5 XH_XG1/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1199 XH_XG1/g XH_XG1/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1200 XH_XG2/g XH_XG2/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1201 vdd b6 XH_XG2/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1202 XH_XG2/gb a6 vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1203 gnd b6 XH_XG2/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1204 XH_XG2/a_35_20# a6 XH_XG2/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1205 XH_XG2/g XH_XG2/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1206 clkd ck vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1207 clkd ck gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1208 XH_XG3/g XH_XG3/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1209 vdd b7 XH_XG3/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1210 XH_XG3/gb a7 vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1211 gnd b7 XH_XG3/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1212 XH_XG3/a_35_20# a7 XH_XG3/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1213 XH_XG3/g XH_XG3/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1214 clkd ck vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1215 clkd ck gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1216 clkd ck vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1217 clkd ck gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1218 XH_XC1/x clkd vdd vdd pfet w=0.9u l=0.18u
++  ad=0.8262p pd=4.14u as=0 ps=0
+M1219 XH_XC1/f XH_XG0/g XH_XC1/x Gnd nfet w=1.8u l=0.18u
++  ad=4.455p pd=13.14u as=2.268p ps=6.12u
+M1220 vdd XH_XC1/x XH_XS1/c vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1221 vdd XH_XS1/c XH_XC1/x vdd pfet w=0.27u l=0.36u
++  ad=0 pd=0 as=0 ps=0
+M1222 vdd clkd XH_XC1/m1 vdd pfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0.3645p ps=2.52u
+M1223 XH_XS1/c XH_XC1/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1224 XH_XC1/x XH_XS0/p XH_XC1/m1 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.916p ps=10.44u
+M1225 gnd clkd XH_XC1/f Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1226 XH_XC1/f co0 XH_XC1/m1 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1227 XH_XC2/f XH_XG1/g XH_XC2/x Gnd nfet w=1.8u l=0.18u
++  ad=5.265p pd=14.04u as=2.268p ps=6.12u
+M1228 vdd XH_XS2/c XH_XC2/x vdd pfet w=0.27u l=0.36u
++  ad=0 pd=0 as=0.8262p ps=4.14u
+M1229 vdd XH_XC2/x XH_XS2/c vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1230 XH_XC2/m2 co0 XH_XC2/f Gnd nfet w=1.8u l=0.18u
++  ad=2.916p pd=10.44u as=0 ps=0
+M1231 vdd clkd XH_XC2/m1 vdd pfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0.3645p ps=2.52u
+M1232 XH_XS2/c XH_XC2/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1233 XH_XC2/x XH_XS1/p XH_XC2/m1 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=3.726p ps=11.34u
+M1234 gnd clkd XH_XC2/f Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1235 XH_XC2/m1 XH_XS0/p XH_XC2/m2 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1236 XH_XC2/f XH_XG0/g XH_XC2/m1 Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1237 XH_XC2/x clkd vdd vdd pfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1238 XH_XC2/m2 clkd vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0 ps=0
+M1239 XH_XS3/c XH_XC3/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1240 vdd clkd XH_XC3/m1 vdd pfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0.3645p ps=2.52u
+M1241 vdd clkd XH_XC3/m3 vdd pfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0.3645p ps=2.52u
+M1242 XH_XC3/f XH_XG2/g XH_XC3/x Gnd nfet w=2.7u l=0.18u
++  ad=9.72p pd=24.66u as=3.402p ps=7.92u
+M1243 XH_XC3/x XH_XS2/p XH_XC3/m1 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=5.589p ps=14.94u
+M1244 XH_XC3/f co0 XH_XC3/m3 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=4.374p ps=14.04u
+M1245 XH_XC3/m1 XH_XG1/g XH_XC3/f Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1246 XH_XC3/f XH_XG0/g XH_XC3/m2 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=5.589p ps=14.94u
+M1247 gnd clkd XH_XC3/f Gnd nfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1248 XH_XC3/m2 clkd vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0 ps=0
+M1249 vdd XH_XC3/x XH_XS3/c vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1250 XH_XC3/m1 XH_XS1/p XH_XC3/m2 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1251 XH_XC3/m2 XH_XS0/p XH_XC3/m3 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1252 vdd XH_XS3/c XH_XC3/x vdd pfet w=0.27u l=0.36u
++  ad=0 pd=0 as=1.1907p ps=5.04u
+M1253 XH_XC3/x clkd vdd vdd pfet w=1.35u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1254 vdd co1 XH_XC4/x vdd pfet w=0.27u l=0.36u
++  ad=0 pd=0 as=1.1907p ps=5.04u
+M1255 XH_XC4/x clkd vdd vdd pfet w=1.35u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1256 vdd clkd XH_XC4/m1 vdd pfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0.3645p ps=2.52u
+M1257 XH_XC4/m1 XH_XS2/p XH_XC4/m2 Gnd nfet w=2.7u l=0.18u
++  ad=5.589p pd=14.94u as=5.589p ps=14.94u
+M1258 XH_XC4/f XH_XG2/g XH_XC4/m1 Gnd nfet w=2.7u l=0.18u
++  ad=10.935p pd=25.56u as=0 ps=0
+M1259 XH_XC4/m4 clkd vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0 ps=0
+M1260 vdd clkd XH_XC4/m3 vdd pfet w=0.45u l=0.18u
++  ad=0 pd=0 as=0.3645p ps=2.52u
+M1261 XH_XC4/f XH_XG3/g XH_XC4/x Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=3.402p ps=7.92u
+M1262 XH_XC4/m2 XH_XS1/p XH_XC4/m3 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=5.589p ps=14.94u
+M1263 XH_XC4/x XH_XS3/p XH_XC4/m1 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1264 XH_XC4/m4 co0 XH_XC4/f Gnd nfet w=2.7u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1265 XH_XC4/m3 XH_XS0/p XH_XC4/m4 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1266 XH_XC4/m2 XH_XG1/g XH_XC4/f Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1267 co1 XH_XC4/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0 ps=0
+M1268 XH_XC4/f XH_XG0/g XH_XC4/m3 Gnd nfet w=2.7u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1269 gnd clkd XH_XC4/f Gnd nfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1270 XH_XC4/m2 clkd vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0 ps=0
+M1271 vdd XH_XC4/x co1 vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=2.916p ps=8.82u
+M1272 s0 XL_XS0/p c0 vdd pfet w=0.9u l=0.18u
++  ad=1.863p pd=6.12u as=0.729p ps=3.42u
+M1273 XL_XS0/p c0 s0 vdd pfet w=1.8u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1274 XL_XS0/pb c0 s0 Gnd nfet w=0.9u l=0.18u
++  ad=2.187p pd=8.64u as=1.134p ps=4.32u
+M1275 s0 XL_XS0/pb c0 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1276 s1 XL_XS1/p XL_XS1/c vdd pfet w=0.9u l=0.18u
++  ad=1.863p pd=6.12u as=3.645p ps=12.24u
+M1277 XL_XS1/p XL_XS1/c s1 vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1278 XL_XS1/pb XL_XS1/c s1 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.134p ps=4.32u
+M1279 s1 XL_XS1/pb XL_XS1/c Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+M1280 s2 XL_XS2/p XL_XS2/c vdd pfet w=0.9u l=0.18u
++  ad=1.863p pd=6.12u as=3.645p ps=12.24u
+M1281 XL_XS2/p XL_XS2/c s2 vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1282 XL_XS2/pb XL_XS2/c s2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.134p ps=4.32u
+M1283 s2 XL_XS2/pb XL_XS2/c Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+C0 s3 vdd 0.05065f
+C1 s3 gnd 0.01375f
+C2 s3 XL_XS3/pb 0.23251f
+C3 s3 XH_XS0/pb 0.01631f
+C4 s3 XL_XS3/c 0.43145f
+C5 s3 XL_XS2/p 0.01236f
+C6 s3 XL_XS3/p 0.18501f
+C7 XL_XP0/zb XL_XP0/z 1.00531f
+C8 XL_XP0/zb vdd 0.55415f
+C9 XL_XP0/zb XL_XS0/pb 0.40856f
+C10 XL_XP0/zb b0 0.18914f
+C11 XL_XP0/zb bb0 0.35184f
+C12 XL_XP0/zb a0 0.11154f
+C13 XL_XP0/zb gnd 0.01375f
+C14 XL_XP0/zb XL_XS0/p 0.3383f
+C15 XL_XP0/zb c0 0.00741f
+C16 XL_XP0/z vdd 0.55415f
+C17 XL_XP0/z XL_XS0/pb 0.01652f
+C18 XL_XP0/z b0 0.28704f
+C19 XL_XP0/z bb0 0.2165f
+C20 XL_XP0/z a0 0.11154f
+C21 XL_XP0/z gnd 0.01375f
+C22 XL_XP0/z XL_XS0/p 0.68106f
+C23 XL_XP0/z c0 0.35954f
+C24 vdd XL_XS0/pb 0.28529f
+C25 vdd b0 0.09136f
+C26 vdd a0 0.09136f
+C27 vdd gnd 0.54857f
+C28 vdd XL_XP1/zb 0.55415f
+C29 vdd XL_XP1/z 0.55415f
+C30 vdd XL_XS1/p 1.22527f
+C31 vdd XL_XS1/pb 0.30688f
+C32 vdd b1 0.09136f
+C33 vdd a1 0.09136f
+C34 vdd XL_XP3/zb 0.55415f
+C35 vdd XL_XP3/z 0.55415f
+C36 vdd XL_XS3/pb 0.46928f
+C37 vdd b3 0.09136f
+C38 vdd a3 0.09136f
+C39 vdd XL_XP2/zb 0.55415f
+C40 vdd XL_XP2/z 0.55415f
+C41 vdd XL_XS2/pb 0.3719f
+C42 vdd b2 0.09136f
+C43 vdd a2 0.09136f
+C44 vdd XH_XS0/p 0.4793f
+C45 vdd s4 0.05065f
+C46 vdd XH_XS0/pb 0.14924f
+C47 vdd XH_XS1/p 0.4212f
+C48 vdd XH_XS1/c 0.70935f
+C49 vdd s5 0.05065f
+C50 vdd XH_XS1/pb 0.20575f
+C51 vdd XH_XS2/p 0.4178f
+C52 vdd XH_XS2/c 0.70935f
+C53 vdd s6 0.05065f
+C54 vdd XH_XS2/pb 0.08071f
+C55 vdd XH_XS3/p 0.46002f
+C56 vdd XH_XS3/c 0.70935f
+C57 vdd s7 0.05065f
+C58 vdd XH_XS3/pb 0.08071f
+C59 vdd XH_XP0/zb 0.55415f
+C60 vdd XH_XP0/z 0.55415f
+C61 vdd b4 0.09136f
+C62 vdd a4 0.09136f
+C63 vdd XH_XP1/zb 0.55415f
+C64 vdd XH_XP1/z 0.55415f
+C65 vdd b5 0.09136f
+C66 vdd a5 0.09136f
+C67 vdd XL_XG0/gb 0.13199f
+C68 vdd XL_XG0/g 0.06067f
+C69 vdd XH_XP2/zb 0.55415f
+C70 vdd XH_XP2/z 0.55415f
+C71 vdd b6 0.09136f
+C72 vdd a6 0.09136f
+C73 vdd XL_XG1/gb 0.13199f
+C74 vdd XL_XG1/g 0.08019f
+C75 vdd XH_XP3/zb 0.55415f
+C76 vdd XH_XP3/z 0.55415f
+C77 vdd b7 0.09136f
+C78 vdd a7 0.09136f
+C79 vdd XL_XG3/gb 0.13199f
+C80 vdd XL_XG3/g 0.06067f
+C81 vdd XL_XG2/gb 0.13199f
+C82 vdd XL_XG2/g 0.11528f
+C83 vdd XL_XC1/m1 0.16f
+C84 vdd XL_XC1/x 0.23703f
+C85 vdd clkd 9.14332f
+C86 vdd XL_XS1/c 0.89085f
+C87 vdd XL_XS0/p 0.63831f
+C88 vdd c0 0.31141f
+C89 vdd ck 0.73088f
+C90 vdd XL_XC2/m1 0.16f
+C91 vdd XL_XC2/m2 0.16f
+C92 vdd XL_XC2/x 0.23703f
+C93 vdd XL_XS2/c 0.85799f
+C94 vdd XL_XC3/m1 0.16f
+C95 vdd XL_XC3/m2 0.16f
+C96 vdd XL_XC3/m3 0.16f
+C97 vdd XL_XC3/x 0.2257f
+C98 vdd XL_XS3/c 0.98193f
+C99 vdd XL_XS2/p 1.13455f
+C100 vdd XH_XG0/gb 0.13199f
+C101 vdd XH_XG0/g 0.06067f
+C102 vdd XL_XC4/m1 0.16f
+C103 vdd XL_XC4/m2 0.16f
+C104 vdd XL_XC4/m3 0.16f
+C105 vdd XL_XC4/m4 0.16f
+C106 vdd XL_XC4/x 0.2257f
+C107 vdd co0 0.94965f
+C108 vdd XL_XS3/p 0.989f
+C109 vdd XH_XG1/gb 0.13199f
+C110 vdd XH_XG1/g 0.06067f
+C111 vdd XH_XG2/gb 0.13199f
+C112 vdd XH_XG3/gb 0.13199f
+C113 vdd XH_XC1/m1 0.16f
+C114 vdd XH_XC1/x 0.23703f
+C115 vdd XH_XC2/m1 0.16f
+C116 vdd XH_XC2/m2 0.16f
+C117 vdd XH_XC2/x 0.23703f
+C118 vdd XH_XC3/m1 0.16f
+C119 vdd XH_XC3/m2 0.16f
+C120 vdd XH_XC3/m3 0.16f
+C121 vdd XH_XC3/x 0.2257f
+C122 vdd XH_XG2/g 0.06067f
+C123 vdd XH_XC4/m1 0.16f
+C124 vdd XH_XC4/m2 0.16f
+C125 vdd XH_XC4/m3 0.16f
+C126 vdd XH_XC4/m4 0.16f
+C127 vdd XH_XC4/x 0.2257f
+C128 vdd co1 0.4643f
+C129 vdd XH_XG3/g 0.17258f
+C130 vdd s0 0.05065f
+C131 vdd s1 0.05065f
+C132 vdd s2 0.05065f
+C133 XL_XS0/pb b0 0.00741f
+C134 XL_XS0/pb a0 0.00741f
+C135 XL_XS0/pb gnd 0.08785f
+C136 XL_XS0/pb XL_XS1/c 0.12129f
+C137 XL_XS0/pb XL_XS0/p 0.43433f
+C138 XL_XS0/pb c0 0.76938f
+C139 XL_XS0/pb s0 0.23251f
+C140 b0 bb0 0.13423f
+C141 b0 a0 0.43932f
+C142 b0 ab0 0.21341f
+C143 b0 gnd 0.00118f
+C144 b0 XL_XG0/gb 0.17457f
+C145 b0 XL_XG0/a_35_20# 0
+C146 b0 XL_XS0/p 0.00741f
+C147 bb0 a0 0.26871f
+C148 bb0 ab0 0.1134f
+C149 bb0 c0 0.32299f
+C150 a0 ab0 0.24459f
+C151 a0 gnd 0.02749f
+C152 a0 XL_XG0/gb 0.39107f
+C153 a0 XL_XS0/p 0.00741f
+C154 ab0 gnd 0.01375f
+C155 gnd XL_XP1/zb 0.01375f
+C156 gnd XL_XP1/z 0.01375f
+C157 gnd XL_XS1/p 0.07411f
+C158 gnd XL_XS1/pb 0.08785f
+C159 gnd b1 0.00118f
+C160 gnd a1 0.04479f
+C161 gnd ab1 0.01375f
+C162 gnd XL_XP3/zb 0.01375f
+C163 gnd XL_XP3/z 0.01375f
+C164 gnd XL_XS3/pb 0.08785f
+C165 gnd b3 0.00118f
+C166 gnd a3 0.02749f
+C167 gnd ab3 0.01375f
+C168 gnd XL_XP2/zb 0.01375f
+C169 gnd XL_XP2/z 0.01375f
+C170 gnd XL_XS2/pb 0.08785f
+C171 gnd b2 0.00118f
+C172 gnd a2 0.02749f
+C173 gnd ab2 0.01375f
+C174 gnd XH_XS0/p 0.07411f
+C175 gnd s4 0.01375f
+C176 gnd XH_XS0/pb 0.19134f
+C177 gnd XH_XS1/p 0.07411f
+C178 gnd XH_XS1/c 0.11257f
+C179 gnd s5 0.01375f
+C180 gnd XH_XS1/pb 0.08785f
+C181 gnd XH_XS2/p 0.07411f
+C182 gnd XH_XS2/c 0.11257f
+C183 gnd s6 0.01375f
+C184 gnd XH_XS2/pb 0.08785f
+C185 gnd XH_XS3/p 0.07411f
+C186 gnd XH_XS3/c 0.08785f
+C187 gnd s7 0.01375f
+C188 gnd XH_XS3/pb 0.08785f
+C189 gnd XH_XP0/zb 0.01375f
+C190 gnd XH_XP0/z 0.01375f
+C191 gnd a4 0.02749f
+C192 gnd ab4 0.01375f
+C193 gnd XH_XP1/zb 0.01375f
+C194 gnd XH_XP1/z 0.01375f
+C195 gnd a5 0.02749f
+C196 gnd ab5 0.01375f
+C197 gnd XL_XG0/gb 0.01375f
+C198 gnd XL_XG0/g 0.01375f
+C199 gnd XH_XP2/zb 0.01375f
+C200 gnd XH_XP2/z 0.01375f
+C201 gnd b6 0.00118f
+C202 gnd a6 0.02749f
+C203 gnd ab6 0.01375f
+C204 gnd XL_XG1/gb 0.01375f
+C205 gnd XL_XG1/g 0.01375f
+C206 gnd XH_XP3/zb 0.01375f
+C207 gnd XH_XP3/z 0.01375f
+C208 gnd a7 0.02749f
+C209 gnd ab7 0.01375f
+C210 gnd XL_XG3/gb 0.01375f
+C211 gnd XL_XG3/g 0.01375f
+C212 gnd XL_XG2/gb 0.01375f
+C213 gnd XL_XG2/g 0.01375f
+C214 gnd XL_XC1/m1 0.02749f
+C215 gnd XL_XC1/f 0.02749f
+C216 gnd XL_XC1/x 0.01375f
+C217 gnd clkd 0.23069f
+C218 gnd XL_XS1/c 0.08785f
+C219 gnd XL_XS0/p 0.07411f
+C220 gnd c0 0.09882f
+C221 gnd ck 0.00474f
+C222 gnd XL_XC2/m1 0.02749f
+C223 gnd XL_XC2/m2 0.02749f
+C224 gnd XL_XC2/f 0.02749f
+C225 gnd XL_XC2/x 0.01375f
+C226 gnd XL_XS2/c 0.08785f
+C227 gnd XL_XC3/m1 0.02749f
+C228 gnd XL_XC3/m2 0.02749f
+C229 gnd XL_XC3/m3 0.02749f
+C230 gnd XL_XC3/f 0.04124f
+C231 gnd XL_XC3/x 0.01375f
+C232 gnd XL_XS3/c 0.08785f
+C233 gnd XL_XS2/p 0.07411f
+C234 gnd XH_XG0/gb 0.01375f
+C235 gnd XH_XG0/g 0.01375f
+C236 gnd XL_XC4/m1 0.02749f
+C237 gnd XL_XC4/m2 0.02749f
+C238 gnd XL_XC4/m3 0.02749f
+C239 gnd XL_XC4/m4 0.02749f
+C240 gnd XL_XC4/f 0.04124f
+C241 gnd XL_XC4/x 0.01375f
+C242 gnd co0 0.22093f
+C243 gnd XL_XS3/p 0.01375f
+C244 gnd XH_XG1/gb 0.01375f
+C245 gnd XH_XG1/g 0.01375f
+C246 gnd XH_XG2/gb 0.01375f
+C247 gnd XH_XG3/gb 0.01375f
+C248 gnd XH_XC1/m1 0.02749f
+C249 gnd XH_XC1/f 0.02749f
+C250 gnd XH_XC1/x 0.01375f
+C251 gnd XH_XC2/m1 0.02749f
+C252 gnd XH_XC2/m2 0.02749f
+C253 gnd XH_XC2/f 0.02749f
+C254 gnd XH_XC2/x 0.01375f
+C255 gnd XH_XC3/m1 0.02749f
+C256 gnd XH_XC3/m2 0.02749f
+C257 gnd XH_XC3/m3 0.02749f
+C258 gnd XH_XC3/f 0.04124f
+C259 gnd XH_XC3/x 0.01375f
+C260 gnd XH_XG2/g 0.01375f
+C261 gnd XH_XC4/m1 0.02749f
+C262 gnd XH_XC4/m2 0.02749f
+C263 gnd XH_XC4/m3 0.02749f
+C264 gnd XH_XC4/m4 0.02749f
+C265 gnd XH_XC4/f 0.04124f
+C266 gnd XH_XC4/x 0.01375f
+C267 gnd co1 0.01375f
+C268 gnd XH_XG3/g 0.01375f
+C269 gnd s0 0.01375f
+C270 gnd s1 0.01375f
+C271 gnd s2 0.01375f
+C272 XL_XP1/zb XL_XP1/z 1.00531f
+C273 XL_XP1/zb XL_XS1/p 0.33089f
+C274 XL_XP1/zb XL_XS1/pb 0.35571f
+C275 XL_XP1/zb b1 0.18914f
+C276 XL_XP1/zb bb1 0.35184f
+C277 XL_XP1/zb a1 0.11735f
+C278 XL_XP1/zb XL_XS3/pb 0.02301f
+C279 XL_XP1/zb XL_XS2/pb 0.01407f
+C280 XL_XP1/zb XL_XG0/g 0.01483f
+C281 XL_XP1/zb XL_XS1/c 0.01407f
+C282 XL_XP1/zb XL_XS0/p 0.02084f
+C283 XL_XP1/zb c0 0.00741f
+C284 XL_XP1/zb XL_XS2/c 0.01407f
+C285 XL_XP1/z XL_XS1/p 1.37288f
+C286 XL_XP1/z XL_XS1/pb 0.01721f
+C287 XL_XP1/z b1 0.28704f
+C288 XL_XP1/z bb1 0.2165f
+C289 XL_XP1/z a1 0.11735f
+C290 XL_XP1/z XL_XS3/pb 0.02378f
+C291 XL_XP1/z XL_XS2/pb 0.01407f
+C292 XL_XP1/z XL_XG0/g 0.01483f
+C293 XL_XP1/z XL_XS1/c 0.01407f
+C294 XL_XP1/z XL_XS0/p 0.02224f
+C295 XL_XP1/z c0 0.01483f
+C296 XL_XP1/z XL_XS2/c 0.01407f
+C297 XL_XS1/p XL_XS1/pb 0.10677f
+C298 XL_XS1/p b1 0.01074f
+C299 XL_XS1/p a1 0.01569f
+C300 XL_XS1/p XL_XS3/pb 0.13765f
+C301 XL_XS1/p XL_XS2/pb 0.27608f
+C302 XL_XS1/p XH_XS0/pb 0.20278f
+C303 XL_XS1/p XL_XG0/g 0.03119f
+C304 XL_XS1/p XL_XG1/gb 0.02063f
+C305 XL_XS1/p XL_XG1/g 0.80666f
+C306 XL_XS1/p XL_XG2/g 0.17726f
+C307 XL_XS1/p XL_XC1/m1 0.00741f
+C308 XL_XS1/p XL_XC1/x 0.01112f
+C309 XL_XS1/p clkd 0.01342f
+C310 XL_XS1/p XL_XS1/c 0.3048f
+C311 XL_XS1/p XL_XS0/p 0.42686f
+C312 XL_XS1/p c0 0.02225f
+C313 XL_XS1/p XL_XC2/m1 0.99756f
+C314 XL_XS1/p XL_XC2/m2 0.02527f
+C315 XL_XS1/p XL_XC2/x 0.45329f
+C316 XL_XS1/p XL_XS2/c 0.08912f
+C317 XL_XS1/p XL_XC3/m1 0.51596f
+C318 XL_XS1/p XL_XC3/m2 0.43752f
+C319 XL_XS1/p XL_XC3/m3 0.18528f
+C320 XL_XS1/p XL_XC3/x 0.01483f
+C321 XL_XS1/p XL_XS3/c 0.17675f
+C322 XL_XS1/p XL_XS2/p 0.11668f
+C323 XL_XS1/p XL_XC4/m2 0.37114f
+C324 XL_XS1/p XL_XC4/m3 0.48165f
+C325 XL_XS1/p XL_XC4/m4 0.00741f
+C326 XL_XS1/p s1 0.18501f
+C327 XL_XS1/p s2 0.00741f
+C328 XL_XS1/pb b1 0.00741f
+C329 XL_XS1/pb a1 0.01236f
+C330 XL_XS1/pb XL_XS3/pb 0.12628f
+C331 XL_XS1/pb XL_XS2/pb 0.13123f
+C332 XL_XS1/pb XH_XS0/pb 0.08932f
+C333 XL_XS1/pb XL_XG0/g 0.00741f
+C334 XL_XS1/pb XL_XS1/c 0.79387f
+C335 XL_XS1/pb XL_XS0/p 0.32299f
+C336 XL_XS1/pb c0 0.00741f
+C337 XL_XS1/pb XL_XS2/c 0.22752f
+C338 XL_XS1/pb s1 0.23251f
+C339 b1 bb1 0.135f
+C340 b1 a1 0.52067f
+C341 b1 ab1 0.21341f
+C342 b1 XL_XG0/g 0.20627f
+C343 b1 XL_XG1/gb 0.17457f
+C344 b1 XL_XG1/a_35_20# 0
+C345 bb1 a1 0.26195f
+C346 bb1 ab1 0.1134f
+C347 bb1 XL_XG0/g 0.01483f
+C348 bb1 c0 0.32299f
+C349 a1 ab1 0.12446f
+C350 a1 XL_XG0/g 0.00601f
+C351 a1 XL_XG1/gb 0.39977f
+C352 a1 XL_XG1/a_35_20# 0.00631f
+C353 ab1 XL_XG0/g 0.13744f
+C354 XL_XP3/zb XL_XP3/z 1.00531f
+C355 XL_XP3/zb XL_XS3/pb 0.36087f
+C356 XL_XP3/zb b3 0.18914f
+C357 XL_XP3/zb bb3 0.35184f
+C358 XL_XP3/zb a3 0.11154f
+C359 XL_XP3/zb XL_XG3/g 0.00741f
+C360 XL_XP3/zb XL_XS3/p 0.34431f
+C361 XL_XP3/z XL_XS3/pb 0.02378f
+C362 XL_XP3/z b3 0.28704f
+C363 XL_XP3/z bb3 0.2165f
+C364 XL_XP3/z a3 0.11154f
+C365 XL_XP3/z XL_XG3/g 0.01483f
+C366 XL_XP3/z XL_XS3/p 0.68847f
+C367 XL_XS3/pb b3 0.00741f
+C368 XL_XS3/pb a3 0.00741f
+C369 XL_XS3/pb XL_XP2/zb 0.02378f
+C370 XL_XS3/pb XL_XP2/z 0.02378f
+C371 XL_XS3/pb XL_XS2/pb 0.7455f
+C372 XL_XS3/pb XH_XS0/pb 0.07442f
+C373 XL_XS3/pb XL_XG3/g 0.00741f
+C374 XL_XS3/pb XL_XC1/x 0.00741f
+C375 XL_XS3/pb clkd 0.43812f
+C376 XL_XS3/pb XL_XS1/c 0.12628f
+C377 XL_XS3/pb XL_XS0/p 0.65019f
+C378 XL_XS3/pb XL_XC2/m2 0.92933f
+C379 XL_XS3/pb XL_XS2/c 0.06116f
+C380 XL_XS3/pb XL_XC3/m1 0.01483f
+C381 XL_XS3/pb XL_XC3/m2 0.01112f
+C382 XL_XS3/pb XL_XC3/m3 0.00741f
+C383 XL_XS3/pb XL_XC3/x 0.01483f
+C384 XL_XS3/pb XL_XS3/c 0.7733f
+C385 XL_XS3/pb XL_XS2/p 0.07253f
+C386 XL_XS3/pb XL_XC4/m1 0.00741f
+C387 XL_XS3/pb XL_XC4/m2 0.90887f
+C388 XL_XS3/pb XL_XC4/m3 0.00741f
+C389 XL_XS3/pb XL_XC4/m4 0.01483f
+C390 XL_XS3/pb XL_XS3/p 0.36361f
+C391 b3 bb3 0.135f
+C392 b3 a3 0.43932f
+C393 b3 ab3 0.212f
+C394 b3 XL_XG3/gb 0.17457f
+C395 b3 XL_XG3/a_35_20# 0
+C396 b3 XL_XS3/p 0.00741f
+C397 bb3 a3 0.27011f
+C398 bb3 ab3 0.1134f
+C399 bb3 XL_XG3/g 0.32299f
+C400 a3 ab3 0.24459f
+C401 a3 XL_XG3/gb 0.39107f
+C402 a3 XL_XS3/p 0.00741f
+C403 XL_XP2/zb XL_XP2/z 1.00531f
+C404 XL_XP2/zb XL_XS2/pb 0.35257f
+C405 XL_XP2/zb b2 0.18914f
+C406 XL_XP2/zb bb2 0.35184f
+C407 XL_XP2/zb a2 0.11154f
+C408 XL_XP2/zb XL_XG3/g 0.00741f
+C409 XL_XP2/zb XL_XG2/g 0.71108f
+C410 XL_XP2/zb XL_XS2/p 0.34163f
+C411 XL_XP2/zb XL_XS3/p 0.02224f
+C412 XL_XP2/z XL_XS2/pb 0.01407f
+C413 XL_XP2/z b2 0.28627f
+C414 XL_XP2/z bb2 0.2165f
+C415 XL_XP2/z a2 0.11014f
+C416 XL_XP2/z XL_XG3/g 0.01342f
+C417 XL_XP2/z XL_XS2/p 0.68439f
+C418 XL_XP2/z XL_XS3/p 0.02224f
+C419 XL_XS2/pb b2 0.00741f
+C420 XL_XS2/pb a2 0.00741f
+C421 XL_XS2/pb XH_XS0/pb 0.07442f
+C422 XL_XS2/pb XL_XG3/g 0.00741f
+C423 XL_XS2/pb XL_XG2/g 0.00741f
+C424 XL_XS2/pb XL_XC1/m1 0.00741f
+C425 XL_XS2/pb XL_XC1/x 0.01559f
+C426 XL_XS2/pb clkd 0.26728f
+C427 XL_XS2/pb XL_XS1/c 0.31953f
+C428 XL_XS2/pb XL_XS0/p 0.13744f
+C429 XL_XS2/pb XL_XC2/m2 0.00741f
+C430 XL_XS2/pb XL_XC2/x 0.49284f
+C431 XL_XS2/pb XL_XS2/c 0.80192f
+C432 XL_XS2/pb XL_XC3/m1 0.01112f
+C433 XL_XS2/pb XL_XC3/m2 0.01483f
+C434 XL_XS2/pb XL_XC3/m3 0.00741f
+C435 XL_XS2/pb XL_XC3/x 0.01483f
+C436 XL_XS2/pb XL_XS3/c 0.00741f
+C437 XL_XS2/pb XL_XS2/p 0.25341f
+C438 XL_XS2/pb XL_XC4/m1 0.01342f
+C439 XL_XS2/pb XL_XC4/m2 0.00741f
+C440 XL_XS2/pb XL_XC4/m3 0.01112f
+C441 XL_XS2/pb XL_XC4/m4 0.01483f
+C442 XL_XS2/pb XL_XC4/x 0.01483f
+C443 XL_XS2/pb co0 0.00741f
+C444 XL_XS2/pb XL_XS3/p 0.38811f
+C445 XL_XS2/pb s2 0.23251f
+C446 b2 bb2 0.135f
+C447 b2 a2 0.43932f
+C448 b2 ab2 0.21341f
+C449 b2 XL_XG2/gb 0.17457f
+C450 b2 XL_XG2/a_35_20# 0
+C451 b2 XL_XG2/g 0.00818f
+C452 b2 XL_XS2/p 0.00741f
+C453 bb2 a2 0.27011f
+C454 bb2 ab2 0.1134f
+C455 bb2 XL_XG3/g 0.32299f
+C456 a2 ab2 0.24459f
+C457 a2 XL_XG2/gb 0.39107f
+C458 a2 XL_XG2/g 0.00818f
+C459 a2 XL_XS2/p 0.00741f
+C460 XH_XS0/p s4 0.18096f
+C461 XH_XS0/p XH_XS0/pb 0.18854f
+C462 XH_XS0/p XH_XS1/p 0.64414f
+C463 XH_XS0/p XH_XS1/c 0.13232f
+C464 XH_XS0/p XH_XS1/pb 0.31271f
+C465 XH_XS0/p XH_XS2/p 0.23145f
+C466 XH_XS0/p XH_XS2/c 0.16263f
+C467 XH_XS0/p XH_XS3/p 0.01514f
+C468 XH_XS0/p XH_XS3/c 0.06116f
+C469 XH_XS0/p XH_XP0/zb 0.81456f
+C470 XH_XS0/p XH_XP0/z 0.74738f
+C471 XH_XS0/p b4 0.0908f
+C472 XH_XS0/p a4 0.01559f
+C473 XH_XS0/p XH_XP1/zb 0.71108f
+C474 XH_XS0/p b5 0.10447f
+C475 XH_XS0/p a5 0.00741f
+C476 XH_XS0/p clkd 0.08387f
+C477 XH_XS0/p XL_XS2/p 0.07343f
+C478 XH_XS0/p XH_XG0/gb 0.01559f
+C479 XH_XS0/p XH_XG0/g 0.09976f
+C480 XH_XS0/p co0 0.23425f
+C481 XH_XS0/p XL_XS3/p 0.07202f
+C482 XH_XS0/p XH_XG1/gb 0.01559f
+C483 XH_XS0/p XH_XG1/g 0.4518f
+C484 XH_XS0/p XH_XC1/m1 0.94534f
+C485 XH_XS0/p XH_XC1/x 0.36064f
+C486 XH_XS0/p XH_XC2/m1 0.28496f
+C487 XH_XS0/p XH_XC2/m2 0.33096f
+C488 XH_XS0/p XH_XC2/x 0.01483f
+C489 XH_XS0/p XH_XC3/m2 0.45329f
+C490 XH_XS0/p XH_XC3/m3 1.54566f
+C491 XH_XS0/p XH_XG2/g 0.00741f
+C492 XH_XS0/p XH_XC4/m3 0.50484f
+C493 XH_XS0/p XH_XC4/m4 0.4301f
+C494 s4 XH_XS0/pb 0.23543f
+C495 s4 XH_XS1/pb 0.06919f
+C496 s4 XL_XS2/p 0.01236f
+C497 s4 co0 0.43886f
+C498 s4 XL_XS3/p 0.00741f
+C499 XH_XS0/pb XH_XS1/pb 0.08932f
+C500 XH_XS0/pb XH_XP0/zb 0.61036f
+C501 XH_XS0/pb b4 0.06858f
+C502 XH_XS0/pb a4 0.06858f
+C503 XH_XS0/pb clkd 0.15862f
+C504 XH_XS0/pb XL_XS1/c 0.21587f
+C505 XH_XS0/pb ck 0.26895f
+C506 XH_XS0/pb XL_XS2/c 0.07339f
+C507 XH_XS0/pb XL_XS3/c 0.07339f
+C508 XH_XS0/pb co0 0.66657f
+C509 XH_XS0/pb s1 0.06919f
+C510 XH_XS0/pb s2 0.01631f
+C511 XH_XS1/p XH_XS1/c 0.41007f
+C512 XH_XS1/p s5 0.18096f
+C513 XH_XS1/p XH_XS1/pb 0.53172f
+C514 XH_XS1/p XH_XS2/p 0.13369f
+C515 XH_XS1/p XH_XS2/c 0.12899f
+C516 XH_XS1/p XH_XS3/p 0.14245f
+C517 XH_XS1/p XH_XS3/c 0.06858f
+C518 XH_XS1/p XH_XP1/zb 0.33089f
+C519 XH_XS1/p XH_XP1/z 1.04411f
+C520 XH_XS1/p b5 0.01074f
+C521 XH_XS1/p a5 0.01074f
+C522 XH_XS1/p clkd 0.07459f
+C523 XH_XS1/p XH_XG0/g 0.09235f
+C524 XH_XS1/p co0 0.01151f
+C525 XH_XS1/p XL_XS3/p 0.07202f
+C526 XH_XS1/p XH_XG1/gb 0.02063f
+C527 XH_XS1/p XH_XG1/g 0.21666f
+C528 XH_XS1/p XH_XC1/m1 0.00741f
+C529 XH_XS1/p XH_XC1/x 0.01112f
+C530 XH_XS1/p XH_XC2/m1 1.01802f
+C531 XH_XS1/p XH_XC2/m2 0.02181f
+C532 XH_XS1/p XH_XC2/x 0.45329f
+C533 XH_XS1/p XH_XC3/m1 0.51365f
+C534 XH_XS1/p XH_XC3/m2 0.43752f
+C535 XH_XS1/p XH_XC3/m3 0.18182f
+C536 XH_XS1/p XH_XC3/f 0.31723f
+C537 XH_XS1/p XH_XC3/x 0.01483f
+C538 XH_XS1/p XH_XG2/g 0.16947f
+C539 XH_XS1/p XH_XC4/m2 0.37114f
+C540 XH_XS1/p XH_XC4/m3 0.48165f
+C541 XH_XS1/p XH_XC4/m4 0.00395f
+C542 XH_XS1/c s5 0.43145f
+C543 XH_XS1/c XH_XS1/pb 0.69503f
+C544 XH_XS1/c XH_XS2/p 0.00333f
+C545 XH_XS1/c XH_XS2/c 0.25977f
+C546 XH_XS1/c clkd 0.40871f
+C547 XH_XS1/c XH_XG0/g 0.07524f
+C548 XH_XS1/c co0 0.17728f
+C549 XH_XS1/c XL_XS3/p 0.0733f
+C550 XH_XS1/c XH_XG1/g 0.07191f
+C551 XH_XS1/c XH_XC1/m1 0.20339f
+C552 XH_XS1/c XH_XC1/f 0.11508f
+C553 XH_XS1/c XH_XC1/x 0.83979f
+C554 XH_XS1/c XH_XC2/m1 0.01483f
+C555 XH_XS1/c XH_XC2/m2 0.01137f
+C556 XH_XS1/c XH_XC2/f 0.01977f
+C557 XH_XS1/c XH_XC2/x 0.01074f
+C558 XH_XS1/c XH_XC3/m1 0.0173f
+C559 XH_XS1/c XH_XC3/m2 0.0173f
+C560 XH_XS1/c XH_XC3/m3 0.0089f
+C561 XH_XS1/c XH_XC3/f 0.01251f
+C562 XH_XS1/c XH_XC3/x 0.02452f
+C563 XH_XS1/c XH_XG2/g 0.01316f
+C564 s5 XH_XS1/pb 0.23543f
+C565 s5 co0 0.00601f
+C566 s5 XL_XS3/p 0.00601f
+C567 XH_XS1/pb XH_XS2/c 0.12974f
+C568 XH_XS1/pb XH_XP1/zb 0.33849f
+C569 XH_XS1/pb b5 0.01074f
+C570 XH_XS1/pb a5 0.01074f
+C571 XH_XS1/pb clkd 0.07517f
+C572 XH_XS1/pb XL_XS2/p 0.12233f
+C573 XH_XS1/pb XH_XG0/g 0.06858f
+C574 XH_XS1/pb co0 0.38631f
+C575 XH_XS1/pb XL_XS3/p 0.06116f
+C576 XH_XS1/pb XH_XG1/gb 0.02063f
+C577 XH_XS1/pb XH_XG1/g 0.07352f
+C578 XH_XS1/pb XH_XC1/x 0.47238f
+C579 XH_XS1/pb XH_XC2/m1 0.00741f
+C580 XH_XS1/pb XH_XC2/m2 0.01137f
+C581 XH_XS1/pb XH_XC2/x 0.01483f
+C582 XH_XS1/pb XH_XC3/m3 0.37727f
+C583 XH_XS2/p XH_XS2/c 0.32862f
+C584 XH_XS2/p s6 0.18096f
+C585 XH_XS2/p XH_XS2/pb 0.41005f
+C586 XH_XS2/p XH_XS3/p 0.26794f
+C587 XH_XS2/p XH_XS3/c 0.06858f
+C588 XH_XS2/p XH_XP2/zb 0.34648f
+C589 XH_XS2/p XH_XP2/z 0.68924f
+C590 XH_XS2/p b6 0.00395f
+C591 XH_XS2/p a6 0.00395f
+C592 XH_XS2/p clkd 0.00601f
+C593 XH_XS2/p XH_XG0/g 0.07753f
+C594 XH_XS2/p co0 0.18231f
+C595 XH_XS2/p XL_XS3/p 0.06716f
+C596 XH_XS2/p XH_XG1/g 0.1556f
+C597 XH_XS2/p XH_XC3/m1 0.87405f
+C598 XH_XS2/p XH_XC3/m2 0.00741f
+C599 XH_XS2/p XH_XC3/m3 0.17786f
+C600 XH_XS2/p XH_XC3/f 0.07374f
+C601 XH_XS2/p XH_XC3/x 0.57121f
+C602 XH_XS2/p XH_XG2/g 0.07253f
+C603 XH_XS2/p XH_XC4/m1 0.61535f
+C604 XH_XS2/p XH_XC4/m2 1.42803f
+C605 XH_XS2/p XH_XC4/m3 0.00741f
+C606 XH_XS2/p XH_XC4/m4 0.01483f
+C607 XH_XS2/c s6 0.43145f
+C608 XH_XS2/c XH_XS2/pb 0.55834f
+C609 XH_XS2/c XH_XS3/c 0.00741f
+C610 XH_XS2/c clkd 0.40707f
+C611 XH_XS2/c XH_XG0/g 0.07524f
+C612 XH_XS2/c co0 0.14623f
+C613 XH_XS2/c XL_XS3/p 0.0733f
+C614 XH_XS2/c XH_XG1/g 0.08133f
+C615 XH_XS2/c XH_XC2/m1 0.22309f
+C616 XH_XS2/c XH_XC2/m2 0.57736f
+C617 XH_XS2/c XH_XC2/f 0.13132f
+C618 XH_XS2/c XH_XC2/x 1.00433f
+C619 XH_XS2/c XH_XC3/m1 0.02645f
+C620 XH_XS2/c XH_XC3/m2 0.02966f
+C621 XH_XS2/c XH_XC3/m3 0.0089f
+C622 XH_XS2/c XH_XC3/f 0.03507f
+C623 XH_XS2/c XH_XC3/x 0.02063f
+C624 XH_XS2/c XH_XG2/g 0
+C625 s6 XH_XS2/pb 0.24967f
+C626 s6 co0 0.00741f
+C627 s6 XL_XS3/p 0.00741f
+C628 XH_XS2/pb XH_XS3/p 0.32299f
+C629 XH_XS2/pb XH_XS3/c 0.01569f
+C630 XH_XS2/pb s7 0.0173f
+C631 XH_XS2/pb XH_XS3/pb 0.25748f
+C632 XH_XS2/pb XH_XP2/zb 0.41223f
+C633 XH_XS2/pb XH_XP2/z 0.07374f
+C634 XH_XS2/pb b6 0.06858f
+C635 XH_XS2/pb a6 0.06858f
+C636 XH_XS2/pb co0 0.3141f
+C637 XH_XS2/pb XL_XS3/p 0.06116f
+C638 XH_XS2/pb XH_XG2/g 0.06858f
+C639 XH_XS2/pb XH_XG3/g 0.06858f
+C640 XH_XS3/p XH_XS3/c 0.40161f
+C641 XH_XS3/p s7 0.18096f
+C642 XH_XS3/p XH_XS3/pb 0.41005f
+C643 XH_XS3/p XH_XP2/zb 0.02224f
+C644 XH_XS3/p XH_XP2/z 0.02224f
+C645 XH_XS3/p XH_XP3/zb 0.34431f
+C646 XH_XS3/p XH_XP3/z 0.68847f
+C647 XH_XS3/p b7 0.00395f
+C648 XH_XS3/p a7 0.00395f
+C649 XH_XS3/p clkd 0.00741f
+C650 XH_XS3/p XH_XG0/g 0.06934f
+C651 XH_XS3/p co0 0.06449f
+C652 XH_XS3/p XL_XS3/p 0.07202f
+C653 XH_XS3/p XH_XG1/g 0.06858f
+C654 XH_XS3/p XH_XG2/g 0.06858f
+C655 XH_XS3/p XH_XC4/m1 0.59076f
+C656 XH_XS3/p XH_XC4/m2 0.18528f
+C657 XH_XS3/p XH_XC4/m3 0.01483f
+C658 XH_XS3/p XH_XC4/m4 0.39372f
+C659 XH_XS3/p XH_XC4/x 0.67431f
+C660 XH_XS3/p co1 0.00741f
+C661 XH_XS3/p XH_XG3/g 0.13744f
+C662 XH_XS3/c s7 0.43145f
+C663 XH_XS3/c XH_XS3/pb 0.55855f
+C664 XH_XS3/c clkd 0.45777f
+C665 XH_XS3/c XH_XG0/g 0.06858f
+C666 XH_XS3/c co0 0.06116f
+C667 XH_XS3/c XL_XS3/p 0.0733f
+C668 XH_XS3/c XH_XG1/g 0.06116f
+C669 XH_XS3/c XH_XC3/m1 1.01363f
+C670 XH_XS3/c XH_XC3/m2 0.28958f
+C671 XH_XS3/c XH_XC3/m3 0.44036f
+C672 XH_XS3/c XH_XC3/f 0.09671f
+C673 XH_XS3/c XH_XC3/x 1.21494f
+C674 XH_XS3/c XH_XG2/g 0.06858f
+C675 s7 XH_XS3/pb 0.23775f
+C676 s7 XL_XS3/p 0.00741f
+C677 XH_XS3/pb XH_XP3/zb 0.41223f
+C678 XH_XS3/pb XH_XP3/z 0.07374f
+C679 XH_XS3/pb b7 0.06858f
+C680 XH_XS3/pb a7 0.06858f
+C681 XH_XS3/pb XL_XS3/p 0.06116f
+C682 XH_XS3/pb XH_XG3/g 0.06858f
+C683 XH_XP0/zb XH_XP0/z 1.00531f
+C684 XH_XP0/zb b4 0.1775f
+C685 XH_XP0/zb bb4 0.35184f
+C686 XH_XP0/zb a4 0.10757f
+C687 XH_XP0/z b4 0.28508f
+C688 XH_XP0/z bb4 0.2165f
+C689 XH_XP0/z a4 0.11231f
+C690 b4 bb4 0.44162f
+C691 b4 a4 0.28024f
+C692 b4 ab4 0.20599f
+C693 b4 XH_XG0/gb 0.4285f
+C694 bb4 a4 0.27088f
+C695 bb4 ab4 0.1134f
+C696 a4 ab4 0.11457f
+C697 a4 XH_XG0/gb 0.39167f
+C698 a4 XH_XG0/a_35_20# 0.00118f
+C699 XH_XP1/zb XH_XP1/z 1.00531f
+C700 XH_XP1/zb b5 0.18096f
+C701 XH_XP1/zb bb5 0.35184f
+C702 XH_XP1/zb a5 0.11231f
+C703 XH_XP1/zb XH_XG0/g 0.01483f
+C704 XH_XP1/z b5 0.28508f
+C705 XH_XP1/z bb5 0.2165f
+C706 XH_XP1/z a5 0.11231f
+C707 XH_XP1/z XH_XG0/g 0.01483f
+C708 b5 bb5 0.44162f
+C709 b5 a5 0.28024f
+C710 b5 ab5 0.20599f
+C711 b5 XH_XG0/g 0.14856f
+C712 b5 XH_XG1/gb 0.4285f
+C713 bb5 a5 0.27165f
+C714 bb5 ab5 0.1134f
+C715 bb5 XH_XG0/g 0.01483f
+C716 a5 ab5 0.11457f
+C717 a5 XH_XG0/g 0.00601f
+C718 a5 XH_XG1/gb 0.39167f
+C719 a5 XH_XG1/a_35_20# 0.00118f
+C720 ab5 XH_XG0/g 0.13744f
+C721 XL_XG0/gb XL_XG0/g 0.26117f
+C722 XL_XG0/gb c0 0.32915f
+C723 XL_XG0/g XL_XG1/gb 0.01483f
+C724 XL_XG0/g XL_XG1/g 0.02301f
+C725 XL_XG0/g XL_XG3/g 0.06934f
+C726 XL_XG0/g XL_XG2/g 0.28306f
+C727 XL_XG0/g XL_XC1/m1 0.02386f
+C728 XL_XG0/g XL_XC1/f 0.12521f
+C729 XL_XG0/g XL_XC1/x 0.17978f
+C730 XL_XG0/g clkd 0.02902f
+C731 XL_XG0/g XL_XS1/c 0.00741f
+C732 XL_XG0/g XL_XS0/p 0.03119f
+C733 XL_XG0/g c0 0.81997f
+C734 XL_XG0/g XL_XC2/m1 0.17978f
+C735 XL_XG0/g XL_XC2/m2 0.01112f
+C736 XL_XG0/g XL_XC2/f 0.30912f
+C737 XL_XG0/g XL_XC2/x 0.01483f
+C738 XL_XG0/g XL_XS2/c 0.00741f
+C739 XL_XG0/g XL_XC3/m1 0.01483f
+C740 XL_XG0/g XL_XC3/m2 0.17978f
+C741 XL_XG0/g XL_XC3/m3 0.01483f
+C742 XL_XG0/g XL_XC3/f 0.31653f
+C743 XL_XG0/g XL_XC3/x 0.01559f
+C744 XL_XG0/g XL_XS3/c 0.00741f
+C745 XL_XG0/g XL_XS2/p 0.01636f
+C746 XL_XG0/g XL_XC4/m1 0.00601f
+C747 XL_XG0/g XL_XC4/m2 0.00741f
+C748 XL_XG0/g XL_XC4/m3 0.17978f
+C749 XL_XG0/g XL_XC4/m4 0.00741f
+C750 XL_XG0/g XL_XC4/f 0.30171f
+C751 XL_XG0/g XL_XC4/x 0.01559f
+C752 XL_XG0/g co0 0.00741f
+C753 XL_XG0/g XL_XS3/p 0.00818f
+C754 XH_XP2/zb XH_XP2/z 1.00531f
+C755 XH_XP2/zb b6 0.18914f
+C756 XH_XP2/zb bb6 0.35184f
+C757 XH_XP2/zb a6 0.11154f
+C758 XH_XP2/zb XH_XG2/g 0.00741f
+C759 XH_XP2/zb XH_XG3/g 0.69062f
+C760 XH_XP2/z b6 0.28627f
+C761 XH_XP2/z bb6 0.2165f
+C762 XH_XP2/z a6 0.11014f
+C763 XH_XP2/z XH_XG2/g 0.01342f
+C764 b6 bb6 0.135f
+C765 b6 a6 0.43932f
+C766 b6 ab6 0.21341f
+C767 b6 XH_XG2/gb 0.17457f
+C768 b6 XH_XG2/a_35_20# 0
+C769 b6 XH_XG3/g 0.00818f
+C770 bb6 a6 0.27011f
+C771 bb6 ab6 0.1134f
+C772 bb6 XH_XG2/g 0.32299f
+C773 a6 ab6 0.24459f
+C774 a6 XH_XG2/gb 0.39107f
+C775 a6 XH_XG3/g 0.00818f
+C776 XL_XG1/gb XL_XG1/g 0.26117f
+C777 XL_XG1/gb c0 0.32915f
+C778 XL_XG1/g XL_XG3/g 0.06512f
+C779 XL_XG1/g XL_XG2/g 0.15227f
+C780 XL_XG1/g XL_XC1/x 0.47238f
+C781 XL_XG1/g clkd 0.01944f
+C782 XL_XG1/g XL_XS1/c 0.00741f
+C783 XL_XG1/g XL_XS0/p 0.54808f
+C784 XL_XG1/g c0 0.07996f
+C785 XL_XG1/g XL_XC2/m1 0.09159f
+C786 XL_XG1/g XL_XC2/m2 0.01483f
+C787 XL_XG1/g XL_XC2/f 0.1134f
+C788 XL_XG1/g XL_XC2/x 0.23133f
+C789 XL_XG1/g XL_XS2/c 0.00741f
+C790 XL_XG1/g XL_XC3/m1 0.31347f
+C791 XL_XG1/g XL_XC3/m2 0.01483f
+C792 XL_XG1/g XL_XC3/m3 0.01483f
+C793 XL_XG1/g XL_XC3/f 0.21871f
+C794 XL_XG1/g XL_XC3/x 0.01483f
+C795 XL_XG1/g XL_XS3/c 0.00741f
+C796 XL_XG1/g XL_XS2/p 0.01483f
+C797 XL_XG1/g XL_XC4/m1 0.00601f
+C798 XL_XG1/g XL_XC4/m2 0.30606f
+C799 XL_XG1/g XL_XC4/m3 0.01483f
+C800 XL_XG1/g XL_XC4/m4 0.00741f
+C801 XL_XG1/g XL_XC4/f 0.21871f
+C802 XL_XG1/g XL_XC4/x 0.01483f
+C803 XL_XG1/g co0 0.00741f
+C804 XL_XG1/g XL_XS3/p 0.06153f
+C805 XH_XP3/zb XH_XP3/z 1.00531f
+C806 XH_XP3/zb b7 0.18096f
+C807 XH_XP3/zb bb7 0.35184f
+C808 XH_XP3/zb a7 0.11231f
+C809 XH_XP3/zb XH_XG3/g 0.69062f
+C810 XH_XP3/z b7 0.28508f
+C811 XH_XP3/z bb7 0.2165f
+C812 XH_XP3/z a7 0.11231f
+C813 b7 bb7 0.44162f
+C814 b7 a7 0.28024f
+C815 b7 ab7 0.20599f
+C816 b7 XH_XG3/gb 0.4285f
+C817 b7 XH_XG3/g 0.10447f
+C818 bb7 a7 0.27165f
+C819 bb7 ab7 0.1134f
+C820 a7 ab7 0.11317f
+C821 a7 XH_XG3/gb 0.39167f
+C822 a7 XH_XG3/a_35_20# 0.00118f
+C823 a7 XH_XG3/g 0.00818f
+C824 XL_XG3/gb XL_XG3/g 0.59032f
+C825 XL_XG3/g XL_XG2/gb 0.32915f
+C826 XL_XG3/g XL_XG2/g 0.34083f
+C827 XL_XG3/g c0 0.00333f
+C828 XL_XG3/g XL_XS2/p 0.00741f
+C829 XL_XG3/g XL_XC4/m2 0.01044f
+C830 XL_XG3/g XL_XC4/m4 0.00741f
+C831 XL_XG3/g XL_XC4/f 0.91315f
+C832 XL_XG3/g XL_XC4/x 0.3196f
+C833 XL_XG3/g XL_XS3/p 0.14485f
+C834 XL_XG2/gb XL_XG2/g 0.27677f
+C835 XL_XG2/g clkd 0.01342f
+C836 XL_XG2/g XL_XS0/p 0.00741f
+C837 XL_XG2/g c0 0.00666f
+C838 XL_XG2/g XL_XC3/m1 0.00741f
+C839 XL_XG2/g XL_XC3/m2 0.00741f
+C840 XL_XG2/g XL_XC3/m3 0.01785f
+C841 XL_XG2/g XL_XC3/f 0.1134f
+C842 XL_XG2/g XL_XC3/x 0.27546f
+C843 XL_XG2/g XL_XS3/c 0.00741f
+C844 XL_XG2/g XL_XS2/p 0.00741f
+C845 XL_XG2/g XL_XC4/m1 0.28147f
+C846 XL_XG2/g XL_XC4/m2 0.01483f
+C847 XL_XG2/g XL_XC4/m3 0.01483f
+C848 XL_XG2/g XL_XC4/m4 0.01483f
+C849 XL_XG2/g XL_XC4/f 0.21012f
+C850 XL_XG2/g XL_XC4/x 0.01483f
+C851 XL_XG2/g co0 0.00741f
+C852 XL_XG2/g XL_XS3/p 0.00741f
+C853 XL_XC1/m1 XL_XC1/f 0.09671f
+C854 XL_XC1/m1 XL_XC1/x 0.4276f
+C855 XL_XC1/m1 clkd 0.50325f
+C856 XL_XC1/m1 XL_XS1/c 0.19343f
+C857 XL_XC1/m1 XL_XS0/p 0.33224f
+C858 XL_XC1/m1 c0 0.07528f
+C859 XL_XC1/m1 XL_XS2/c 0.00741f
+C860 XL_XC1/f XL_XC1/x 0.09671f
+C861 XL_XC1/f clkd 0.21871f
+C862 XL_XC1/f XL_XS1/c 0.09671f
+C863 XL_XC1/f c0 0.23419f
+C864 XL_XC1/x clkd 0.27465f
+C865 XL_XC1/x XL_XS1/c 0.82905f
+C866 XL_XC1/x XL_XS0/p 0.43437f
+C867 XL_XC1/x c0 0.01483f
+C868 XL_XC1/x XL_XS2/c 0.01074f
+C869 clkd XL_XS1/c 0.25362f
+C870 clkd XL_XS0/p 0.01078f
+C871 clkd c0 0.02149f
+C872 clkd ck 2.04819f
+C873 clkd XL_XC2/m1 0.59894f
+C874 clkd XL_XC2/m2 0.17457f
+C875 clkd XL_XC2/f 0.21871f
+C876 clkd XL_XC2/x 0.26388f
+C877 clkd XL_XS2/c 1.09078f
+C878 clkd XL_XC3/m1 0.25529f
+C879 clkd XL_XC3/m2 1.25899f
+C880 clkd XL_XC3/m3 0.25529f
+C881 clkd XL_XC3/f 0.21871f
+C882 clkd XL_XC3/x 0.33761f
+C883 clkd XL_XS3/c 0.33832f
+C884 clkd XL_XS2/p 0.20348f
+C885 clkd XH_XG0/g 0.09018f
+C886 clkd XL_XC4/m1 0.60557f
+C887 clkd XL_XC4/m2 0.77935f
+C888 clkd XL_XC4/m3 1.12104f
+C889 clkd XL_XC4/m4 0.32181f
+C890 clkd XL_XC4/f 0.21871f
+C891 clkd XL_XC4/x 0.71404f
+C892 clkd co0 0.65068f
+C893 clkd XL_XS3/p 0.23632f
+C894 clkd XH_XG1/g 0.07459f
+C895 clkd XH_XC1/m1 0.85166f
+C896 clkd XH_XC1/f 0.21871f
+C897 clkd XH_XC1/x 0.34503f
+C898 clkd XH_XC2/m1 0.60635f
+C899 clkd XH_XC2/m2 0.17457f
+C900 clkd XH_XC2/f 0.21871f
+C901 clkd XH_XC2/x 0.47807f
+C902 clkd XH_XC3/m1 0.25529f
+C903 clkd XH_XC3/m2 0.55576f
+C904 clkd XH_XC3/m3 0.2627f
+C905 clkd XH_XC3/f 0.21871f
+C906 clkd XH_XC3/x 0.96311f
+C907 clkd XH_XG2/g 0.01342f
+C908 clkd XH_XC4/m1 0.60557f
+C909 clkd XH_XC4/m2 0.77935f
+C910 clkd XH_XC4/m3 1.12845f
+C911 clkd XH_XC4/m4 0.40295f
+C912 clkd XH_XC4/f 0.21871f
+C913 clkd XH_XC4/x 0.581f
+C914 clkd co1 0.56986f
+C915 clkd XH_XG3/g 0.00741f
+C916 XL_XS1/c XL_XS0/p 0.69307f
+C917 XL_XS1/c c0 0.00741f
+C918 XL_XS1/c XL_XS2/c 0.20629f
+C919 XL_XS1/c s1 0.43145f
+C920 XL_XS0/p c0 0.25751f
+C921 XL_XS0/p XL_XC2/m1 0.27755f
+C922 XL_XS0/p XL_XC2/m2 0.33442f
+C923 XL_XS0/p XL_XC2/x 0.01112f
+C924 XL_XS0/p XL_XS2/c 0.00741f
+C925 XL_XS0/p XL_XC3/m2 0.45329f
+C926 XL_XS0/p XL_XC3/m3 1.60517f
+C927 XL_XS0/p XL_XC4/m3 0.50484f
+C928 XL_XS0/p XL_XC4/m4 0.4301f
+C929 XL_XS0/p s0 0.18501f
+C930 c0 XL_XC2/m1 0.01483f
+C931 c0 XL_XC2/m2 0.15883f
+C932 c0 XL_XC2/f 0.07668f
+C933 c0 XL_XC2/x 0.01559f
+C934 c0 XL_XS2/c 0.00741f
+C935 c0 XL_XC3/m1 0.01483f
+C936 c0 XL_XC3/m2 0.01483f
+C937 c0 XL_XC3/m3 0.07727f
+C938 c0 XL_XC3/f 0.18281f
+C939 c0 XL_XC3/x 0.01074f
+C940 c0 XL_XS3/c 0.00741f
+C941 c0 XL_XS2/p 0.00666f
+C942 c0 XL_XC4/m1 0.01342f
+C943 c0 XL_XC4/m2 0.01483f
+C944 c0 XL_XC4/m3 0.01483f
+C945 c0 XL_XC4/m4 0.1526f
+C946 c0 XL_XC4/f 0.08823f
+C947 c0 XL_XC4/x 0.01074f
+C948 c0 co0 0.00741f
+C949 c0 XL_XS3/p 0.00333f
+C950 c0 s0 0.43145f
+C951 ck XL_XS3/p 0.02664f
+C952 XL_XC2/m1 XL_XC2/m2 0.09671f
+C953 XL_XC2/m1 XL_XC2/f 0.09671f
+C954 XL_XC2/m1 XL_XC2/x 0.5307f
+C955 XL_XC2/m1 XL_XS2/c 0.19343f
+C956 XL_XC2/m1 XL_XS3/c 0.00741f
+C957 XL_XC2/m2 XL_XC2/x 0.26546f
+C958 XL_XC2/m2 XL_XS2/c 0.09671f
+C959 XL_XC2/m2 XL_XS3/c 0.00741f
+C960 XL_XC2/f XL_XC2/x 0.09671f
+C961 XL_XC2/f XL_XS2/c 0.09671f
+C962 XL_XC2/x XL_XS2/c 0.98369f
+C963 XL_XC2/x XL_XS3/c 0.01074f
+C964 XL_XS2/c XL_XS3/c 0.01722f
+C965 XL_XS2/c XL_XS2/p 0.22435f
+C966 XL_XS2/c s2 0.43145f
+C967 XL_XC3/m1 XL_XC3/m2 0.19343f
+C968 XL_XC3/m1 XL_XC3/m3 0.29014f
+C969 XL_XC3/m1 XL_XC3/f 0.09671f
+C970 XL_XC3/m1 XL_XC3/x 0.43974f
+C971 XL_XC3/m1 XL_XS3/c 0.19343f
+C972 XL_XC3/m1 XL_XS2/p 0.55841f
+C973 XL_XC3/m2 XL_XC3/m3 0.68534f
+C974 XL_XC3/m2 XL_XC3/f 0.09671f
+C975 XL_XC3/m2 XL_XC3/x 0.33089f
+C976 XL_XC3/m2 XL_XS3/c 0.28217f
+C977 XL_XC3/m2 XL_XS2/p 0.08115f
+C978 XL_XC3/m3 XL_XC3/f 0.09671f
+C979 XL_XC3/m3 XL_XC3/x 0.19343f
+C980 XL_XC3/m3 XL_XS3/c 0.44036f
+C981 XL_XC3/m3 XL_XS2/p 0.10413f
+C982 XL_XC3/f XL_XC3/x 0.09671f
+C983 XL_XC3/f XL_XS3/c 0.09671f
+C984 XL_XC3/x XL_XS3/c 1.21494f
+C985 XL_XC3/x XL_XS2/p 0.99437f
+C986 XL_XS3/c XL_XS2/p 0.09189f
+C987 XL_XS3/c XL_XS3/p 0.22861f
+C988 XL_XS2/p XL_XC4/m1 0.62136f
+C989 XL_XS2/p XL_XC4/m2 0.48386f
+C990 XL_XS2/p XL_XC4/m3 0.01483f
+C991 XL_XS2/p XL_XC4/m4 0.01483f
+C992 XL_XS2/p XL_XC4/x 0.01483f
+C993 XL_XS2/p co0 0.13805f
+C994 XL_XS2/p XL_XS3/p 0.55219f
+C995 XL_XS2/p s2 0.19114f
+C996 XH_XG0/gb XH_XG0/g 0.26117f
+C997 XH_XG0/g co0 0.55169f
+C998 XH_XG0/g XH_XG1/gb 0.01483f
+C999 XH_XG0/g XH_XG1/g 0.42021f
+C1000 XH_XG0/g XH_XC1/m1 0.02041f
+C1001 XH_XG0/g XH_XC1/f 0.12521f
+C1002 XH_XG0/g XH_XC1/x 0.17978f
+C1003 XH_XG0/g XH_XC2/m1 0.17978f
+C1004 XH_XG0/g XH_XC2/m2 0.00766f
+C1005 XH_XG0/g XH_XC2/f 0.30912f
+C1006 XH_XG0/g XH_XC2/x 0.01483f
+C1007 XH_XG0/g XH_XC3/m1 0.01137f
+C1008 XH_XG0/g XH_XC3/m2 0.17978f
+C1009 XH_XG0/g XH_XC3/m3 0.01137f
+C1010 XH_XG0/g XH_XC3/f 0.31308f
+C1011 XH_XG0/g XH_XC3/x 0.01559f
+C1012 XH_XG0/g XH_XG2/g 0.30262f
+C1013 XH_XG0/g XH_XC4/m1 0.00601f
+C1014 XH_XG0/g XH_XC4/m2 0.00741f
+C1015 XH_XG0/g XH_XC4/m3 0.17978f
+C1016 XH_XG0/g XH_XC4/m4 0.00395f
+C1017 XH_XG0/g XH_XC4/f 0.30171f
+C1018 XH_XG0/g XH_XC4/x 0.01559f
+C1019 XH_XG0/g co1 0.00741f
+C1020 XH_XG0/g XH_XG3/g 0.14562f
+C1021 XL_XC4/m1 XL_XC4/m2 0.19343f
+C1022 XL_XC4/m1 XL_XC4/m3 0.28217f
+C1023 XL_XC4/m1 XL_XC4/m4 0.29014f
+C1024 XL_XC4/m1 XL_XC4/f 0.09671f
+C1025 XL_XC4/m1 XL_XC4/x 0.09671f
+C1026 XL_XC4/m1 co0 0.25466f
+C1027 XL_XC4/m1 XL_XS3/p 0.65848f
+C1028 XL_XC4/m2 XL_XC4/m3 0.19343f
+C1029 XL_XC4/m2 XL_XC4/m4 0.09671f
+C1030 XL_XC4/m2 XL_XC4/f 0.09671f
+C1031 XL_XC4/m2 XL_XC4/x 0.63379f
+C1032 XL_XC4/m2 co0 0.19343f
+C1033 XL_XC4/m2 XL_XS3/p 0.17786f
+C1034 XL_XC4/m3 XL_XC4/m4 0.19343f
+C1035 XL_XC4/m3 XL_XC4/f 0.09671f
+C1036 XL_XC4/m3 XL_XC4/x 0.43398f
+C1037 XL_XC4/m3 co0 0.19343f
+C1038 XL_XC4/m3 XL_XS3/p 0.08115f
+C1039 XL_XC4/m4 XL_XC4/x 0.29887f
+C1040 XL_XC4/m4 co0 0.09671f
+C1041 XL_XC4/m4 XL_XS3/p 0.09159f
+C1042 XL_XC4/f XL_XC4/x 0.09671f
+C1043 XL_XC4/f co0 0.09671f
+C1044 XL_XC4/x co0 1.22094f
+C1045 XL_XC4/x XL_XS3/p 0.74804f
+C1046 co0 XL_XS3/p 0.21433f
+C1047 co0 XH_XG1/g 0.01151f
+C1048 co0 XH_XC1/m1 0.06186f
+C1049 co0 XH_XC1/f 0.16046f
+C1050 co0 XH_XC2/m1 0.01483f
+C1051 co0 XH_XC2/m2 0.15468f
+C1052 co0 XH_XC2/f 0.0813f
+C1053 co0 XH_XC2/x 0.01559f
+C1054 co0 XH_XC3/m3 0.06938f
+C1055 co0 XH_XC3/f 0.1656f
+C1056 co0 XH_XG2/g 0.14077f
+C1057 co0 XH_XC4/m1 0.01342f
+C1058 co0 XH_XC4/m2 0.01483f
+C1059 co0 XH_XC4/m3 0.01483f
+C1060 co0 XH_XC4/m4 0.14914f
+C1061 co0 XH_XC4/f 0.08823f
+C1062 co0 XH_XC4/x 0.01074f
+C1063 co0 co1 0.00741f
+C1064 co0 XH_XG3/g 0.00333f
+C1065 XH_XG1/gb XH_XG1/g 0.26117f
+C1066 XH_XG1/g XH_XC1/m1 0.00997f
+C1067 XH_XG1/g XH_XC1/x 0.01483f
+C1068 XH_XG1/g XH_XC2/m1 0.02527f
+C1069 XH_XG1/g XH_XC2/m2 0.01137f
+C1070 XH_XG1/g XH_XC2/f 0.1134f
+C1071 XH_XG1/g XH_XC2/x 0.23133f
+C1072 XH_XG1/g XH_XC3/m1 0.30606f
+C1073 XH_XG1/g XH_XC3/m2 0.00741f
+C1074 XH_XG1/g XH_XC3/m3 0.00395f
+C1075 XH_XG1/g XH_XC3/f 1.02025f
+C1076 XH_XG1/g XH_XC3/x 0.00741f
+C1077 XH_XG1/g XH_XG2/g 0.25258f
+C1078 XH_XG1/g XH_XC4/m1 0.00601f
+C1079 XH_XG1/g XH_XC4/m2 0.30606f
+C1080 XH_XG1/g XH_XC4/m3 0.00741f
+C1081 XH_XG1/g XH_XC4/m4 0.00395f
+C1082 XH_XG1/g XH_XC4/f 0.78696f
+C1083 XH_XG1/g XH_XC4/x 0.00741f
+C1084 XH_XG1/g XH_XG3/g 0.11822f
+C1085 XH_XG2/gb XH_XG2/g 0.59032f
+C1086 XH_XG2/gb XH_XG3/g 0.01559f
+C1087 XH_XG3/gb XH_XG3/g 0.27677f
+C1088 XH_XC1/m1 XH_XC1/f 0.09671f
+C1089 XH_XC1/m1 XH_XC1/x 0.4276f
+C1090 XH_XC1/f XH_XC1/x 0.09671f
+C1091 XH_XC2/m1 XH_XC2/m2 0.09671f
+C1092 XH_XC2/m1 XH_XC2/f 0.09671f
+C1093 XH_XC2/m1 XH_XC2/x 0.5307f
+C1094 XH_XC2/m2 XH_XC2/x 0.26546f
+C1095 XH_XC2/f XH_XC2/x 0.09671f
+C1096 XH_XC3/m1 XH_XC3/m2 0.19343f
+C1097 XH_XC3/m1 XH_XC3/m3 0.29014f
+C1098 XH_XC3/m1 XH_XC3/f 0.09671f
+C1099 XH_XC3/m1 XH_XC3/x 0.43974f
+C1100 XH_XC3/m1 XH_XG2/g 0.00395f
+C1101 XH_XC3/m2 XH_XC3/m3 0.68534f
+C1102 XH_XC3/m2 XH_XC3/f 0.09671f
+C1103 XH_XC3/m2 XH_XC3/x 0.33089f
+C1104 XH_XC3/m2 XH_XG2/g 0.00741f
+C1105 XH_XC3/m3 XH_XC3/f 0.09671f
+C1106 XH_XC3/m3 XH_XC3/x 0.19343f
+C1107 XH_XC3/m3 XH_XG2/g 0.01785f
+C1108 XH_XC3/f XH_XC3/x 0.09671f
+C1109 XH_XC3/f XH_XG2/g 0.12848f
+C1110 XH_XC3/x XH_XG2/g 0.27546f
+C1111 XH_XG2/g XH_XC4/m1 0.28147f
+C1112 XH_XG2/g XH_XC4/m2 0.01483f
+C1113 XH_XG2/g XH_XC4/m3 0.01483f
+C1114 XH_XG2/g XH_XC4/m4 0.01137f
+C1115 XH_XG2/g XH_XC4/f 0.38872f
+C1116 XH_XG2/g XH_XC4/x 0.01483f
+C1117 XH_XG2/g co1 0.00741f
+C1118 XH_XG2/g XH_XG3/g 0.23106f
+C1119 XH_XC4/m1 XH_XC4/m2 0.19343f
+C1120 XH_XC4/m1 XH_XC4/m3 0.28217f
+C1121 XH_XC4/m1 XH_XC4/m4 0.29014f
+C1122 XH_XC4/m1 XH_XC4/f 0.09671f
+C1123 XH_XC4/m1 XH_XC4/x 0.09671f
+C1124 XH_XC4/m1 co1 0.25466f
+C1125 XH_XC4/m1 XH_XG3/g 0.00741f
+C1126 XH_XC4/m2 XH_XC4/m3 0.19343f
+C1127 XH_XC4/m2 XH_XC4/m4 0.09671f
+C1128 XH_XC4/m2 XH_XC4/f 0.09671f
+C1129 XH_XC4/m2 XH_XC4/x 0.63379f
+C1130 XH_XC4/m2 co1 0.19343f
+C1131 XH_XC4/m2 XH_XG3/g 0.01785f
+C1132 XH_XC4/m3 XH_XC4/m4 0.19343f
+C1133 XH_XC4/m3 XH_XC4/f 0.09671f
+C1134 XH_XC4/m3 XH_XC4/x 0.43398f
+C1135 XH_XC4/m3 co1 0.19343f
+C1136 XH_XC4/m3 XH_XG3/g 0.00741f
+C1137 XH_XC4/m4 XH_XC4/x 0.29887f
+C1138 XH_XC4/m4 co1 0.09671f
+C1139 XH_XC4/m4 XH_XG3/g 0.00741f
+C1140 XH_XC4/f XH_XC4/x 0.09671f
+C1141 XH_XC4/f co1 0.09671f
+C1142 XH_XC4/f XH_XG3/g 0.1134f
+C1143 XH_XC4/x co1 1.22094f
+C1144 XH_XC4/x XH_XG3/g 0.32701f
+C1145 co1 XH_XG3/g 0.00741f
+C1146 s2 0 0.23622f
+C1147 s1 0 0.23622f
+C1148 s0 0 0.23622f
+C1149 XH_XG3/g 0 0.88467f
+C1150 co1 0 1.77731f
+C1151 XH_XC4/x 0 2.45757f
+C1152 XH_XC4/f 0 1.24123f
+C1153 XH_XC4/m4 0 3.12478f
+C1154 XH_XC4/m3 0 2.22683f
+C1155 XH_XC4/m2 0 2.07942f
+C1156 XH_XC4/m1 0 2.41834f
+C1157 XH_XG2/g 0 1.36731f
+C1158 XH_XC3/x 0 2.21667f
+C1159 XH_XC3/f 0 1.31613f
+C1160 XH_XC3/m3 0 2.20297f
+C1161 XH_XC3/m2 0 1.95326f
+C1162 XH_XC3/m1 0 1.98974f
+C1163 XH_XC2/x 0 1.71424f
+C1164 XH_XC2/f 0 0.78129f
+C1165 XH_XC2/m2 0 2.06057f
+C1166 XH_XC2/m1 0 1.40445f
+C1167 XH_XC1/x 0 1.51818f
+C1168 XH_XC1/f 0 0.84616f
+C1169 XH_XC1/m1 0 1.29379f
+C1170 XH_XG3/gb 0 0.88796f
+C1171 XH_XG2/gb 0 0.88796f
+C1172 XH_XG1/g 0 1.68368f
+C1173 XH_XG1/gb 0 0.88796f
+C1174 XL_XS3/p 0 1.71056f
+C1175 co0 0 4.01287f
+C1176 XL_XC4/x 0 2.45757f
+C1177 XL_XC4/f 0 1.24123f
+C1178 XL_XC4/m4 0 3.12478f
+C1179 XL_XC4/m3 0 2.22683f
+C1180 XL_XC4/m2 0 2.07942f
+C1181 XL_XC4/m1 0 2.41834f
+C1182 XH_XG0/g 0 2.19992f
+C1183 XH_XG0/gb 0 0.88796f
+C1184 XL_XS2/p 0 2.34044f
+C1185 XL_XS3/c 0 3.00399f
+C1186 XL_XC3/x 0 2.21667f
+C1187 XL_XC3/f 0 1.31613f
+C1188 XL_XC3/m3 0 2.20297f
+C1189 XL_XC3/m2 0 1.95326f
+C1190 XL_XC3/m1 0 1.98974f
+C1191 XL_XS2/c 0 2.54872f
+C1192 XL_XC2/x 0 1.71424f
+C1193 XL_XC2/f 0 0.78129f
+C1194 XL_XC2/m2 0 2.06057f
+C1195 XL_XC2/m1 0 1.40445f
+C1196 ck 0 2.39032f
+C1197 c0 0 2.7511f
+C1198 XL_XS0/p 0 3.24293f
+C1199 XL_XS1/c 0 2.36121f
+C1200 clkd 0 14.16103f
+C1201 XL_XC1/x 0 1.51818f
+C1202 XL_XC1/f 0 0.84616f
+C1203 XL_XC1/m1 0 1.29379f
+C1204 XL_XG2/g 0 1.83487f
+C1205 XL_XG2/gb 0 0.88796f
+C1206 XL_XG3/g 0 1.39229f
+C1207 XL_XG3/gb 0 0.88796f
+C1208 ab7 0 0.18688f
+C1209 a7 0 1.04826f
+C1210 bb7 0 0.83808f
+C1211 b7 0 1.14162f
+C1212 XH_XP3/z 0 1.62637f
+C1213 XH_XP3/zb 0 1.79356f
+C1214 XL_XG1/g 0 1.77245f
+C1215 XL_XG1/gb 0 0.88796f
+C1216 ab6 0 0.18688f
+C1217 a6 0 1.11628f
+C1218 bb6 0 0.83808f
+C1219 b6 0 1.22995f
+C1220 XH_XP2/z 0 1.62637f
+C1221 XH_XP2/zb 0 1.79356f
+C1222 XL_XG0/g 0 2.19992f
+C1223 XL_XG0/gb 0 0.88796f
+C1224 ab5 0 0.18688f
+C1225 a5 0 1.1145f
+C1226 bb5 0 0.83808f
+C1227 b5 0 1.1297f
+C1228 XH_XP1/z 0 1.62637f
+C1229 XH_XP1/zb 0 1.79356f
+C1230 ab4 0 0.18688f
+C1231 a4 0 1.05193f
+C1232 bb4 0 0.83808f
+C1233 b4 0 1.14895f
+C1234 XH_XP0/z 0 1.62637f
+C1235 XH_XP0/zb 0 1.79356f
+C1236 XH_XS3/pb 0 1.82453f
+C1237 s7 0 0.23622f
+C1238 XH_XS3/c 0 2.40075f
+C1239 XH_XS3/p 0 1.65505f
+C1240 XH_XS2/pb 0 1.56843f
+C1241 s6 0 0.23622f
+C1242 XH_XS2/c 0 1.97083f
+C1243 XH_XS2/p 0 2.1578f
+C1244 XH_XS1/pb 0 1.38106f
+C1245 s5 0 0.20511f
+C1246 XH_XS1/c 0 1.9435f
+C1247 XH_XS1/p 0 2.76556f
+C1248 XH_XS0/pb 0 2.0385f
+C1249 s4 0 0.23622f
+C1250 XH_XS0/p 0 3.19871f
+C1251 ab2 0 0.18688f
+C1252 a2 0 1.11628f
+C1253 bb2 0 0.83808f
+C1254 b2 0 1.22995f
+C1255 XL_XS2/pb 0 2.45664f
+C1256 XL_XP2/z 0 1.62637f
+C1257 XL_XP2/zb 0 1.79356f
+C1258 ab3 0 0.18688f
+C1259 a3 0 1.05396f
+C1260 bb3 0 0.83808f
+C1261 b3 0 1.16371f
+C1262 XL_XS3/pb 0 2.65961f
+C1263 XL_XP3/z 0 1.62637f
+C1264 XL_XP3/zb 0 1.79356f
+C1265 ab1 0 0.18688f
+C1266 a1 0 1.0531f
+C1267 bb1 0 0.83808f
+C1268 b1 0 1.15736f
+C1269 XL_XS1/pb 0 1.52148f
+C1270 XL_XS1/p 0 2.94185f
+C1271 XL_XP1/z 0 1.62637f
+C1272 XL_XP1/zb 0 1.79356f
+C1273 gnd 0 29.15509f
+C1274 ab0 0 0.18688f
+C1275 a0 0 1.05763f
+C1276 bb0 0 0.83808f
+C1277 b0 0 1.16737f
+C1278 XL_XS0/pb 0 1.4518f
+C1279 vdd 0 0.23414p
+C1280 XL_XP0/z 0 1.62637f
+C1281 XL_XP0/zb 0 1.79356f
+C1282 s3 0 0.23622f
+.ends

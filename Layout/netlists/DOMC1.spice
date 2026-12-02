@@ -1,0 +1,55 @@
+.subckt DOMC1 g0 p0 c0 clkd c x vdd gnd
+M1000 x clkd vdd vdd pfet w=0.9u l=0.18u
++  ad=0.4131p pd=2.07u as=1.6605p ps=4.86u
+M1001 f g0 x Gnd nfet w=1.8u l=0.18u
++  ad=1.4985p pd=3.96u as=1.134p ps=3.06u
+M1002 vdd x c vdd pfet w=3.6u l=0.18u
++  ad=1.6605p pd=4.86u as=2.916p ps=8.82u
+M1003 vdd c x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.4131p ps=2.07u
+M1004 vdd clkd m1 vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.3645p ps=2.52u
+M1005 c x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.1907p ps=3.96u
+M1006 x p0 m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1007 gnd clkd f Gnd nfet w=2.7u l=0.18u
++  ad=1.1907p pd=3.96u as=1.4985p ps=3.96u
+M1008 f c0 m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.458p ps=5.22u
+C0 m1 f 0.09671f
+C1 m1 vdd 0.16f
+C2 m1 x 0.4276f
+C3 m1 clkd 0.49584f
+C4 m1 c 0.19343f
+C5 m1 p0 0.33224f
+C6 m1 g0 0.01044f
+C7 m1 c0 0.06186f
+C8 m1 gnd 0.02749f
+C9 f x 0.09671f
+C10 f clkd 0.21871f
+C11 f c 0.09671f
+C12 f g0 0.11549f
+C13 f c0 0.15445f
+C14 f gnd 0.02749f
+C15 vdd x 0.23703f
+C16 vdd clkd 0.56037f
+C17 vdd c 0.4643f
+C18 x clkd 0.26388f
+C19 x c 0.82905f
+C20 x p0 0.36064f
+C21 x g0 0.16495f
+C22 x gnd 0.01375f
+C23 clkd c 0.24876f
+C24 c gnd 0.01375f
+C25 gnd 0 0.65213f
+C26 c0 0 0.28256f
+C27 g0 0 0.39643f
+C28 p0 0 0.41327f
+C29 c 0 1.23598f
+C30 clkd 0 0.88386f
+C31 x 0 1.51818f
+C32 vdd 0 7.32547f
+C33 f 0 0.84616f
+C34 m1 0 1.29379f
+.ends

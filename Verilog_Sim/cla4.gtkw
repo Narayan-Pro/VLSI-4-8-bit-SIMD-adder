@@ -1,0 +1,36 @@
+[*] GTKWave save file - Aditya Narayan Gaur - 2025102104
+[dumpfile] "tb_cla4.vcd"
+[timestart] 0
+[size] 1600 900
+[sst_width] 200
+[signals_width] 260
+@200
+-Clock & inputs
+@28
+tb_cla4.clk
+@22
+tb_cla4.a[3:0]
+@22
+tb_cla4.b[3:0]
+@28
+tb_cla4.cin
+@200
+-Inside CLA (after input FFs)
+@22
+tb_cla4.dut.u_cla.p[3:0]
+@22
+tb_cla4.dut.u_cla.g[3:0]
+@22
+tb_cla4.dut.u_cla.c[4:0]
+@200
+-Registered outputs
+@28
+tb_cla4.cout
+@22
+tb_cla4.sum[3:0]
+@200
+-Golden model
+@22
+tb_cla4.exp2[4:0]
+@22
+tb_cla4.errors

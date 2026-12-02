@@ -1,0 +1,59 @@
+.subckt CPLXOR a ab b bb p pb vdd gnd
+M1000 zb b ab Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1001 ab bb z Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1002 a bb zb Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1003 pb zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=2.268p ps=4.86u
+M1004 z b a Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1005 zb z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0.2268p ps=1.62u
+M1006 pb zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1007 gnd z p Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1008 vdd z p vdd pfet w=3.6u l=0.18u
++  ad=2.268p pd=4.86u as=2.916p ps=8.82u
+M1009 vdd zb z vdd pfet w=0.36u l=0.18u
++  ad=0.2268p pd=1.62u as=0.2916p ps=2.34u
+C0 zb z 1.00531f
+C1 zb vdd 0.55415f
+C2 zb p 0.33089f
+C3 zb pb 0.33849f
+C4 zb b 0.17354f
+C5 zb bb 0.35184f
+C6 zb a 0.09671f
+C7 zb gnd 0.01375f
+C8 z vdd 0.55415f
+C9 z p 0.67365f
+C10 z b 0.27026f
+C11 z bb 0.2165f
+C12 z a 0.09671f
+C13 z gnd 0.01375f
+C14 vdd p 0.08071f
+C15 vdd pb 0.08071f
+C16 p pb 0.02584f
+C17 p gnd 0.01375f
+C18 pb gnd 0.01375f
+C19 b bb 0.11864f
+C20 b a 0.26388f
+C21 b ab 0.20599f
+C22 bb a 0.25529f
+C23 bb ab 0.1134f
+C24 a ab 0.10715f
+C25 a gnd 0.02749f
+C26 ab gnd 0.01375f
+C27 gnd 0 0.62708f
+C28 ab 0 0.18434f
+C29 a 0 0.62364f
+C30 bb 0 0.83554f
+C31 b 0 0.72535f
+C32 pb 0 0.76061f
+C33 p 0 0.67094f
+C34 vdd 0 7.32547f
+C35 z 0 1.62637f
+C36 zb 0 1.79356f
+.ends

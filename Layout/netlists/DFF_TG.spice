@@ -1,0 +1,110 @@
+.subckt DFF_TG d clk q qb vdd gnd
+M1000 m2 m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.567p ps=2.16u
+M1001 qb q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0.8505p ps=3.06u
+M1002 m2 m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.9315p pd=3.06u as=1.134p ps=3.06u
+M1003 vdd clk clkb vdd pfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1004 vdd m2 m3 vdd pfet w=0.54u l=0.18u
++  ad=0.8505p pd=3.06u as=0.2754p ps=1.8u
+M1005 qb q gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.4212p ps=2.16u
+M1006 m1 clkb d Gnd nfet w=0.9u l=0.18u
++  ad=0.4212p pd=2.16u as=0.729p ps=3.42u
+M1007 m1 clk d vdd pfet w=0.9u l=0.18u
++  ad=0.4212p pd=2.16u as=0.729p ps=3.42u
+M1008 gnd q s3 Gnd nfet w=0.27u l=0.18u
++  ad=0.7857p pd=3.06u as=0.1863p ps=1.62u
+M1009 vdd q s3 vdd pfet w=0.54u l=0.18u
++  ad=1.5795p pd=4.86u as=0.2754p ps=1.8u
+M1010 s3 clkb s1 Gnd nfet w=0.27u l=0.18u
++  ad=0.1863p pd=1.62u as=0.4212p ps=2.16u
+M1011 gnd clk clkb Gnd nfet w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.729p ps=3.42u
+M1012 s1 clkb m2 vdd pfet w=0.9u l=0.18u
++  ad=0.4212p pd=2.16u as=0.9315p ps=3.06u
+M1013 q s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=1.5795p ps=4.86u
+M1014 m3 clkb m1 vdd pfet w=0.27u l=0.18u
++  ad=0.2754p pd=1.8u as=0.4212p ps=2.16u
+M1015 gnd m2 m3 Gnd nfet w=0.27u l=0.18u
++  ad=0.4212p pd=2.16u as=0.1863p ps=1.62u
+M1016 m3 clk m1 Gnd nfet w=0.27u l=0.18u
++  ad=0.1863p pd=1.62u as=0.4212p ps=2.16u
+M1017 q s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0.7857p ps=3.06u
+M1018 s3 clk s1 vdd pfet w=0.27u l=0.18u
++  ad=0.2754p pd=1.8u as=0.4212p ps=2.16u
+M1019 s1 clk m2 Gnd nfet w=0.9u l=0.18u
++  ad=0.4212p pd=2.16u as=0.567p ps=2.16u
+C0 m1 clkb 0.79187f
+C1 m1 s1 0.58224f
+C2 m1 m2 0.62226f
+C3 m1 s3 0.19343f
+C4 m1 vdd 0.35323f
+C5 m1 clk 0.81985f
+C6 m1 q 0.44961f
+C7 m1 d 0.1771f
+C8 m1 qb 0.19343f
+C9 m1 gnd 0.01375f
+C10 clkb s1 0.83704f
+C11 clkb m2 0.75162f
+C12 clkb s3 0.6441f
+C13 clkb m3 0.06186f
+C14 clkb vdd 0.69801f
+C15 clkb clk 1.4082f
+C16 clkb q 0.47915f
+C17 clkb d 0.59341f
+C18 clkb qb 0.19343f
+C19 clkb gnd 0.01375f
+C20 s1 m2 0.4276f
+C21 s1 s3 0.27382f
+C22 s1 vdd 0.23703f
+C23 s1 clk 1.00886f
+C24 s1 q 0.48038f
+C25 s1 gnd 0.01375f
+C26 m2 s3 0.09671f
+C27 m2 m3 0.32573f
+C28 m2 vdd 0.4049f
+C29 m2 clk 0.55402f
+C30 m2 q 0.73689f
+C31 m2 d 0.19343f
+C32 m2 qb 0.05533f
+C33 m2 gnd 0.01375f
+C34 s3 vdd 0.15473f
+C35 s3 clk 0.69872f
+C36 s3 q 0.33849f
+C37 s3 gnd 0.01375f
+C38 m3 vdd 0.15473f
+C39 m3 clk 0.27664f
+C40 m3 q 0.29443f
+C41 m3 qb 0.19343f
+C42 m3 gnd 0.01375f
+C43 vdd clk 0.77955f
+C44 vdd q 0.57717f
+C45 vdd d 0.14868f
+C46 vdd qb 0.12602f
+C47 clk q 0.29014f
+C48 clk d 0.41852f
+C49 clk qb 0.19343f
+C50 q d 0.29014f
+C51 q qb 0.78966f
+C52 q gnd 0.01375f
+C53 d qb 0.48553f
+C54 d gnd 0.01375f
+C55 qb gnd 0.01375f
+C56 gnd 0 1.22066f
+C57 qb 0 1.02797f
+C58 d 0 1.02797f
+C59 q 0 2.96472f
+C60 clk 0 3.19767f
+C61 vdd 0 13.4596f
+C62 m3 0 1.17408f
+C63 s3 0 1.03956f
+C64 m2 0 2.47842f
+C65 s1 0 1.80377f
+C66 clkb 0 3.05631f
+C67 m1 0 2.35508f
+.ends

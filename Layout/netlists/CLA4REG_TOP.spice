@@ -1,0 +1,2479 @@
+.subckt CLA4REG_TOP vdd gnd A0 A1 A2 A3 B0 B1 B2 B3 C0 clk S0 S1 S2 S3 C4
+M1000 XCORE_XC1/x XCKD_7/out vdd vdd pfet w=0.9u l=0.18u
++  ad=0.4131p pd=2.07u as=1.6605p ps=4.86u
+M1001 XCORE_XC1/f XCORE_XG0/g XCORE_XC1/x Gnd nfet w=1.8u l=0.18u
++  ad=1.4985p pd=3.96u as=1.134p ps=3.06u
+M1002 vdd XCORE_XC1/x XCORE_XS1/c vdd pfet w=3.6u l=0.18u
++  ad=1.6605p pd=4.86u as=2.916p ps=8.82u
+M1003 vdd XCORE_XS1/c XCORE_XC1/x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.4131p ps=2.07u
+M1004 vdd XCKD_7/out XCORE_XC1/m1 vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.3645p ps=2.52u
+M1005 XCORE_XS1/c XCORE_XC1/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.1907p ps=3.96u
+M1006 XCORE_XC1/x XCORE_XS0/p XCORE_XC1/m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1007 gnd XCKD_7/out XCORE_XC1/f Gnd nfet w=2.7u l=0.18u
++  ad=1.1907p pd=3.96u as=1.4985p ps=3.96u
+M1008 XCORE_XC1/f XFC0/q XCORE_XC1/m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.458p ps=5.22u
+M1009 XCORE_XC2/f XCORE_XG1/g XCORE_XC2/x Gnd nfet w=1.8u l=0.18u
++  ad=1.4985p pd=3.96u as=1.134p ps=3.06u
+M1010 vdd XCORE_XS2/c XCORE_XC2/x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.4131p ps=2.07u
+M1011 vdd XCORE_XC2/x XCORE_XS2/c vdd pfet w=3.6u l=0.18u
++  ad=1.6605p pd=4.86u as=2.916p ps=8.82u
+M1012 XCORE_XC2/m2 XFC0/q XCORE_XC2/f Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1013 vdd XCKD_7/out XCORE_XC2/m1 vdd pfet w=0.45u l=0.18u
++  ad=0.2835p pd=1.71u as=0.3645p ps=2.52u
+M1014 XCORE_XS2/c XCORE_XC2/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.1907p ps=3.96u
+M1015 XCORE_XC2/x XCORE_XS1/p XCORE_XC2/m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1016 gnd XCKD_7/out XCORE_XC2/f Gnd nfet w=2.7u l=0.18u
++  ad=1.1907p pd=3.96u as=1.4985p ps=3.96u
+M1017 XCORE_XC2/m1 XCORE_XS0/p XCORE_XC2/m2 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1018 XCORE_XC2/f XCORE_XG0/g XCORE_XC2/m1 Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1019 XCORE_XC2/x XCKD_7/out vdd vdd pfet w=0.9u l=0.18u
++  ad=0.4131p pd=2.07u as=1.6605p ps=4.86u
+M1020 XCORE_XC2/m2 XCKD_7/out vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.2835p ps=1.71u
+M1021 XCORE_XS3/c XCORE_XC3/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.5552p ps=4.86u
+M1022 vdd XCKD_7/out XCORE_XC3/m1 vdd pfet w=0.45u l=0.18u
++  ad=0.2835p pd=1.71u as=0.3645p ps=2.52u
+M1023 vdd XCKD_7/out XCORE_XC3/m3 vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.3645p ps=2.52u
+M1024 XCORE_XC3/f XCORE_XG2/g XCORE_XC3/x Gnd nfet w=2.7u l=0.18u
++  ad=2.0655p pd=4.86u as=1.701p ps=3.96u
+M1025 XCORE_XC3/x XCORE_XS2/p XCORE_XC3/m1 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1026 XCORE_XC3/f XFC0/q XCORE_XC3/m3 Gnd nfet w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=2.187p ps=7.02u
+M1027 XCORE_XC3/m1 XCORE_XG1/g XCORE_XC3/f Gnd nfet w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=1.701p ps=3.96u
+M1028 XCORE_XC3/f XCORE_XG0/g XCORE_XC3/m2 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1029 gnd XCKD_7/out XCORE_XC3/f Gnd nfet w=3.6u l=0.18u
++  ad=1.5552p pd=4.86u as=2.0655p ps=4.86u
+M1030 XCORE_XC3/m2 XCKD_7/out vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.2835p ps=1.71u
+M1031 vdd XCORE_XC3/x XCORE_XS3/c vdd pfet w=3.6u l=0.18u
++  ad=1.7577p pd=4.86u as=2.916p ps=8.82u
+M1032 XCORE_XC3/m1 XCORE_XS1/p XCORE_XC3/m2 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1033 XCORE_XC3/m2 XCORE_XS0/p XCORE_XC3/m3 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1034 vdd XCORE_XS3/c XCORE_XC3/x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.5913p ps=2.52u
+M1035 XCORE_XC3/x XCKD_7/out vdd vdd pfet w=1.35u l=0.18u
++  ad=0.5913p pd=2.52u as=1.7577p ps=4.86u
+M1036 vdd XFC4/d XCORE_XC4/x vdd pfet w=0.27u l=0.36u
++  ad=0.2268p pd=2.16u as=0.5913p ps=2.52u
+M1037 XCORE_XC4/x XCKD_7/out vdd vdd pfet w=1.35u l=0.18u
++  ad=0.5913p pd=2.52u as=1.7577p ps=4.86u
+M1038 vdd XCKD_7/out XCORE_XC4/m1 vdd pfet w=0.45u l=0.18u
++  ad=0.2835p pd=1.71u as=0.3645p ps=2.52u
+M1039 XCORE_XC4/m1 XCORE_XS2/p XCORE_XC4/m2 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1040 XCORE_XC4/f XCORE_XG2/g XCORE_XC4/m1 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1041 XCORE_XC4/m4 XCKD_7/out vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.2835p ps=1.71u
+M1042 vdd XCKD_7/out XCORE_XC4/m3 vdd pfet w=0.45u l=0.18u
++  ad=0.2835p pd=1.71u as=0.3645p ps=2.52u
+M1043 XCORE_XC4/f XCORE_XG3/g XCORE_XC4/x Gnd nfet w=2.7u l=0.18u
++  ad=2.0655p pd=4.86u as=1.701p ps=3.96u
+M1044 XCORE_XC4/m2 XCORE_XS1/p XCORE_XC4/m3 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1045 XCORE_XC4/x XCORE_XS3/p XCORE_XC4/m1 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1046 XCORE_XC4/m4 XFC0/q XCORE_XC4/f Gnd nfet w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=1.701p ps=3.96u
+M1047 XCORE_XC4/m3 XCORE_XS0/p XCORE_XC4/m4 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1048 XCORE_XC4/m2 XCORE_XG1/g XCORE_XC4/f Gnd nfet w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=1.701p ps=3.96u
+M1049 XFC4/d XCORE_XC4/x gnd Gnd nfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=1.5552p ps=4.86u
+M1050 XCORE_XC4/f XCORE_XG0/g XCORE_XC4/m3 Gnd nfet w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1051 gnd XCKD_7/out XCORE_XC4/f Gnd nfet w=3.6u l=0.18u
++  ad=1.5552p pd=4.86u as=2.0655p ps=4.86u
+M1052 XCORE_XC4/m2 XCKD_7/out vdd vdd pfet w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.2835p ps=1.71u
+M1053 vdd XCORE_XC4/x XFC4/d vdd pfet w=3.6u l=0.18u
++  ad=1.7577p pd=4.86u as=2.916p ps=8.82u
+M1054 XFC0/m2 XFC0/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.567p ps=2.16u
+M1055 XFC0/qb XFC0/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0.8505p ps=3.06u
+M1056 XFC0/m2 XFC0/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.9315p pd=3.06u as=1.134p ps=3.06u
+M1057 vdd clk XFC0/clkb vdd pfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1058 vdd XFC0/m2 XFC0/m3 vdd pfet w=0.54u l=0.18u
++  ad=0.8505p pd=3.06u as=0.2754p ps=1.8u
+M1059 XFC0/qb XFC0/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.4212p ps=2.16u
+M1060 XFC0/m1 XFC0/clkb C0 Gnd nfet w=0.9u l=0.18u
++  ad=0.4212p pd=2.16u as=0.729p ps=3.42u
+M1061 XFC0/m1 clk C0 vdd pfet w=0.9u l=0.18u
++  ad=0.4212p pd=2.16u as=0.729p ps=3.42u
+M1062 gnd XFC0/q XFC0/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0.7857p pd=3.06u as=0.1863p ps=1.62u
+M1063 vdd XFC0/q XFC0/s3 vdd pfet w=0.54u l=0.18u
++  ad=1.5795p pd=4.86u as=0.2754p ps=1.8u
+M1064 XFC0/s3 XFC0/clkb XFC0/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0.1863p pd=1.62u as=0.4212p ps=2.16u
+M1065 gnd clk XFC0/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.729p ps=3.42u
+M1066 XFC0/s1 XFC0/clkb XFC0/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.4212p pd=2.16u as=0.9315p ps=3.06u
+M1067 XFC0/q XFC0/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=1.5795p ps=4.86u
+M1068 XFC0/m3 XFC0/clkb XFC0/m1 vdd pfet w=0.27u l=0.18u
++  ad=0.2754p pd=1.8u as=0.4212p ps=2.16u
+M1069 gnd XFC0/m2 XFC0/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0.4212p pd=2.16u as=0.1863p ps=1.62u
+M1070 XFC0/m3 clk XFC0/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0.1863p pd=1.62u as=0.4212p ps=2.16u
+M1071 XFC0/q XFC0/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0.7857p ps=3.06u
+M1072 XFC0/s3 clk XFC0/s1 vdd pfet w=0.27u l=0.18u
++  ad=0.2754p pd=1.8u as=0.4212p ps=2.16u
+M1073 XFC0/s1 clk XFC0/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0.4212p pd=2.16u as=0.567p ps=2.16u
+M1074 XFB0/m2 XFB0/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=83.26801p ps=0.31824m
+M1075 XFB0/qb XFB0/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0.16391n ps=0.51264m
+M1076 XFB0/m2 XFB0/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1077 vdd clk XFB0/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1078 vdd XFB0/m2 XFB0/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1079 XFB0/qb XFB0/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1080 XFB0/m1 XFB0/clkb B0 Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1081 XFB0/m1 clk B0 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1082 gnd XFB0/q XFB0/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1083 vdd XFB0/q XFB0/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1084 XFB0/s3 XFB0/clkb XFB0/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1085 gnd clk XFB0/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1086 XFB0/s1 XFB0/clkb XFB0/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1087 XFB0/q XFB0/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1088 XFB0/m3 XFB0/clkb XFB0/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1089 gnd XFB0/m2 XFB0/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1090 XFB0/m3 clk XFB0/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1091 XFB0/q XFB0/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1092 XFB0/s3 clk XFB0/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1093 XFB0/s1 clk XFB0/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1094 XFB1/m2 XFB1/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1095 XFB1/qb XFB1/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1096 XFB1/m2 XFB1/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1097 vdd clk XFB1/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1098 vdd XFB1/m2 XFB1/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1099 XFB1/qb XFB1/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1100 XFB1/m1 XFB1/clkb B1 Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1101 XFB1/m1 clk B1 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1102 gnd XFB1/q XFB1/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1103 vdd XFB1/q XFB1/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1104 XFB1/s3 XFB1/clkb XFB1/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1105 gnd clk XFB1/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1106 XFB1/s1 XFB1/clkb XFB1/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1107 XFB1/q XFB1/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1108 XFB1/m3 XFB1/clkb XFB1/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1109 gnd XFB1/m2 XFB1/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1110 XFB1/m3 clk XFB1/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1111 XFB1/q XFB1/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1112 XFB1/s3 clk XFB1/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1113 XFB1/s1 clk XFB1/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1114 XFA0/m2 XFA0/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1115 XFA0/qb XFA0/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1116 XFA0/m2 XFA0/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1117 vdd clk XFA0/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1118 vdd XFA0/m2 XFA0/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1119 XFA0/qb XFA0/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=2.997p pd=9.54u as=0 ps=0
+M1120 XFA0/m1 XFA0/clkb A0 Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1121 XFA0/m1 clk A0 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1122 gnd XFA0/q XFA0/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1123 vdd XFA0/q XFA0/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1124 XFA0/s3 XFA0/clkb XFA0/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1125 gnd clk XFA0/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1126 XFA0/s1 XFA0/clkb XFA0/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1127 XFA0/q XFA0/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1128 XFA0/m3 XFA0/clkb XFA0/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1129 gnd XFA0/m2 XFA0/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1130 XFA0/m3 clk XFA0/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1131 XFA0/q XFA0/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=4.374p pd=15.66u as=0 ps=0
+M1132 XFA0/s3 clk XFA0/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1133 XFA0/s1 clk XFA0/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1134 XFC4/m2 XFC4/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1135 XFC4/qb C4 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1136 XFC4/m2 XFC4/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1137 vdd clk XFC4/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1138 vdd XFC4/m2 XFC4/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1139 XFC4/qb C4 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1140 XFC4/m1 XFC4/clkb XFC4/d Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=1.0935p ps=5.94u
+M1141 XFC4/m1 clk XFC4/d vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=3.645p ps=12.24u
+M1142 gnd C4 XFC4/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1143 vdd C4 XFC4/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1144 XFC4/s3 XFC4/clkb XFC4/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1145 gnd clk XFC4/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1146 XFC4/s1 XFC4/clkb XFC4/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1147 C4 XFC4/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1148 XFC4/m3 XFC4/clkb XFC4/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1149 gnd XFC4/m2 XFC4/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1150 XFC4/m3 clk XFC4/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1151 C4 XFC4/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1152 XFC4/s3 clk XFC4/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1153 XFC4/s1 clk XFC4/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1154 XFB2/m2 XFB2/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1155 XFB2/qb XFB2/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1156 XFB2/m2 XFB2/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1157 vdd clk XFB2/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1158 vdd XFB2/m2 XFB2/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1159 XFB2/qb XFB2/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1160 XFB2/m1 XFB2/clkb B2 Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1161 XFB2/m1 clk B2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1162 gnd XFB2/q XFB2/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1163 vdd XFB2/q XFB2/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1164 XFB2/s3 XFB2/clkb XFB2/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1165 gnd clk XFB2/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1166 XFB2/s1 XFB2/clkb XFB2/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1167 XFB2/q XFB2/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1168 XFB2/m3 XFB2/clkb XFB2/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1169 gnd XFB2/m2 XFB2/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1170 XFB2/m3 clk XFB2/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1171 XFB2/q XFB2/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1172 XFB2/s3 clk XFB2/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1173 XFB2/s1 clk XFB2/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1174 XFA2/m2 XFA2/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1175 XFA2/qb XFA2/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1176 XFA2/m2 XFA2/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1177 vdd clk XFA2/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1178 vdd XFA2/m2 XFA2/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1179 XFA2/qb XFA2/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=2.997p pd=9.54u as=0 ps=0
+M1180 XFA2/m1 XFA2/clkb A2 Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1181 XFA2/m1 clk A2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1182 gnd XFA2/q XFA2/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1183 vdd XFA2/q XFA2/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1184 XFA2/s3 XFA2/clkb XFA2/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1185 gnd clk XFA2/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1186 XFA2/s1 XFA2/clkb XFA2/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1187 XFA2/q XFA2/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1188 XFA2/m3 XFA2/clkb XFA2/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1189 gnd XFA2/m2 XFA2/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1190 XFA2/m3 clk XFA2/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1191 XFA2/q XFA2/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=4.374p pd=15.66u as=0 ps=0
+M1192 XFA2/s3 clk XFA2/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1193 XFA2/s1 clk XFA2/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1194 XFA1/m2 XFA1/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1195 XFA1/qb XFA1/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1196 XFA1/m2 XFA1/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1197 vdd clk XFA1/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1198 vdd XFA1/m2 XFA1/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1199 XFA1/qb XFA1/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=2.997p pd=9.54u as=0 ps=0
+M1200 XFA1/m1 XFA1/clkb A1 Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1201 XFA1/m1 clk A1 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1202 gnd XFA1/q XFA1/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1203 vdd XFA1/q XFA1/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1204 XFA1/s3 XFA1/clkb XFA1/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1205 gnd clk XFA1/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1206 XFA1/s1 XFA1/clkb XFA1/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1207 XFA1/q XFA1/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1208 XFA1/m3 XFA1/clkb XFA1/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1209 gnd XFA1/m2 XFA1/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1210 XFA1/m3 clk XFA1/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1211 XFA1/q XFA1/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=4.374p pd=15.66u as=0 ps=0
+M1212 XFA1/s3 clk XFA1/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1213 XFA1/s1 clk XFA1/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1214 XFB3/m2 XFB3/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1215 XFB3/qb XFB3/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1216 XFB3/m2 XFB3/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1217 vdd clk XFB3/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1218 vdd XFB3/m2 XFB3/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1219 XFB3/qb XFB3/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1220 XFB3/m1 XFB3/clkb B3 Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1221 XFB3/m1 clk B3 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1222 gnd XFB3/q XFB3/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1223 vdd XFB3/q XFB3/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1224 XFB3/s3 XFB3/clkb XFB3/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1225 gnd clk XFB3/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1226 XFB3/s1 XFB3/clkb XFB3/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1227 XFB3/q XFB3/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1228 XFB3/m3 XFB3/clkb XFB3/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1229 gnd XFB3/m2 XFB3/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1230 XFB3/m3 clk XFB3/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1231 XFB3/q XFB3/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1232 XFB3/s3 clk XFB3/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1233 XFB3/s1 clk XFB3/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1234 XFA3/m2 XFA3/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1235 XFA3/qb XFA3/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1236 XFA3/m2 XFA3/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1237 vdd clk XFA3/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1238 vdd XFA3/m2 XFA3/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1239 XFA3/qb XFA3/q gnd Gnd nfet w=0.9u l=0.18u
++  ad=2.997p pd=9.54u as=0 ps=0
+M1240 XFA3/m1 XFA3/clkb A3 Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1241 XFA3/m1 clk A3 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0.729p ps=3.42u
+M1242 gnd XFA3/q XFA3/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1243 vdd XFA3/q XFA3/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1244 XFA3/s3 XFA3/clkb XFA3/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1245 gnd clk XFA3/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1246 XFA3/s1 XFA3/clkb XFA3/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1247 XFA3/q XFA3/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1248 XFA3/m3 XFA3/clkb XFA3/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1249 gnd XFA3/m2 XFA3/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1250 XFA3/m3 clk XFA3/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1251 XFA3/q XFA3/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=4.374p pd=15.66u as=0 ps=0
+M1252 XFA3/s3 clk XFA3/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1253 XFA3/s1 clk XFA3/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1254 XCKD_7/out clk vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.458p ps=5.22u
+M1255 XCKD_7/out clk gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.729p ps=3.42u
+M1256 XCKD_7/out clk vdd vdd pfet w=1.8u l=0.18u
++  ad=11.664p pd=41.76u as=0 ps=0
+M1257 XCKD_7/out clk gnd Gnd nfet w=0.9u l=0.18u
++  ad=5.832p pd=27.36u as=0 ps=0
+M1258 XCKD_7/out clk vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1259 XCKD_7/out clk gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1260 XFS0/d XCORE_XS0/p XFC0/q vdd pfet w=0.9u l=0.18u
++  ad=0.9315p pd=3.06u as=0.729p ps=3.42u
+M1261 XCORE_XS0/p XFC0/q XFS0/d vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0.9315p ps=3.06u
+M1262 XCORE_XS0/pb XFC0/q XFS0/d Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.567p ps=2.16u
+M1263 XFS0/d XCORE_XS0/pb XFC0/q Gnd nfet w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.729p ps=3.42u
+M1264 XCKD_7/out clk vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1265 XCKD_7/out clk gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1266 XCKD_7/out clk vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1267 XCKD_7/out clk gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1268 XFS1/d XCORE_XS1/p XCORE_XS1/c vdd pfet w=0.9u l=0.18u
++  ad=2.592p pd=9.54u as=3.645p ps=12.24u
+M1269 XCORE_XS1/p XCORE_XS1/c XFS1/d vdd pfet w=1.8u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1270 XCORE_XS1/pb XCORE_XS1/c XFS1/d Gnd nfet w=0.9u l=0.18u
++  ad=2.187p pd=8.64u as=1.863p ps=7.74u
+M1271 XFS1/d XCORE_XS1/pb XCORE_XS1/c Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+M1272 XCKD_7/out clk vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1273 XCKD_7/out clk gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1274 XFS2/d XCORE_XS2/p XCORE_XS2/c vdd pfet w=0.9u l=0.18u
++  ad=2.592p pd=9.54u as=3.645p ps=12.24u
+M1275 XCORE_XS2/p XCORE_XS2/c XFS2/d vdd pfet w=1.8u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1276 XCORE_XS2/pb XCORE_XS2/c XFS2/d Gnd nfet w=0.9u l=0.18u
++  ad=2.187p pd=8.64u as=1.863p ps=7.74u
+M1277 XFS2/d XCORE_XS2/pb XCORE_XS2/c Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+M1278 XCKD_7/out clk vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1279 XCKD_7/out clk gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1280 XFS3/d XCORE_XS3/p XCORE_XS3/c vdd pfet w=0.9u l=0.18u
++  ad=2.592p pd=9.54u as=3.645p ps=12.24u
+M1281 XCORE_XS3/p XCORE_XS3/c XFS3/d vdd pfet w=1.8u l=0.18u
++  ad=4.374p pd=14.04u as=0 ps=0
+M1282 XCORE_XS3/pb XCORE_XS3/c XFS3/d Gnd nfet w=0.9u l=0.18u
++  ad=2.187p pd=8.64u as=1.863p ps=7.74u
+M1283 XFS3/d XCORE_XS3/pb XCORE_XS3/c Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=1.0935p ps=5.94u
+M1284 XCORE_XP0/zb XFB0/q XFA0/qb Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1285 XFA0/qb XFB0/qb XCORE_XP0/z Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1286 XFA0/q XFB0/qb XCORE_XP0/zb Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1287 XCORE_XS0/pb XCORE_XP0/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=2.268p ps=4.86u
+M1288 XCORE_XP0/z XFB0/q XFA0/q Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1289 XCORE_XP0/zb XCORE_XP0/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0.2268p ps=1.62u
+M1290 XCORE_XS0/pb XCORE_XP0/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1291 gnd XCORE_XP0/z XCORE_XS0/p Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1292 vdd XCORE_XP0/z XCORE_XS0/p vdd pfet w=3.6u l=0.18u
++  ad=2.268p pd=4.86u as=2.916p ps=8.82u
+M1293 vdd XCORE_XP0/zb XCORE_XP0/z vdd pfet w=0.36u l=0.18u
++  ad=0.2268p pd=1.62u as=0.2916p ps=2.34u
+M1294 XCKD_7/out clk vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1295 XCKD_7/out clk gnd Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1296 XCORE_XP1/zb XFB1/q XFA1/qb Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=0 ps=0
+M1297 XFA1/qb XFB1/qb XCORE_XP1/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1298 XFA1/q XFB1/qb XCORE_XP1/zb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1299 XCORE_XS1/pb XCORE_XP1/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1300 XCORE_XP1/z XFB1/q XFA1/q Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1301 XCORE_XP1/zb XCORE_XP1/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1302 XCORE_XS1/pb XCORE_XP1/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1303 gnd XCORE_XP1/z XCORE_XS1/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1304 vdd XCORE_XP1/z XCORE_XS1/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1305 vdd XCORE_XP1/zb XCORE_XP1/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1306 XCORE_XP2/zb XFB2/q XFA2/qb Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=0 ps=0
+M1307 XFA2/qb XFB2/qb XCORE_XP2/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1308 XFA2/q XFB2/qb XCORE_XP2/zb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1309 XCORE_XS2/pb XCORE_XP2/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1310 XCORE_XP2/z XFB2/q XFA2/q Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1311 XCORE_XP2/zb XCORE_XP2/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1312 XCORE_XS2/pb XCORE_XP2/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1313 gnd XCORE_XP2/z XCORE_XS2/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1314 vdd XCORE_XP2/z XCORE_XS2/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1315 vdd XCORE_XP2/zb XCORE_XP2/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1316 XCORE_XP3/zb XFB3/q XFA3/qb Gnd nfet w=1.8u l=0.18u
++  ad=2.268p pd=6.12u as=0 ps=0
+M1317 XFA3/qb XFB3/qb XCORE_XP3/z Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1318 XFA3/q XFB3/qb XCORE_XP3/zb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1319 XCORE_XS3/pb XCORE_XP3/zb vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1320 XCORE_XP3/z XFB3/q XFA3/q Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1321 XCORE_XP3/zb XCORE_XP3/z vdd vdd pfet w=0.36u l=0.18u
++  ad=0.2916p pd=2.34u as=0 ps=0
+M1322 XCORE_XS3/pb XCORE_XP3/zb gnd Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1323 gnd XCORE_XP3/z XCORE_XS3/p Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1324 vdd XCORE_XP3/z XCORE_XS3/p vdd pfet w=3.6u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1325 vdd XCORE_XP3/zb XCORE_XP3/z vdd pfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.2916p ps=2.34u
+M1326 XFS0/m2 XFS0/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1327 XFS0/qb S0 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1328 XFS0/m2 XFS0/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1329 vdd clk XFS0/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1330 vdd XFS0/m2 XFS0/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1331 XFS0/qb S0 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1332 XFS0/m1 XFS0/clkb XFS0/d Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=1.863p ps=7.74u
+M1333 XFS0/m1 clk XFS0/d vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=2.592p ps=9.54u
+M1334 gnd S0 XFS0/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1335 vdd S0 XFS0/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1336 XFS0/s3 XFS0/clkb XFS0/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1337 gnd clk XFS0/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1338 XFS0/s1 XFS0/clkb XFS0/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1339 S0 XFS0/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1340 XFS0/m3 XFS0/clkb XFS0/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1341 gnd XFS0/m2 XFS0/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1342 XFS0/m3 clk XFS0/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1343 S0 XFS0/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1344 XFS0/s3 clk XFS0/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1345 XFS0/s1 clk XFS0/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1346 XFS2/m2 XFS2/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1347 XFS2/qb S2 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1348 XFS2/m2 XFS2/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1349 vdd clk XFS2/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1350 vdd XFS2/m2 XFS2/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1351 XFS2/qb S2 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1352 XFS2/m1 XFS2/clkb XFS2/d Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1353 XFS2/m1 clk XFS2/d vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1354 gnd S2 XFS2/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1355 vdd S2 XFS2/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1356 XFS2/s3 XFS2/clkb XFS2/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1357 gnd clk XFS2/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1358 XFS2/s1 XFS2/clkb XFS2/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1359 S2 XFS2/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1360 XFS2/m3 XFS2/clkb XFS2/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1361 gnd XFS2/m2 XFS2/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1362 XFS2/m3 clk XFS2/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1363 S2 XFS2/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1364 XFS2/s3 clk XFS2/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1365 XFS2/s1 clk XFS2/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1366 XFS1/m2 XFS1/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1367 XFS1/qb S1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1368 XFS1/m2 XFS1/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1369 vdd clk XFS1/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1370 vdd XFS1/m2 XFS1/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1371 XFS1/qb S1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1372 XFS1/m1 XFS1/clkb XFS1/d Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1373 XFS1/m1 clk XFS1/d vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1374 gnd S1 XFS1/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1375 vdd S1 XFS1/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1376 XFS1/s3 XFS1/clkb XFS1/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1377 gnd clk XFS1/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1378 XFS1/s1 XFS1/clkb XFS1/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1379 S1 XFS1/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1380 XFS1/m3 XFS1/clkb XFS1/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1381 gnd XFS1/m2 XFS1/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1382 XFS1/m3 clk XFS1/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1383 S1 XFS1/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1384 XFS1/s3 clk XFS1/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1385 XFS1/s1 clk XFS1/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1386 XFS3/m2 XFS3/m1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0 ps=0
+M1387 XFS3/qb S3 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1388 XFS3/m2 XFS3/m1 vdd vdd pfet w=1.8u l=0.18u
++  ad=1.863p pd=6.12u as=0 ps=0
+M1389 vdd clk XFS3/clkb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1390 vdd XFS3/m2 XFS3/m3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1391 XFS3/qb S3 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1392 XFS3/m1 XFS3/clkb XFS3/d Gnd nfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1393 XFS3/m1 clk XFS3/d vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1394 gnd S3 XFS3/s3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1395 vdd S3 XFS3/s3 vdd pfet w=0.54u l=0.18u
++  ad=0 pd=0 as=0.5589p ps=3.6u
+M1396 XFS3/s3 XFS3/clkb XFS3/s1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.8505p ps=4.32u
+M1397 gnd clk XFS3/clkb Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0.729p ps=3.42u
+M1398 XFS3/s1 XFS3/clkb XFS3/m2 vdd pfet w=0.9u l=0.18u
++  ad=0.8505p pd=4.32u as=0 ps=0
+M1399 S3 XFS3/s1 vdd vdd pfet w=3.6u l=0.18u
++  ad=2.916p pd=8.82u as=0 ps=0
+M1400 XFS3/m3 XFS3/clkb XFS3/m1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1401 gnd XFS3/m2 XFS3/m3 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0.3726p ps=3.24u
+M1402 XFS3/m3 clk XFS3/m1 Gnd nfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1403 S3 XFS3/s1 gnd Gnd nfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1404 XFS3/s3 clk XFS3/s1 vdd pfet w=0.27u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1405 XFS3/s1 clk XFS3/m2 Gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1406 XCORE_XG0/g XCORE_XG0/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.9315p ps=3.06u
+M1407 vdd XFB0/q XCORE_XG0/gb vdd pfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1408 XCORE_XG0/gb XFA0/q vdd vdd pfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1409 gnd XFB0/q XCORE_XG0/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0.9315p pd=3.06u as=1.134p ps=3.06u
+M1410 XCORE_XG0/a_35_20# XFA0/q XCORE_XG0/gb Gnd nfet w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1411 XCORE_XG0/g XCORE_XG0/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1412 XCORE_XG1/g XCORE_XG1/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1413 vdd XFB1/q XCORE_XG1/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1414 XCORE_XG1/gb XFA1/q vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1415 gnd XFB1/q XCORE_XG1/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1416 XCORE_XG1/a_35_20# XFA1/q XCORE_XG1/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1417 XCORE_XG1/g XCORE_XG1/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1418 XCORE_XG3/g XCORE_XG3/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1419 vdd XFB3/q XCORE_XG3/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1420 XCORE_XG3/gb XFA3/q vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1421 gnd XFB3/q XCORE_XG3/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1422 XCORE_XG3/a_35_20# XFA3/q XCORE_XG3/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1423 XCORE_XG3/g XCORE_XG3/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+M1424 XCORE_XG2/g XCORE_XG2/gb gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0 ps=0
+M1425 vdd XFB2/q XCORE_XG2/gb vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1426 XCORE_XG2/gb XFA2/q vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1427 gnd XFB2/q XCORE_XG2/a_35_20# Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1428 XCORE_XG2/a_35_20# XFA2/q XCORE_XG2/gb Gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=1.458p ps=5.22u
+M1429 XCORE_XG2/g XCORE_XG2/gb vdd vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0 ps=0
+C0 XCORE_XC1/m1 XCORE_XC1/f 0.09671f
+C1 XCORE_XC1/m1 XCORE_XC1/x 0.4276f
+C2 XCORE_XC1/m1 XCORE_XS1/c 0.19343f
+C3 XCORE_XC1/m1 XFC0/q 0.0799f
+C4 XCORE_XC1/m1 vdd 0.16f
+C5 XCORE_XC1/m1 gnd 0.02749f
+C6 XCORE_XC1/m1 XCKD_7/out 0.50325f
+C7 XCORE_XC1/m1 XCORE_XS0/p 0.33224f
+C8 XCORE_XC1/m1 XCORE_XG0/g 0.02386f
+C9 XCORE_XC1/m1 XCORE_XG1/g 0.00741f
+C10 XCORE_XC1/f XCORE_XC1/x 0.09671f
+C11 XCORE_XC1/f XCORE_XS1/c 0.09671f
+C12 XCORE_XC1/f XFC0/q 0.24091f
+C13 XCORE_XC1/f gnd 0.02749f
+C14 XCORE_XC1/f XCKD_7/out 0.21871f
+C15 XCORE_XC1/f XCORE_XG0/g 0.12521f
+C16 XCORE_XC1/x XCORE_XS1/c 0.82905f
+C17 XCORE_XC1/x XFC0/q 0.01483f
+C18 XCORE_XC1/x vdd 0.23703f
+C19 XCORE_XC1/x gnd 0.01375f
+C20 XCORE_XC1/x XCKD_7/out 0.27129f
+C21 XCORE_XC1/x XCORE_XS0/p 0.43437f
+C22 XCORE_XC1/x XCORE_XS1/p 0.00741f
+C23 XCORE_XC1/x XCORE_XG0/g 0.17978f
+C24 XCORE_XC1/x XCORE_XG1/g 0.01112f
+C25 XCORE_XS1/c XFC0/q 0.00741f
+C26 XCORE_XS1/c vdd 0.79069f
+C27 XCORE_XS1/c clk 0.01559f
+C28 XCORE_XS1/c gnd 0.08785f
+C29 XCORE_XS1/c XCKD_7/out 0.25362f
+C30 XCORE_XS1/c XFS1/d 0.43477f
+C31 XCORE_XS1/c XCORE_XS0/p 0.69307f
+C32 XCORE_XS1/c XCORE_XS1/p 0.36876f
+C33 XCORE_XS1/c XCORE_XS1/pb 0.81178f
+C34 XCORE_XS1/c XCORE_XG0/g 0.00741f
+C35 XCORE_XS1/c XCORE_XG1/g 0.00741f
+C36 XCORE_XC2/m1 XCORE_XC2/m2 0.09671f
+C37 XCORE_XC2/m1 XCORE_XC2/f 0.09671f
+C38 XCORE_XC2/m1 XCORE_XC2/x 0.5307f
+C39 XCORE_XC2/m1 XCORE_XS2/c 0.19343f
+C40 XCORE_XC2/m1 XFC0/q 0.01483f
+C41 XCORE_XC2/m1 vdd 0.16f
+C42 XCORE_XC2/m1 gnd 0.02749f
+C43 XCORE_XC2/m1 XCKD_7/out 0.59894f
+C44 XCORE_XC2/m1 XCORE_XS0/p 0.27755f
+C45 XCORE_XC2/m1 XCORE_XS1/p 0.37335f
+C46 XCORE_XC2/m1 XCORE_XG0/g 0.17978f
+C47 XCORE_XC2/m1 XCORE_XG1/g 0.29215f
+C48 XCORE_XC2/m2 XCORE_XC2/x 0.26546f
+C49 XCORE_XC2/m2 XCORE_XS2/c 0.09671f
+C50 XCORE_XC2/m2 XFC0/q 0.15883f
+C51 XCORE_XC2/m2 vdd 0.16f
+C52 XCORE_XC2/m2 gnd 0.02749f
+C53 XCORE_XC2/m2 XCKD_7/out 0.17457f
+C54 XCORE_XC2/m2 XCORE_XS0/p 0.33442f
+C55 XCORE_XC2/m2 XCORE_XS1/p 0.98248f
+C56 XCORE_XC2/m2 XCORE_XS2/pb 0.00909f
+C57 XCORE_XC2/m2 XCORE_XG0/g 0.01112f
+C58 XCORE_XC2/m2 XCORE_XG1/g 0.01483f
+C59 XCORE_XC2/f XCORE_XC2/x 0.09671f
+C60 XCORE_XC2/f XCORE_XS2/c 0.09671f
+C61 XCORE_XC2/f XFC0/q 0.07668f
+C62 XCORE_XC2/f gnd 0.02749f
+C63 XCORE_XC2/f XCKD_7/out 0.21871f
+C64 XCORE_XC2/f XCORE_XG0/g 0.30912f
+C65 XCORE_XC2/f XCORE_XG1/g 0.1134f
+C66 XCORE_XC2/x XCORE_XS2/c 0.99111f
+C67 XCORE_XC2/x XFC0/q 0.01559f
+C68 XCORE_XC2/x vdd 0.23703f
+C69 XCORE_XC2/x gnd 0.01375f
+C70 XCORE_XC2/x XCKD_7/out 0.26388f
+C71 XCORE_XC2/x XCORE_XS0/p 0.01112f
+C72 XCORE_XC2/x XCORE_XS1/p 0.45329f
+C73 XCORE_XC2/x XCORE_XG0/g 0.01483f
+C74 XCORE_XC2/x XCORE_XG1/g 0.22391f
+C75 XCORE_XS2/c XFC0/q 0.00741f
+C76 XCORE_XS2/c vdd 0.83201f
+C77 XCORE_XS2/c clk 0.01559f
+C78 XCORE_XS2/c gnd 0.08785f
+C79 XCORE_XS2/c XCKD_7/out 1.52429f
+C80 XCORE_XS2/c XFS2/d 0.43477f
+C81 XCORE_XS2/c XCORE_XS0/p 0.00741f
+C82 XCORE_XS2/c XCORE_XS2/p 0.22435f
+C83 XCORE_XS2/c XCORE_XS2/pb 0.73335f
+C84 XCORE_XS2/c XCORE_XG0/g 0.00741f
+C85 XCORE_XS2/c XCORE_XG1/g 0.00741f
+C86 XCORE_XC3/m1 XCORE_XC3/m2 0.19343f
+C87 XCORE_XC3/m1 XCORE_XC3/m3 0.29014f
+C88 XCORE_XC3/m1 XCORE_XC3/f 0.09671f
+C89 XCORE_XC3/m1 XCORE_XC3/x 0.43974f
+C90 XCORE_XC3/m1 XCORE_XS3/c 0.19343f
+C91 XCORE_XC3/m1 XCORE_XG2/g 0.00741f
+C92 XCORE_XC3/m1 XFC0/q 0.01483f
+C93 XCORE_XC3/m1 vdd 0.16f
+C94 XCORE_XC3/m1 gnd 0.02749f
+C95 XCORE_XC3/m1 XCKD_7/out 0.25529f
+C96 XCORE_XC3/m1 XCORE_XS1/p 0.51966f
+C97 XCORE_XC3/m1 XCORE_XS2/p 0.55841f
+C98 XCORE_XC3/m1 XCORE_XS2/pb 0.01112f
+C99 XCORE_XC3/m1 XCORE_XG0/g 0.01483f
+C100 XCORE_XC3/m1 XCORE_XG1/g 0.31347f
+C101 XCORE_XC3/m2 XCORE_XC3/m3 0.68534f
+C102 XCORE_XC3/m2 XCORE_XC3/f 0.09671f
+C103 XCORE_XC3/m2 XCORE_XC3/x 0.33089f
+C104 XCORE_XC3/m2 XCORE_XS3/c 0.28217f
+C105 XCORE_XC3/m2 XCORE_XG2/g 0.00741f
+C106 XCORE_XC3/m2 XFC0/q 0.01137f
+C107 XCORE_XC3/m2 vdd 0.16f
+C108 XCORE_XC3/m2 gnd 0.02749f
+C109 XCORE_XC3/m2 XCKD_7/out 1.69528f
+C110 XCORE_XC3/m2 XCORE_XS0/p 0.45329f
+C111 XCORE_XC3/m2 XCORE_XS1/p 0.4315f
+C112 XCORE_XC3/m2 XCORE_XS2/p 0.08115f
+C113 XCORE_XC3/m2 XCORE_XS2/pb 0.01137f
+C114 XCORE_XC3/m2 XCORE_XG0/g 0.17632f
+C115 XCORE_XC3/m2 XCORE_XG1/g 0.01137f
+C116 XCORE_XC3/m3 XCORE_XC3/f 0.09671f
+C117 XCORE_XC3/m3 XCORE_XC3/x 0.19343f
+C118 XCORE_XC3/m3 XCORE_XS3/c 0.44036f
+C119 XCORE_XC3/m3 XCORE_XG2/g 0.01785f
+C120 XCORE_XC3/m3 XFC0/q 0.07727f
+C121 XCORE_XC3/m3 vdd 0.16f
+C122 XCORE_XC3/m3 gnd 0.02749f
+C123 XCORE_XC3/m3 XCKD_7/out 0.32902f
+C124 XCORE_XC3/m3 XCORE_XS0/p 1.60517f
+C125 XCORE_XC3/m3 XCORE_XS1/p 0.10413f
+C126 XCORE_XC3/m3 XCORE_XS2/p 0.10413f
+C127 XCORE_XC3/m3 XCORE_XS2/pb 0.00741f
+C128 XCORE_XC3/m3 XCORE_XG0/g 0.01483f
+C129 XCORE_XC3/m3 XCORE_XG1/g 0.01483f
+C130 XCORE_XC3/f XCORE_XC3/x 0.09671f
+C131 XCORE_XC3/f XCORE_XS3/c 0.09671f
+C132 XCORE_XC3/f XCORE_XG2/g 0.1134f
+C133 XCORE_XC3/f XFC0/q 0.18281f
+C134 XCORE_XC3/f gnd 0.04124f
+C135 XCORE_XC3/f XCKD_7/out 0.21871f
+C136 XCORE_XC3/f XCORE_XG0/g 0.31653f
+C137 XCORE_XC3/f XCORE_XG1/g 0.21871f
+C138 XCORE_XC3/x XCORE_XS3/c 1.22235f
+C139 XCORE_XC3/x XCORE_XG2/g 0.27546f
+C140 XCORE_XC3/x XFC0/q 0.01074f
+C141 XCORE_XC3/x vdd 0.2257f
+C142 XCORE_XC3/x gnd 0.01375f
+C143 XCORE_XC3/x XCKD_7/out 0.33761f
+C144 XCORE_XC3/x XCORE_XS1/p 0.01483f
+C145 XCORE_XC3/x XCORE_XS2/p 0.99437f
+C146 XCORE_XC3/x XCORE_XS2/pb 0.01483f
+C147 XCORE_XC3/x XCORE_XG0/g 0.01559f
+C148 XCORE_XC3/x XCORE_XG1/g 0.01483f
+C149 XCORE_XS3/c XCORE_XG2/g 0.00741f
+C150 XCORE_XS3/c XCORE_XC4/m1 0.13779f
+C151 XCORE_XS3/c XCORE_XC4/m3 0.08115f
+C152 XCORE_XS3/c XCORE_XC4/x 0.00741f
+C153 XCORE_XS3/c XFC4/d 0.1349f
+C154 XCORE_XS3/c XFC0/q 0.00741f
+C155 XCORE_XS3/c vdd 0.76851f
+C156 XCORE_XS3/c clk 0.03569f
+C157 XCORE_XS3/c gnd 0.08785f
+C158 XCORE_XS3/c XCKD_7/out 1.41365f
+C159 XCORE_XS3/c XFS3/d 0.43477f
+C160 XCORE_XS3/c XCORE_XS1/p 0.00741f
+C161 XCORE_XS3/c XCORE_XS2/p 0.14231f
+C162 XCORE_XS3/c XCORE_XS2/pb 0.00741f
+C163 XCORE_XS3/c XCORE_XS3/p 0.43316f
+C164 XCORE_XS3/c XCORE_XS3/pb 0.69519f
+C165 XCORE_XS3/c XCORE_XG0/g 0.00741f
+C166 XCORE_XS3/c XCORE_XG1/g 0.00741f
+C167 XCORE_XG2/g XCORE_XC4/m1 0.28147f
+C168 XCORE_XG2/g XCORE_XC4/m2 0.01483f
+C169 XCORE_XG2/g XCORE_XC4/m3 0.01483f
+C170 XCORE_XG2/g XCORE_XC4/m4 0.01483f
+C171 XCORE_XG2/g XCORE_XC4/f 0.21012f
+C172 XCORE_XG2/g XCORE_XC4/x 0.01483f
+C173 XCORE_XG2/g XFC4/d 0.00741f
+C174 XCORE_XG2/g XCORE_XG3/g 0.34083f
+C175 XCORE_XG2/g XFC0/q 0.00666f
+C176 XCORE_XG2/g vdd 0.11528f
+C177 XCORE_XG2/g gnd 0.01375f
+C178 XCORE_XG2/g XFB2/q 0.00818f
+C179 XCORE_XG2/g XFA2/q 0.00818f
+C180 XCORE_XG2/g XCKD_7/out 0.01342f
+C181 XCORE_XG2/g XCORE_XS0/p 0.00741f
+C182 XCORE_XG2/g XCORE_XS1/p 0.00741f
+C183 XCORE_XG2/g XCORE_XP2/zb 0.71108f
+C184 XCORE_XG2/g XCORE_XS2/p 0.00741f
+C185 XCORE_XG2/g XCORE_XS2/pb 0.00741f
+C186 XCORE_XG2/g XCORE_XS3/p 0.00741f
+C187 XCORE_XG2/g XCORE_XG0/g 0.28306f
+C188 XCORE_XG2/g XCORE_XG1/g 0.15227f
+C189 XCORE_XG2/g XCORE_XG2/gb 0.27677f
+C190 XCORE_XC4/m1 XCORE_XC4/m2 0.19343f
+C191 XCORE_XC4/m1 XCORE_XC4/m3 0.28217f
+C192 XCORE_XC4/m1 XCORE_XC4/m4 0.29014f
+C193 XCORE_XC4/m1 XCORE_XC4/f 0.09671f
+C194 XCORE_XC4/m1 XCORE_XC4/x 0.09671f
+C195 XCORE_XC4/m1 XFC4/d 1.11149f
+C196 XCORE_XC4/m1 XFC0/q 0.01342f
+C197 XCORE_XC4/m1 vdd 0.16f
+C198 XCORE_XC4/m1 gnd 0.02749f
+C199 XCORE_XC4/m1 XCKD_7/out 0.60557f
+C200 XCORE_XC4/m1 XCORE_XS2/p 0.62136f
+C201 XCORE_XC4/m1 XCORE_XS2/pb 0.01342f
+C202 XCORE_XC4/m1 XCORE_XS3/p 0.65964f
+C203 XCORE_XC4/m1 XCORE_XS3/pb 0.07374f
+C204 XCORE_XC4/m1 XCORE_XG0/g 0.00601f
+C205 XCORE_XC4/m1 XCORE_XG1/g 0.00601f
+C206 XCORE_XC4/m2 XCORE_XC4/m3 0.19343f
+C207 XCORE_XC4/m2 XCORE_XC4/m4 0.09671f
+C208 XCORE_XC4/m2 XCORE_XC4/f 0.09671f
+C209 XCORE_XC4/m2 XCORE_XC4/x 0.63379f
+C210 XCORE_XC4/m2 XFC4/d 0.19343f
+C211 XCORE_XC4/m2 XCORE_XG3/g 0.01044f
+C212 XCORE_XC4/m2 XFC0/q 0.01483f
+C213 XCORE_XC4/m2 vdd 0.16f
+C214 XCORE_XC4/m2 gnd 0.02749f
+C215 XCORE_XC4/m2 XCKD_7/out 0.77935f
+C216 XCORE_XC4/m2 XCORE_XS1/p 0.37114f
+C217 XCORE_XC4/m2 XCORE_XS2/p 0.5576f
+C218 XCORE_XC4/m2 XCORE_XS2/pb 0.00741f
+C219 XCORE_XC4/m2 XCORE_XS3/p 0.94638f
+C220 XCORE_XC4/m2 XCORE_XG0/g 0.00741f
+C221 XCORE_XC4/m2 XCORE_XG1/g 0.30606f
+C222 XCORE_XC4/m3 XCORE_XC4/m4 0.19343f
+C223 XCORE_XC4/m3 XCORE_XC4/f 0.09671f
+C224 XCORE_XC4/m3 XCORE_XC4/x 0.43398f
+C225 XCORE_XC4/m3 XFC4/d 0.20084f
+C226 XCORE_XC4/m3 XFC0/q 0.01483f
+C227 XCORE_XC4/m3 vdd 0.16f
+C228 XCORE_XC4/m3 gnd 0.02749f
+C229 XCORE_XC4/m3 XCKD_7/out 1.12104f
+C230 XCORE_XC4/m3 XCORE_XS0/p 0.50484f
+C231 XCORE_XC4/m3 XCORE_XS1/p 0.48165f
+C232 XCORE_XC4/m3 XCORE_XS2/p 0.01483f
+C233 XCORE_XC4/m3 XCORE_XS2/pb 0.01112f
+C234 XCORE_XC4/m3 XCORE_XS3/p 0.07374f
+C235 XCORE_XC4/m3 XCORE_XS3/pb 0.07374f
+C236 XCORE_XC4/m3 XCORE_XG0/g 0.17978f
+C237 XCORE_XC4/m3 XCORE_XG1/g 0.01483f
+C238 XCORE_XC4/m4 XCORE_XC4/x 0.29887f
+C239 XCORE_XC4/m4 XFC4/d 0.09671f
+C240 XCORE_XC4/m4 XCORE_XG3/g 0.00741f
+C241 XCORE_XC4/m4 XFC0/q 0.1526f
+C242 XCORE_XC4/m4 vdd 0.16f
+C243 XCORE_XC4/m4 gnd 0.02749f
+C244 XCORE_XC4/m4 XCKD_7/out 0.32181f
+C245 XCORE_XC4/m4 XCORE_XS0/p 0.4301f
+C246 XCORE_XC4/m4 XCORE_XS1/p 0.00741f
+C247 XCORE_XC4/m4 XCORE_XS2/p 0.01483f
+C248 XCORE_XC4/m4 XCORE_XS2/pb 0.01483f
+C249 XCORE_XC4/m4 XCORE_XS3/p 0.09159f
+C250 XCORE_XC4/m4 XCORE_XS3/pb 1.11387f
+C251 XCORE_XC4/m4 XCORE_XG0/g 0.00741f
+C252 XCORE_XC4/m4 XCORE_XG1/g 0.00741f
+C253 XCORE_XC4/f XCORE_XC4/x 0.09671f
+C254 XCORE_XC4/f XFC4/d 0.09671f
+C255 XCORE_XC4/f XCORE_XG3/g 0.91315f
+C256 XCORE_XC4/f XFC0/q 0.08823f
+C257 XCORE_XC4/f gnd 0.04124f
+C258 XCORE_XC4/f XCKD_7/out 0.21871f
+C259 XCORE_XC4/f XCORE_XG0/g 0.30171f
+C260 XCORE_XC4/f XCORE_XG1/g 0.21871f
+C261 XCORE_XC4/x XFC4/d 1.23577f
+C262 XCORE_XC4/x XCORE_XG3/g 0.3196f
+C263 XCORE_XC4/x XFC0/q 0.01074f
+C264 XCORE_XC4/x vdd 0.2257f
+C265 XCORE_XC4/x gnd 0.01375f
+C266 XCORE_XC4/x XCKD_7/out 0.71404f
+C267 XCORE_XC4/x XCORE_XS2/p 0.01483f
+C268 XCORE_XC4/x XCORE_XS2/pb 0.01483f
+C269 XCORE_XC4/x XCORE_XS3/p 0.73322f
+C270 XCORE_XC4/x XCORE_XS3/pb 0.07374f
+C271 XCORE_XC4/x XCORE_XG0/g 0.01559f
+C272 XCORE_XC4/x XCORE_XG1/g 0.01483f
+C273 XFC4/d XFC0/q 0.00741f
+C274 XFC4/d vdd 0.69558f
+C275 XFC4/d clk 0.63668f
+C276 XFC4/d gnd 0.08785f
+C277 XFC4/d XFC4/m1 0.1771f
+C278 XFC4/d XFC4/clkb 0.66715f
+C279 XFC4/d XFC4/s1 0.0771f
+C280 XFC4/d XFC4/m2 0.26947f
+C281 XFC4/d XFC4/s3 0.07374f
+C282 XFC4/d C4 0.29014f
+C283 XFC4/d XFC4/qb 0.48553f
+C284 XFC4/d XCKD_7/out 0.57727f
+C285 XFC4/d XCORE_XS2/p 0.00741f
+C286 XFC4/d XCORE_XS2/pb 0.00741f
+C287 XFC4/d XCORE_XS3/p 0.1349f
+C288 XFC4/d XCORE_XS3/pb 0.1349f
+C289 XFC4/d XCORE_XG0/g 0.00741f
+C290 XFC4/d XCORE_XG1/g 0.00741f
+C291 XCORE_XG3/g XFC0/q 0.00333f
+C292 XCORE_XG3/g vdd 0.06067f
+C293 XCORE_XG3/g gnd 0.01375f
+C294 XCORE_XG3/g XFB2/qb 0.32299f
+C295 XCORE_XG3/g XFB3/qb 0.32299f
+C296 XCORE_XG3/g XCORE_XP2/zb 0.00741f
+C297 XCORE_XG3/g XCORE_XP2/z 0.01342f
+C298 XCORE_XG3/g XCORE_XS2/p 0.14485f
+C299 XCORE_XG3/g XCORE_XS2/pb 0.00741f
+C300 XCORE_XG3/g XCORE_XP3/zb 0.00741f
+C301 XCORE_XG3/g XCORE_XP3/z 0.01483f
+C302 XCORE_XG3/g XCORE_XS3/p 0.01218f
+C303 XCORE_XG3/g XCORE_XS3/pb 0.00741f
+C304 XCORE_XG3/g XCORE_XG0/g 0.06934f
+C305 XCORE_XG3/g XCORE_XG1/g 0.06512f
+C306 XCORE_XG3/g XCORE_XG3/gb 0.59032f
+C307 XCORE_XG3/g XCORE_XG2/gb 0.32915f
+C308 XFC0/m1 XFC0/clkb 0.79187f
+C309 XFC0/m1 XFC0/s1 0.58224f
+C310 XFC0/m1 XFC0/m2 0.62226f
+C311 XFC0/m1 XFC0/s3 0.19343f
+C312 XFC0/m1 XFC0/q 0.50408f
+C313 XFC0/m1 C0 0.1771f
+C314 XFC0/m1 XFC0/qb 0.19343f
+C315 XFC0/m1 vdd 0.35323f
+C316 XFC0/m1 clk 0.8306f
+C317 XFC0/m1 gnd 0.01375f
+C318 XFC0/m1 XFB3/q 0.00831f
+C319 XFC0/m1 XFA3/q 0.01483f
+C320 XFC0/m1 XFA3/qb 0.00741f
+C321 XFC0/clkb XFC0/s1 0.83704f
+C322 XFC0/clkb XFC0/m2 0.75162f
+C323 XFC0/clkb XFC0/s3 0.6441f
+C324 XFC0/clkb XFC0/m3 0.06186f
+C325 XFC0/clkb XFC0/q 0.48733f
+C326 XFC0/clkb C0 0.59341f
+C327 XFC0/clkb XFC0/qb 0.19343f
+C328 XFC0/clkb vdd 0.69801f
+C329 XFC0/clkb clk 1.42227f
+C330 XFC0/clkb gnd 0.01375f
+C331 XFC0/clkb XFB3/q 0.01407f
+C332 XFC0/clkb XFA3/q 0.02084f
+C333 XFC0/clkb XFA3/qb 0.00741f
+C334 XFC0/s1 XFC0/m2 0.4276f
+C335 XFC0/s1 XFC0/s3 0.27382f
+C336 XFC0/s1 XFC0/q 0.48779f
+C337 XFC0/s1 vdd 0.23703f
+C338 XFC0/s1 clk 1.0196f
+C339 XFC0/s1 gnd 0.01375f
+C340 XFC0/s1 XFB3/q 0.01074f
+C341 XFC0/s1 XFA3/q 0.01483f
+C342 XFC0/s1 XFA3/qb 0.82021f
+C343 XFC0/m2 XFC0/s3 0.09671f
+C344 XFC0/m2 XFC0/m3 0.32573f
+C345 XFC0/m2 XFC0/q 0.74962f
+C346 XFC0/m2 C0 0.19343f
+C347 XFC0/m2 XFC0/qb 0.05533f
+C348 XFC0/m2 vdd 0.4049f
+C349 XFC0/m2 clk 0.56476f
+C350 XFC0/m2 gnd 0.01375f
+C351 XFC0/m2 XFB3/q 0.00934f
+C352 XFC0/m2 XFA3/q 0.00601f
+C353 XFC0/m2 XFA3/qb 0.00601f
+C354 XFC0/s3 XFC0/q 0.34591f
+C355 XFC0/s3 vdd 0.15473f
+C356 XFC0/s3 clk 0.70473f
+C357 XFC0/s3 gnd 0.01375f
+C358 XFC0/s3 XFB3/q 0.00741f
+C359 XFC0/s3 XFA3/q 0.00741f
+C360 XFC0/m3 XFC0/q 0.29443f
+C361 XFC0/m3 XFC0/qb 0.19343f
+C362 XFC0/m3 vdd 0.15473f
+C363 XFC0/m3 clk 0.28405f
+C364 XFC0/m3 gnd 0.01375f
+C365 XFC0/m3 XFB3/q 0.00741f
+C366 XFC0/m3 XFB3/qb 0.00741f
+C367 XFC0/m3 XFA3/q 0.5474f
+C368 XFC0/m3 XFA3/qb 0.00741f
+C369 XFC0/q C0 0.29014f
+C370 XFC0/q XFC0/qb 0.78966f
+C371 XFC0/q XFB0/qb 0.32299f
+C372 XFC0/q XFB1/qb 0.32299f
+C373 XFC0/q vdd 1.00746f
+C374 XFC0/q clk 0.3785f
+C375 XFC0/q gnd 0.17293f
+C376 XFC0/q XFB3/q 0.109f
+C377 XFC0/q XFB3/qb 0.00741f
+C378 XFC0/q XFA3/q 0.10135f
+C379 XFC0/q XFA3/qb 0.01483f
+C380 XFC0/q XCKD_7/out 0.08265f
+C381 XFC0/q XFS0/d 0.43477f
+C382 XFC0/q XCORE_XP0/zb 0.00741f
+C383 XFC0/q XCORE_XP0/z 0.35954f
+C384 XFC0/q XCORE_XS0/p 0.25751f
+C385 XFC0/q XCORE_XS0/pb 0.76938f
+C386 XFC0/q XCORE_XP1/zb 0.00741f
+C387 XFC0/q XCORE_XP1/z 0.01483f
+C388 XFC0/q XCORE_XS1/p 0.02225f
+C389 XFC0/q XCORE_XS1/pb 0.00741f
+C390 XFC0/q XCORE_XS2/p 0.00666f
+C391 XFC0/q XCORE_XS3/p 0.00333f
+C392 XFC0/q XCORE_XG0/gb 0.32915f
+C393 XFC0/q XCORE_XG0/g 0.81997f
+C394 XFC0/q XCORE_XG1/gb 0.32915f
+C395 XFC0/q XCORE_XG1/g 0.07996f
+C396 C0 XFC0/qb 0.48553f
+C397 C0 vdd 0.14868f
+C398 C0 clk 0.42593f
+C399 C0 gnd 0.01375f
+C400 C0 XFB3/q 0.00741f
+C401 C0 XFA3/q 0.00741f
+C402 C0 XFA3/qb 0.00741f
+C403 XFC0/qb vdd 0.12602f
+C404 XFC0/qb clk 0.40479f
+C405 XFC0/qb gnd 0.01375f
+C406 XFC0/qb XFB3/q 0.00741f
+C407 XFC0/qb XFA3/qb 0.00741f
+C408 XFB0/m1 XFB0/clkb 0.79187f
+C409 XFB0/m1 XFB0/s1 0.58224f
+C410 XFB0/m1 XFB0/m2 0.62226f
+C411 XFB0/m1 XFB0/s3 0.19343f
+C412 XFB0/m1 XFB0/q 0.45703f
+C413 XFB0/m1 B0 0.1771f
+C414 XFB0/m1 XFB0/qb 0.19343f
+C415 XFB0/m1 XFB1/qb 0.00741f
+C416 XFB0/m1 vdd 0.35323f
+C417 XFB0/m1 clk 0.81985f
+C418 XFB0/m1 gnd 0.01375f
+C419 XFB0/m1 XFA1/q 0.17373f
+C420 XFB0/m1 XFA1/qb 0.00741f
+C421 XFB0/clkb XFB0/s1 0.83704f
+C422 XFB0/clkb XFB0/m2 0.75162f
+C423 XFB0/clkb XFB0/s3 0.6441f
+C424 XFB0/clkb XFB0/m3 0.06186f
+C425 XFB0/clkb XFB0/q 0.49398f
+C426 XFB0/clkb B0 0.59341f
+C427 XFB0/clkb XFB0/qb 0.19343f
+C428 XFB0/clkb XFB1/qb 0.00741f
+C429 XFB0/clkb vdd 0.69801f
+C430 XFB0/clkb clk 1.48656f
+C431 XFB0/clkb gnd 0.01375f
+C432 XFB0/clkb XFA1/q 0.00818f
+C433 XFB0/clkb XFA1/qb 0.00741f
+C434 XFB0/s1 XFB0/m2 0.4276f
+C435 XFB0/s1 XFB0/s3 0.27382f
+C436 XFB0/s1 XFB0/q 0.48779f
+C437 XFB0/s1 XFB1/qb 0.82021f
+C438 XFB0/s1 vdd 0.23703f
+C439 XFB0/s1 clk 1.00886f
+C440 XFB0/s1 gnd 0.01375f
+C441 XFB0/s1 XFA1/qb 0.00741f
+C442 XFB0/m2 XFB0/s3 0.09671f
+C443 XFB0/m2 XFB0/m3 0.32573f
+C444 XFB0/m2 XFB0/q 0.7429f
+C445 XFB0/m2 B0 0.19343f
+C446 XFB0/m2 XFB0/qb 0.05533f
+C447 XFB0/m2 XFB1/qb 0.00601f
+C448 XFB0/m2 vdd 0.4049f
+C449 XFB0/m2 clk 0.55402f
+C450 XFB0/m2 gnd 0.01375f
+C451 XFB0/m2 XFA1/q 0.00818f
+C452 XFB0/m2 XFA1/qb 0.01342f
+C453 XFB0/s3 XFB0/q 0.34591f
+C454 XFB0/s3 vdd 0.15473f
+C455 XFB0/s3 clk 0.69872f
+C456 XFB0/s3 gnd 0.01375f
+C457 XFB0/s3 XFA1/qb 0.5474f
+C458 XFB0/m3 XFB0/q 0.29443f
+C459 XFB0/m3 XFB0/qb 0.19343f
+C460 XFB0/m3 XFB1/q 0.74473f
+C461 XFB0/m3 XFB1/qb 0.00741f
+C462 XFB0/m3 vdd 0.15473f
+C463 XFB0/m3 clk 0.27664f
+C464 XFB0/m3 gnd 0.01375f
+C465 XFB0/m3 XFA1/q 0.00395f
+C466 XFB0/m3 XFA1/qb 0.00741f
+C467 XFB0/q B0 0.29014f
+C468 XFB0/q XFB0/qb 1.03245f
+C469 XFB0/q XFB1/qb 0.07599f
+C470 XFB0/q XFA0/m3 0.3159f
+C471 XFB0/q vdd 0.86485f
+C472 XFB0/q clk 0.49757f
+C473 XFB0/q XFA0/q 0.52143f
+C474 XFB0/q XFA0/qb 0.27111f
+C475 XFB0/q gnd 0.14178f
+C476 XFB0/q XFA1/q 0.00818f
+C477 XFB0/q XFA1/qb 0.0834f
+C478 XFB0/q XFA3/m1 0.07374f
+C479 XFB0/q XFA3/clkb 0.07374f
+C480 XFB0/q XFA3/m2 0.07374f
+C481 XFB0/q XFA3/m3 0.07374f
+C482 XFB0/q XFA3/q 0.1349f
+C483 XFB0/q A3 0.3461f
+C484 XFB0/q XFA3/qb 0.1516f
+C485 XFB0/q XCORE_XP0/zb 0.18914f
+C486 XFB0/q XCORE_XP0/z 0.28704f
+C487 XFB0/q XCORE_XS0/p 0.00741f
+C488 XFB0/q XCORE_XS0/pb 0.00741f
+C489 XFB0/q XCORE_XG0/gb 0.17457f
+C490 XFB0/q XCORE_XG0/a_35_20# 0.00521f
+C491 B0 XFB0/qb 0.48553f
+C492 B0 XFB1/qb 0.00741f
+C493 B0 vdd 0.14868f
+C494 B0 clk 0.41852f
+C495 B0 gnd 0.01375f
+C496 B0 XFA1/qb 0.00741f
+C497 XFB0/qb XFB1/qb 0.12628f
+C498 XFB0/qb XFA0/m1 0.18568f
+C499 XFB0/qb XFA0/clkb 0.05214f
+C500 XFB0/qb XFA0/m2 0.0021f
+C501 XFB0/qb XFA0/m3 0.00741f
+C502 XFB0/qb vdd 0.27701f
+C503 XFB0/qb clk 2.93069f
+C504 XFB0/qb XFA0/q 0.44139f
+C505 XFB0/qb XFA0/qb 0.59404f
+C506 XFB0/qb gnd 0.13447f
+C507 XFB0/qb XFA1/q 0.00741f
+C508 XFB0/qb XFA1/qb 0.22679f
+C509 XFB0/qb XFA3/m1 0.18614f
+C510 XFB0/qb XFA3/clkb 0.05214f
+C511 XFB0/qb XFA3/m2 0.0021f
+C512 XFB0/qb XCORE_XP0/zb 0.35184f
+C513 XFB0/qb XCORE_XP0/z 0.22112f
+C514 XFB1/m1 XFB1/clkb 0.79187f
+C515 XFB1/m1 XFB1/s1 0.58224f
+C516 XFB1/m1 XFB1/m2 0.62226f
+C517 XFB1/m1 XFB1/s3 0.19343f
+C518 XFB1/m1 XFB1/q 0.45703f
+C519 XFB1/m1 B1 0.1771f
+C520 XFB1/m1 XFB1/qb 0.19343f
+C521 XFB1/m1 vdd 0.35323f
+C522 XFB1/m1 clk 0.81985f
+C523 XFB1/m1 gnd 0.01375f
+C524 XFB1/clkb XFB1/s1 0.83704f
+C525 XFB1/clkb XFB1/m2 0.75162f
+C526 XFB1/clkb XFB1/s3 0.6441f
+C527 XFB1/clkb XFB1/m3 0.06186f
+C528 XFB1/clkb XFB1/q 0.49257f
+C529 XFB1/clkb B1 0.59341f
+C530 XFB1/clkb XFB1/qb 0.19343f
+C531 XFB1/clkb vdd 0.69801f
+C532 XFB1/clkb clk 1.48656f
+C533 XFB1/clkb gnd 0.01375f
+C534 XFB1/s1 XFB1/m2 0.4276f
+C535 XFB1/s1 XFB1/s3 0.27382f
+C536 XFB1/s1 XFB1/q 0.48779f
+C537 XFB1/s1 XFB1/qb 0.8202f
+C538 XFB1/s1 vdd 0.23703f
+C539 XFB1/s1 clk 1.00886f
+C540 XFB1/s1 gnd 0.01375f
+C541 XFB1/m2 XFB1/s3 0.09671f
+C542 XFB1/m2 XFB1/m3 0.32573f
+C543 XFB1/m2 XFB1/q 0.7443f
+C544 XFB1/m2 B1 0.19343f
+C545 XFB1/m2 XFB1/qb 0.06274f
+C546 XFB1/m2 vdd 0.4049f
+C547 XFB1/m2 clk 0.55402f
+C548 XFB1/m2 gnd 0.01375f
+C549 XFB1/s3 XFB1/q 0.34591f
+C550 XFB1/s3 vdd 0.15473f
+C551 XFB1/s3 clk 0.69872f
+C552 XFB1/s3 gnd 0.01375f
+C553 XFB1/m3 XFB1/q 0.29443f
+C554 XFB1/m3 XFB1/qb 0.19343f
+C555 XFB1/m3 vdd 0.15473f
+C556 XFB1/m3 clk 0.27664f
+C557 XFB1/m3 gnd 0.01375f
+C558 XFB1/q B1 0.29014f
+C559 XFB1/q XFB1/qb 1.06223f
+C560 XFB1/q vdd 0.82034f
+C561 XFB1/q clk 0.57752f
+C562 XFB1/q gnd 0.14279f
+C563 XFB1/q XFA1/m1 0.01483f
+C564 XFB1/q XFA1/clkb 0.02084f
+C565 XFB1/q XFA1/s1 0.01483f
+C566 XFB1/q XFA1/m2 0.00601f
+C567 XFB1/q XFA1/s3 0.00741f
+C568 XFB1/q XFA1/m3 0.5474f
+C569 XFB1/q XFA1/q 0.77596f
+C570 XFB1/q A1 0.00741f
+C571 XFB1/q XFA1/qb 0.27111f
+C572 XFB1/q XFB3/m1 0.07374f
+C573 XFB1/q XFB3/clkb 0.07374f
+C574 XFB1/q XFB3/s1 0.07374f
+C575 XFB1/q XFB3/m2 0.07374f
+C576 XFB1/q XFB3/s3 0
+C577 XFB1/q XFB3/m3 0.27357f
+C578 XFB1/q XFB3/q 0.36883f
+C579 XFB1/q B3 0.07374f
+C580 XFB1/q XFA3/q 0.06116f
+C581 XFB1/q XFA3/qb 0.06116f
+C582 XFB1/q XCORE_XP1/zb 0.18914f
+C583 XFB1/q XCORE_XP1/z 0.28704f
+C584 XFB1/q XCORE_XS1/p 0.00741f
+C585 XFB1/q XCORE_XS1/pb 0.00741f
+C586 XFB1/q XCORE_XG0/g 0.20627f
+C587 XFB1/q XCORE_XG1/gb 0.17457f
+C588 XFB1/q XCORE_XG1/a_35_20# 0.00521f
+C589 B1 XFB1/qb 0.48553f
+C590 B1 vdd 0.14868f
+C591 B1 clk 0.41852f
+C592 B1 gnd 0.01375f
+C593 XFB1/qb vdd 0.32234f
+C594 XFB1/qb clk 0.26942f
+C595 XFB1/qb gnd 0.13447f
+C596 XFB1/qb XFA1/m1 0.00741f
+C597 XFB1/qb XFA1/clkb 0.00741f
+C598 XFB1/qb XFA1/s1 0.82021f
+C599 XFB1/qb XFA1/m2 0.00601f
+C600 XFB1/qb XFA1/m3 0.00741f
+C601 XFB1/qb XFA1/q 0.40924f
+C602 XFB1/qb A1 0.00741f
+C603 XFB1/qb XFA1/qb 0.8687f
+C604 XFB1/qb XFA3/q 0.06116f
+C605 XFB1/qb XFA3/qb 0.06116f
+C606 XFB1/qb XCORE_XP1/zb 0.35184f
+C607 XFB1/qb XCORE_XP1/z 0.22112f
+C608 XFB1/qb XCORE_XG0/g 0.07253f
+C609 XFA0/m1 XFA0/clkb 0.79187f
+C610 XFA0/m1 XFA0/s1 0.58224f
+C611 XFA0/m1 XFA0/m2 0.62226f
+C612 XFA0/m1 XFA0/s3 0.19343f
+C613 XFA0/m1 vdd 0.35323f
+C614 XFA0/m1 clk 0.81985f
+C615 XFA0/m1 XFA0/q 0.45217f
+C616 XFA0/m1 A0 0.1771f
+C617 XFA0/m1 XFA0/qb 0.26717f
+C618 XFA0/m1 gnd 0.01375f
+C619 XFA0/clkb XFA0/s1 0.83704f
+C620 XFA0/clkb XFA0/m2 0.75162f
+C621 XFA0/clkb XFA0/s3 0.6441f
+C622 XFA0/clkb XFA0/m3 0.06186f
+C623 XFA0/clkb vdd 0.69801f
+C624 XFA0/clkb clk 1.48656f
+C625 XFA0/clkb XFA0/q 0.71692f
+C626 XFA0/clkb A0 0.59341f
+C627 XFA0/clkb XFA0/qb 0.26717f
+C628 XFA0/clkb gnd 0.01375f
+C629 XFA0/s1 XFA0/m2 0.4276f
+C630 XFA0/s1 XFA0/s3 0.27382f
+C631 XFA0/s1 vdd 0.23703f
+C632 XFA0/s1 clk 1.00886f
+C633 XFA0/s1 XFA0/q 0.48779f
+C634 XFA0/s1 XFA0/qb 0.8202f
+C635 XFA0/s1 gnd 0.01375f
+C636 XFA0/m2 XFA0/s3 0.09671f
+C637 XFA0/m2 XFA0/m3 0.32573f
+C638 XFA0/m2 vdd 0.4049f
+C639 XFA0/m2 clk 0.55402f
+C640 XFA0/m2 XFA0/q 0.74084f
+C641 XFA0/m2 A0 0.19343f
+C642 XFA0/m2 XFA0/qb 0.48029f
+C643 XFA0/m2 gnd 0.01375f
+C644 XFA0/s3 vdd 0.15473f
+C645 XFA0/s3 clk 0.69872f
+C646 XFA0/s3 XFA0/q 0.34591f
+C647 XFA0/s3 gnd 0.01375f
+C648 XFA0/m3 vdd 0.15473f
+C649 XFA0/m3 clk 0.27664f
+C650 XFA0/m3 XFA0/q 0.29443f
+C651 XFA0/m3 XFA0/qb 0.19343f
+C652 XFA0/m3 gnd 0.01375f
+C653 vdd clk 12.5047f
+C654 vdd XFA0/q 0.81387f
+C655 vdd A0 0.14868f
+C656 vdd XFA0/qb 0.27598f
+C657 vdd gnd 0.75159f
+C658 vdd XFC4/m1 0.35323f
+C659 vdd XFC4/clkb 0.69801f
+C660 vdd XFC4/s1 0.23703f
+C661 vdd XFC4/m2 0.4049f
+C662 vdd XFC4/s3 0.15473f
+C663 vdd XFC4/m3 0.15473f
+C664 vdd C4 0.57717f
+C665 vdd XFC4/qb 0.12602f
+C666 vdd XFB2/m1 0.35323f
+C667 vdd XFB2/clkb 0.69801f
+C668 vdd XFB2/s1 0.23703f
+C669 vdd XFB2/m2 0.4049f
+C670 vdd XFB2/s3 0.15473f
+C671 vdd XFB2/m3 0.15473f
+C672 vdd XFB2/q 0.75305f
+C673 vdd B2 0.14868f
+C674 vdd XFB2/qb 0.34833f
+C675 vdd XFA2/m1 0.35323f
+C676 vdd XFA2/clkb 0.69801f
+C677 vdd XFA2/s1 0.23703f
+C678 vdd XFA2/m2 0.4049f
+C679 vdd XFA2/s3 0.15473f
+C680 vdd XFA2/m3 0.15473f
+C681 vdd XFA2/q 0.98376f
+C682 vdd A2 0.14868f
+C683 vdd XFA2/qb 0.3449f
+C684 vdd XFA1/m1 0.35323f
+C685 vdd XFA1/clkb 0.69801f
+C686 vdd XFA1/s1 0.23703f
+C687 vdd XFA1/m2 0.4049f
+C688 vdd XFA1/s3 0.15473f
+C689 vdd XFA1/m3 0.15473f
+C690 vdd XFA1/q 0.90287f
+C691 vdd A1 0.14868f
+C692 vdd XFA1/qb 0.32234f
+C693 vdd XFB3/m1 0.35323f
+C694 vdd XFB3/clkb 0.69801f
+C695 vdd XFB3/s1 0.23703f
+C696 vdd XFB3/m2 0.4049f
+C697 vdd XFB3/s3 0.15473f
+C698 vdd XFB3/m3 0.15473f
+C699 vdd XFB3/q 0.94845f
+C700 vdd B3 0.14868f
+C701 vdd XFB3/qb 0.60689f
+C702 vdd XFA3/m1 0.35323f
+C703 vdd XFA3/clkb 0.69801f
+C704 vdd XFA3/s1 0.23703f
+C705 vdd XFA3/m2 0.4049f
+C706 vdd XFA3/s3 0.15473f
+C707 vdd XFA3/m3 0.15473f
+C708 vdd XFA3/q 0.72783f
+C709 vdd A3 0.14868f
+C710 vdd XFA3/qb 0.431f
+C711 vdd XCKD_7/out 4.97301f
+C712 vdd XFS0/d 0.21343f
+C713 vdd XFS1/d 0.21343f
+C714 vdd XFS2/d 0.21343f
+C715 vdd XFS3/d 0.21343f
+C716 vdd XCORE_XP0/zb 0.55415f
+C717 vdd XCORE_XP0/z 0.55415f
+C718 vdd XCORE_XS0/p 0.63831f
+C719 vdd XCORE_XS0/pb 0.28529f
+C720 vdd XCORE_XP1/zb 0.55415f
+C721 vdd XCORE_XP1/z 0.55415f
+C722 vdd XCORE_XS1/p 0.49216f
+C723 vdd XCORE_XS1/pb 0.21859f
+C724 vdd XCORE_XP2/zb 0.55415f
+C725 vdd XCORE_XP2/z 0.55415f
+C726 vdd XCORE_XS2/p 0.50512f
+C727 vdd XCORE_XS2/pb 0.30248f
+C728 vdd XCORE_XP3/zb 0.55415f
+C729 vdd XCORE_XP3/z 0.55415f
+C730 vdd XCORE_XS3/p 0.53315f
+C731 vdd XCORE_XS3/pb 0.52618f
+C732 vdd XFS0/m1 0.35323f
+C733 vdd XFS0/clkb 0.69801f
+C734 vdd XFS0/s1 0.23703f
+C735 vdd XFS0/m2 0.4049f
+C736 vdd XFS0/s3 0.15473f
+C737 vdd XFS0/m3 0.15473f
+C738 vdd S0 0.57717f
+C739 vdd XFS0/qb 0.12602f
+C740 vdd XFS2/m1 0.35323f
+C741 vdd XFS2/clkb 0.69801f
+C742 vdd XFS2/s1 0.23703f
+C743 vdd XFS2/m2 0.4049f
+C744 vdd XFS2/s3 0.15473f
+C745 vdd XFS2/m3 0.15473f
+C746 vdd S2 0.57717f
+C747 vdd XFS2/qb 0.12602f
+C748 vdd XFS1/m1 0.35323f
+C749 vdd XFS1/clkb 0.69801f
+C750 vdd XFS1/s1 0.23703f
+C751 vdd XFS1/m2 0.4049f
+C752 vdd XFS1/s3 0.15473f
+C753 vdd XFS1/m3 0.15473f
+C754 vdd S1 0.57717f
+C755 vdd XFS1/qb 0.12602f
+C756 vdd XFS3/m1 0.35323f
+C757 vdd XFS3/clkb 0.69801f
+C758 vdd XFS3/s1 0.23703f
+C759 vdd XFS3/m2 0.4049f
+C760 vdd XFS3/s3 0.15473f
+C761 vdd XFS3/m3 0.15473f
+C762 vdd S3 0.57717f
+C763 vdd XFS3/qb 0.12602f
+C764 vdd XCORE_XG0/gb 0.13199f
+C765 vdd XCORE_XG0/g 0.06067f
+C766 vdd XCORE_XG1/gb 0.13199f
+C767 vdd XCORE_XG1/g 0.07552f
+C768 vdd XCORE_XG3/gb 0.13199f
+C769 vdd XCORE_XG2/gb 0.13199f
+C770 clk XFA0/q 0.54274f
+C771 clk A0 0.41852f
+C772 clk XFA0/qb 0.40207f
+C773 clk gnd 0.44193f
+C774 clk XFC4/m1 0.81985f
+C775 clk XFC4/clkb 1.4082f
+C776 clk XFC4/s1 1.00886f
+C777 clk XFC4/m2 0.55402f
+C778 clk XFC4/s3 0.69872f
+C779 clk XFC4/m3 0.27664f
+C780 clk C4 0.29014f
+C781 clk XFC4/qb 0.19343f
+C782 clk XFB2/m1 0.81985f
+C783 clk XFB2/clkb 1.48656f
+C784 clk XFB2/s1 1.00886f
+C785 clk XFB2/m2 0.55402f
+C786 clk XFB2/s3 0.69872f
+C787 clk XFB2/m3 0.27664f
+C788 clk XFB2/q 0.29755f
+C789 clk B2 0.41852f
+C790 clk XFB2/qb 0.33574f
+C791 clk XFA2/m1 0.81985f
+C792 clk XFA2/clkb 1.48656f
+C793 clk XFA2/s1 1.00886f
+C794 clk XFA2/m2 0.55402f
+C795 clk XFA2/s3 0.69872f
+C796 clk XFA2/m3 0.27664f
+C797 clk XFA2/q 0.37541f
+C798 clk A2 0.41852f
+C799 clk XFA2/qb 0.32833f
+C800 clk XFA1/m1 0.81985f
+C801 clk XFA1/clkb 1.48656f
+C802 clk XFA1/s1 1.00886f
+C803 clk XFA1/m2 0.55402f
+C804 clk XFA1/s3 0.69872f
+C805 clk XFA1/m3 0.27664f
+C806 clk XFA1/q 0.47623f
+C807 clk A1 0.41852f
+C808 clk XFA1/qb 0.262f
+C809 clk XFB3/m1 0.82727f
+C810 clk XFB3/clkb 1.41561f
+C811 clk XFB3/s1 1.01627f
+C812 clk XFB3/m2 0.56744f
+C813 clk XFB3/s3 1.22565f
+C814 clk XFB3/m3 0.28405f
+C815 clk XFB3/q 0.38341f
+C816 clk B3 0.42593f
+C817 clk XFB3/qb 2.17538f
+C818 clk XFA3/m1 0.82727f
+C819 clk XFA3/clkb 1.41561f
+C820 clk XFA3/s1 1.01627f
+C821 clk XFA3/m2 0.56539f
+C822 clk XFA3/s3 1.24611f
+C823 clk XFA3/m3 0.28405f
+C824 clk XFA3/q 0.42543f
+C825 clk A3 0.42247f
+C826 clk XFA3/qb 0.66067f
+C827 clk XCKD_7/out 2.06578f
+C828 clk XFS0/d 1.36417f
+C829 clk XFS1/d 0.49105f
+C830 clk XFS2/d 0.49105f
+C831 clk XFS3/d 0.49105f
+C832 clk XCORE_XS0/p 0.06116f
+C833 clk XCORE_XS1/p 0.24003f
+C834 clk XCORE_XS2/p 0.73681f
+C835 clk XCORE_XS2/pb 0.06116f
+C836 clk XCORE_XS3/p 0.14513f
+C837 clk XFS0/m1 0.82727f
+C838 clk XFS0/clkb 1.41561f
+C839 clk XFS0/s1 1.01487f
+C840 clk XFS0/m2 0.56884f
+C841 clk XFS0/s3 1.24611f
+C842 clk XFS0/m3 0.28405f
+C843 clk S0 0.31098f
+C844 clk XFS0/qb 0.20084f
+C845 clk XFS2/m1 0.82727f
+C846 clk XFS2/clkb 1.41421f
+C847 clk XFS2/s1 1.01627f
+C848 clk XFS2/m2 0.56884f
+C849 clk XFS2/s3 1.22565f
+C850 clk XFS2/m3 0.28405f
+C851 clk S2 0.31238f
+C852 clk XFS2/qb 0.20084f
+C853 clk XFS1/m1 0.82727f
+C854 clk XFS1/clkb 1.41561f
+C855 clk XFS1/s1 1.01627f
+C856 clk XFS1/m2 0.56884f
+C857 clk XFS1/s3 1.24611f
+C858 clk XFS1/m3 0.28405f
+C859 clk S1 0.31098f
+C860 clk XFS1/qb 0.20084f
+C861 clk XFS3/m1 0.82727f
+C862 clk XFS3/clkb 1.41561f
+C863 clk XFS3/s1 1.01627f
+C864 clk XFS3/m2 0.56884f
+C865 clk XFS3/s3 1.24611f
+C866 clk XFS3/m3 0.28265f
+C867 clk S3 0.31238f
+C868 clk XFS3/qb 0.20084f
+C869 clk XCORE_XG0/g 0.06116f
+C870 clk XCORE_XG1/g 0.06116f
+C871 XFA0/q A0 0.29014f
+C872 XFA0/q XFA0/qb 1.11315f
+C873 XFA0/q gnd 0.17926f
+C874 XFA0/q XFA3/clkb 0.42002f
+C875 XFA0/q XCORE_XP0/zb 0.11735f
+C876 XFA0/q XCORE_XP0/z 0.11735f
+C877 XFA0/q XCORE_XS0/p 0.01236f
+C878 XFA0/q XCORE_XS0/pb 0.01236f
+C879 XFA0/q XCORE_XG0/gb 0.39977f
+C880 XFA0/q XCORE_XG0/a_35_20# 0.00747f
+C881 A0 XFA0/qb 0.48553f
+C882 A0 gnd 0.01375f
+C883 XFA0/qb gnd 0.14821f
+C884 XFA0/qb XFA3/m1 0.07374f
+C885 XFA0/qb XFA3/clkb 0.07374f
+C886 XFA0/qb XFA3/m2 0.54301f
+C887 gnd XFC4/m1 0.01375f
+C888 gnd XFC4/clkb 0.01375f
+C889 gnd XFC4/s1 0.01375f
+C890 gnd XFC4/m2 0.01375f
+C891 gnd XFC4/s3 0.01375f
+C892 gnd XFC4/m3 0.01375f
+C893 gnd C4 0.01375f
+C894 gnd XFC4/qb 0.01375f
+C895 gnd XFB2/m1 0.01375f
+C896 gnd XFB2/clkb 0.01375f
+C897 gnd XFB2/s1 0.01375f
+C898 gnd XFB2/m2 0.01375f
+C899 gnd XFB2/s3 0.01375f
+C900 gnd XFB2/m3 0.01375f
+C901 gnd XFB2/q 0.10164f
+C902 gnd B2 0.01375f
+C903 gnd XFB2/qb 0.13447f
+C904 gnd XFA2/m1 0.01375f
+C905 gnd XFA2/clkb 0.01375f
+C906 gnd XFA2/s1 0.01375f
+C907 gnd XFA2/m2 0.01375f
+C908 gnd XFA2/s3 0.01375f
+C909 gnd XFA2/m3 0.01375f
+C910 gnd XFA2/q 0.22155f
+C911 gnd A2 0.01375f
+C912 gnd XFA2/qb 0.14821f
+C913 gnd XFA1/m1 0.01375f
+C914 gnd XFA1/clkb 0.01375f
+C915 gnd XFA1/s1 0.01375f
+C916 gnd XFA1/m2 0.01375f
+C917 gnd XFA1/s3 0.01375f
+C918 gnd XFA1/m3 0.01375f
+C919 gnd XFA1/q 0.17926f
+C920 gnd A1 0.01375f
+C921 gnd XFA1/qb 0.14821f
+C922 gnd XFB3/m1 0.01375f
+C923 gnd XFB3/clkb 0.01375f
+C924 gnd XFB3/s1 0.01375f
+C925 gnd XFB3/m2 0.01375f
+C926 gnd XFB3/s3 0.01375f
+C927 gnd XFB3/m3 0.01375f
+C928 gnd XFB3/q 0.09888f
+C929 gnd B3 0.01375f
+C930 gnd XFB3/qb 0.07411f
+C931 gnd XFA3/m1 0.01375f
+C932 gnd XFA3/clkb 0.01375f
+C933 gnd XFA3/s1 0.01375f
+C934 gnd XFA3/m2 0.01375f
+C935 gnd XFA3/s3 0.01375f
+C936 gnd XFA3/m3 0.01375f
+C937 gnd XFA3/q 0.1016f
+C938 gnd A3 0.01375f
+C939 gnd XFA3/qb 0.08785f
+C940 gnd XCKD_7/out 0.17033f
+C941 gnd XFS0/d 0.02749f
+C942 gnd XFS1/d 0.02749f
+C943 gnd XFS2/d 0.02749f
+C944 gnd XFS3/d 0.02749f
+C945 gnd XCORE_XP0/zb 0.01375f
+C946 gnd XCORE_XP0/z 0.01375f
+C947 gnd XCORE_XS0/p 0.07411f
+C948 gnd XCORE_XS0/pb 0.08785f
+C949 gnd XCORE_XP1/zb 0.01375f
+C950 gnd XCORE_XP1/z 0.01375f
+C951 gnd XCORE_XS1/p 0.07512f
+C952 gnd XCORE_XS1/pb 0.08785f
+C953 gnd XCORE_XP2/zb 0.01375f
+C954 gnd XCORE_XP2/z 0.01375f
+C955 gnd XCORE_XS2/p 0.07411f
+C956 gnd XCORE_XS2/pb 0.08785f
+C957 gnd XCORE_XP3/zb 0.01375f
+C958 gnd XCORE_XP3/z 0.01375f
+C959 gnd XCORE_XS3/p 0.07411f
+C960 gnd XCORE_XS3/pb 0.08785f
+C961 gnd XFS0/m1 0.01375f
+C962 gnd XFS0/clkb 0.01375f
+C963 gnd XFS0/s1 0.01375f
+C964 gnd XFS0/m2 0.01375f
+C965 gnd XFS0/s3 0.01375f
+C966 gnd XFS0/m3 0.01375f
+C967 gnd S0 0.01375f
+C968 gnd XFS0/qb 0.01375f
+C969 gnd XFS2/m1 0.01375f
+C970 gnd XFS2/clkb 0.01375f
+C971 gnd XFS2/s1 0.01375f
+C972 gnd XFS2/m2 0.01375f
+C973 gnd XFS2/s3 0.01375f
+C974 gnd XFS2/m3 0.01375f
+C975 gnd S2 0.01375f
+C976 gnd XFS2/qb 0.01375f
+C977 gnd XFS1/m1 0.01375f
+C978 gnd XFS1/clkb 0.01375f
+C979 gnd XFS1/s1 0.01375f
+C980 gnd XFS1/m2 0.01375f
+C981 gnd XFS1/s3 0.01375f
+C982 gnd XFS1/m3 0.01375f
+C983 gnd S1 0.01375f
+C984 gnd XFS1/qb 0.01375f
+C985 gnd XFS3/m1 0.01375f
+C986 gnd XFS3/clkb 0.01375f
+C987 gnd XFS3/s1 0.01375f
+C988 gnd XFS3/m2 0.01375f
+C989 gnd XFS3/s3 0.01375f
+C990 gnd XFS3/m3 0.01375f
+C991 gnd S3 0.01375f
+C992 gnd XFS3/qb 0.01375f
+C993 gnd XCORE_XG0/gb 0.01375f
+C994 gnd XCORE_XG0/g 0.01375f
+C995 gnd XCORE_XG1/gb 0.01375f
+C996 gnd XCORE_XG1/g 0.01375f
+C997 gnd XCORE_XG3/gb 0.01375f
+C998 gnd XCORE_XG2/gb 0.01375f
+C999 XFC4/m1 XFC4/clkb 0.79187f
+C1000 XFC4/m1 XFC4/s1 0.58224f
+C1001 XFC4/m1 XFC4/m2 0.62226f
+C1002 XFC4/m1 XFC4/s3 0.19343f
+C1003 XFC4/m1 C4 0.44961f
+C1004 XFC4/m1 XFC4/qb 0.19343f
+C1005 XFC4/clkb XFC4/s1 0.83704f
+C1006 XFC4/clkb XFC4/m2 0.75162f
+C1007 XFC4/clkb XFC4/s3 0.6441f
+C1008 XFC4/clkb XFC4/m3 0.06186f
+C1009 XFC4/clkb C4 0.47915f
+C1010 XFC4/clkb XFC4/qb 0.19343f
+C1011 XFC4/s1 XFC4/m2 0.4276f
+C1012 XFC4/s1 XFC4/s3 0.27382f
+C1013 XFC4/s1 C4 0.48038f
+C1014 XFC4/m2 XFC4/s3 0.09671f
+C1015 XFC4/m2 XFC4/m3 0.32573f
+C1016 XFC4/m2 C4 0.73689f
+C1017 XFC4/m2 XFC4/qb 0.05533f
+C1018 XFC4/s3 C4 0.33849f
+C1019 XFC4/m3 C4 0.29443f
+C1020 XFC4/m3 XFC4/qb 0.19343f
+C1021 C4 XFC4/qb 0.78966f
+C1022 XFB2/m1 XFB2/clkb 0.79187f
+C1023 XFB2/m1 XFB2/s1 0.58224f
+C1024 XFB2/m1 XFB2/m2 0.62226f
+C1025 XFB2/m1 XFB2/s3 0.19343f
+C1026 XFB2/m1 XFB2/q 0.44961f
+C1027 XFB2/m1 B2 0.1771f
+C1028 XFB2/m1 XFB2/qb 0.19343f
+C1029 XFB2/clkb XFB2/s1 0.83704f
+C1030 XFB2/clkb XFB2/m2 0.75162f
+C1031 XFB2/clkb XFB2/s3 0.6441f
+C1032 XFB2/clkb XFB2/m3 0.06186f
+C1033 XFB2/clkb XFB2/q 0.56837f
+C1034 XFB2/clkb B2 0.59341f
+C1035 XFB2/clkb XFB2/qb 0.19343f
+C1036 XFB2/s1 XFB2/m2 0.4276f
+C1037 XFB2/s1 XFB2/s3 0.27382f
+C1038 XFB2/s1 XFB2/q 0.48975f
+C1039 XFB2/s1 XFB2/qb 0.80908f
+C1040 XFB2/m2 XFB2/s3 0.09671f
+C1041 XFB2/m2 XFB2/m3 0.32573f
+C1042 XFB2/m2 XFB2/q 0.7392f
+C1043 XFB2/m2 B2 0.19343f
+C1044 XFB2/m2 XFB2/qb 0.06274f
+C1045 XFB2/s3 XFB2/q 0.34591f
+C1046 XFB2/m3 XFB2/q 0.29443f
+C1047 XFB2/m3 XFB2/qb 0.19343f
+C1048 XFB2/q B2 0.29014f
+C1049 XFB2/q XFB2/qb 1.05484f
+C1050 XFB2/q XFA2/q 0.5472f
+C1051 XFB2/q XFA2/qb 0.28001f
+C1052 XFB2/q XFB3/q 0.06116f
+C1053 XFB2/q XFB3/qb 0.06116f
+C1054 XFB2/q XFA3/q 0.06116f
+C1055 XFB2/q XFA3/qb 0.06116f
+C1056 XFB2/q XCORE_XP2/zb 0.19418f
+C1057 XFB2/q XCORE_XP2/z 0.29529f
+C1058 XFB2/q XCORE_XS2/p 0.01236f
+C1059 XFB2/q XCORE_XS2/pb 0.01236f
+C1060 XFB2/q XCORE_XG2/gb 0.17952f
+C1061 XFB2/q XCORE_XG2/a_35_20# 0.01991f
+C1062 B2 XFB2/qb 0.48553f
+C1063 XFB2/qb XFA2/m1 0.08115f
+C1064 XFB2/qb XFA2/clkb 0.08115f
+C1065 XFB2/qb XFA2/m3 0.08115f
+C1066 XFB2/qb XFA2/q 0.48156f
+C1067 XFB2/qb A2 0.07769f
+C1068 XFB2/qb XFA2/qb 0.99145f
+C1069 XFB2/qb XFB3/q 0.06116f
+C1070 XFB2/qb XFB3/qb 0.06116f
+C1071 XFB2/qb XFA3/q 0.06116f
+C1072 XFB2/qb XFA3/qb 0.06116f
+C1073 XFB2/qb XCKD_7/out 0.07007f
+C1074 XFB2/qb XCORE_XP2/zb 0.35184f
+C1075 XFB2/qb XCORE_XP2/z 0.22112f
+C1076 XFA2/m1 XFA2/clkb 0.79187f
+C1077 XFA2/m1 XFA2/s1 0.58224f
+C1078 XFA2/m1 XFA2/m2 0.62226f
+C1079 XFA2/m1 XFA2/s3 0.19343f
+C1080 XFA2/m1 XFA2/q 0.45703f
+C1081 XFA2/m1 A2 0.1771f
+C1082 XFA2/m1 XFA2/qb 0.26717f
+C1083 XFA2/clkb XFA2/s1 0.83704f
+C1084 XFA2/clkb XFA2/m2 0.75162f
+C1085 XFA2/clkb XFA2/s3 0.6441f
+C1086 XFA2/clkb XFA2/m3 0.06186f
+C1087 XFA2/clkb XFA2/q 0.48656f
+C1088 XFA2/clkb A2 0.59341f
+C1089 XFA2/clkb XFA2/qb 0.26717f
+C1090 XFA2/s1 XFA2/m2 0.4276f
+C1091 XFA2/s1 XFA2/s3 0.27382f
+C1092 XFA2/s1 XFA2/q 0.48779f
+C1093 XFA2/m2 XFA2/s3 0.09671f
+C1094 XFA2/m2 XFA2/m3 0.32573f
+C1095 XFA2/m2 XFA2/q 0.80764f
+C1096 XFA2/m2 A2 0.19343f
+C1097 XFA2/m2 XFA2/qb 0.17686f
+C1098 XFA2/s3 XFA2/q 0.33849f
+C1099 XFA2/m3 XFA2/q 0.43692f
+C1100 XFA2/m3 XFA2/qb 0.26717f
+C1101 XFA2/q A2 0.29755f
+C1102 XFA2/q XFA2/qb 1.10941f
+C1103 XFA2/q XFB3/q 0.06116f
+C1104 XFA2/q XFB3/qb 0.06116f
+C1105 XFA2/q XFA3/q 0.06116f
+C1106 XFA2/q XFA3/qb 0.06116f
+C1107 XFA2/q XCKD_7/out 0.06116f
+C1108 XFA2/q XCORE_XP2/zb 0.11231f
+C1109 XFA2/q XCORE_XP2/z 0.11154f
+C1110 XFA2/q XCORE_XS2/p 0.00741f
+C1111 XFA2/q XCORE_XS2/pb 0.00741f
+C1112 XFA2/q XCORE_XG2/gb 0.39167f
+C1113 XFA2/q XCORE_XG2/a_35_20# 0.00118f
+C1114 A2 XFA2/qb 0.73073f
+C1115 XFA2/qb XFB3/q 0.06116f
+C1116 XFA2/qb XFB3/qb 0.06116f
+C1117 XFA2/qb XFA3/q 0.06116f
+C1118 XFA2/qb XFA3/qb 0.06116f
+C1119 XFA1/m1 XFA1/clkb 0.79187f
+C1120 XFA1/m1 XFA1/s1 0.58224f
+C1121 XFA1/m1 XFA1/m2 0.62226f
+C1122 XFA1/m1 XFA1/s3 0.19343f
+C1123 XFA1/m1 XFA1/q 0.45779f
+C1124 XFA1/m1 A1 0.1771f
+C1125 XFA1/m1 XFA1/qb 0.19343f
+C1126 XFA1/clkb XFA1/s1 0.83704f
+C1127 XFA1/clkb XFA1/m2 0.75162f
+C1128 XFA1/clkb XFA1/s3 0.6441f
+C1129 XFA1/clkb XFA1/m3 0.06186f
+C1130 XFA1/clkb XFA1/q 0.49474f
+C1131 XFA1/clkb A1 0.59341f
+C1132 XFA1/clkb XFA1/qb 0.19343f
+C1133 XFA1/s1 XFA1/m2 0.4276f
+C1134 XFA1/s1 XFA1/s3 0.27382f
+C1135 XFA1/s1 XFA1/q 0.48779f
+C1136 XFA1/s1 XFA1/qb 0.00741f
+C1137 XFA1/m2 XFA1/s3 0.09671f
+C1138 XFA1/m2 XFA1/m3 0.32573f
+C1139 XFA1/m2 XFA1/q 0.7429f
+C1140 XFA1/m2 A1 0.19343f
+C1141 XFA1/m2 XFA1/qb 0.06876f
+C1142 XFA1/s3 XFA1/q 0.34591f
+C1143 XFA1/s3 XFA1/qb 0.5474f
+C1144 XFA1/m3 XFA1/q 0.29443f
+C1145 XFA1/m3 XFA1/qb 0.19343f
+C1146 XFA1/q A1 0.29014f
+C1147 XFA1/q XFA1/qb 1.0594f
+C1148 XFA1/q XFB3/m1 0.30429f
+C1149 XFA1/q XFB3/clkb 0.21446f
+C1150 XFA1/q XFB3/s1 0.05283f
+C1151 XFA1/q XFB3/m2 0.05214f
+C1152 XFA1/q XFB3/s3 0.05245f
+C1153 XFA1/q XFB3/q 0.1133f
+C1154 XFA1/q B3 0.05214f
+C1155 XFA1/q XFA3/q 0.06116f
+C1156 XFA1/q XFA3/qb 0.06116f
+C1157 XFA1/q XCORE_XP1/zb 0.11735f
+C1158 XFA1/q XCORE_XP1/z 0.11735f
+C1159 XFA1/q XCORE_XS1/p 0.01236f
+C1160 XFA1/q XCORE_XS1/pb 0.01236f
+C1161 XFA1/q XCORE_XG0/g 0.00601f
+C1162 XFA1/q XCORE_XG1/gb 0.40208f
+C1163 XFA1/q XCORE_XG1/a_35_20# 0.00677f
+C1164 A1 XFA1/qb 0.48553f
+C1165 XFA1/qb XFA3/q 0.06116f
+C1166 XFA1/qb XFA3/qb 0.06116f
+C1167 XFA1/qb XCORE_XG0/g 0.13744f
+C1168 XFB3/m1 XFB3/clkb 0.79187f
+C1169 XFB3/m1 XFB3/s1 0.58224f
+C1170 XFB3/m1 XFB3/m2 0.62226f
+C1171 XFB3/m1 XFB3/s3 0.19343f
+C1172 XFB3/m1 XFB3/q 0.45217f
+C1173 XFB3/m1 B3 0.1771f
+C1174 XFB3/m1 XFB3/qb 0.19343f
+C1175 XFB3/m1 XFA3/q 0.00997f
+C1176 XFB3/m1 XFA3/qb 0.00741f
+C1177 XFB3/clkb XFB3/s1 0.83704f
+C1178 XFB3/clkb XFB3/m2 0.75162f
+C1179 XFB3/clkb XFB3/s3 0.6441f
+C1180 XFB3/clkb XFB3/m3 0.06186f
+C1181 XFB3/clkb XFB3/q 0.48248f
+C1182 XFB3/clkb B3 0.59341f
+C1183 XFB3/clkb XFB3/qb 0.19343f
+C1184 XFB3/clkb XFA3/q 0.02224f
+C1185 XFB3/clkb XFA3/qb 0.00741f
+C1186 XFB3/s1 XFB3/m2 0.4276f
+C1187 XFB3/s1 XFB3/s3 0.27382f
+C1188 XFB3/s1 XFB3/q 0.48371f
+C1189 XFB3/s1 XFA3/q 0.01483f
+C1190 XFB3/s1 XFA3/qb 0.77928f
+C1191 XFB3/m2 XFB3/s3 0.09671f
+C1192 XFB3/m2 XFB3/m3 0.32573f
+C1193 XFB3/m2 XFB3/q 0.74022f
+C1194 XFB3/m2 B3 0.19343f
+C1195 XFB3/m2 XFB3/qb 0.05533f
+C1196 XFB3/m2 XFA3/q 0.00601f
+C1197 XFB3/m2 XFA3/qb 0.00601f
+C1198 XFB3/s3 XFB3/q 0.33849f
+C1199 XFB3/s3 XFA3/q 0.00741f
+C1200 XFB3/m3 XFB3/q 0.29839f
+C1201 XFB3/m3 XFB3/qb 0.20084f
+C1202 XFB3/m3 XFA3/q 0.52694f
+C1203 XFB3/m3 XFA3/qb 0.00741f
+C1204 XFB3/q B3 0.29755f
+C1205 XFB3/q XFB3/qb 1.06225f
+C1206 XFB3/q XFA3/q 0.77979f
+C1207 XFB3/q XFA3/qb 0.29344f
+C1208 XFB3/q XCKD_7/out 0.06116f
+C1209 XFB3/q XCORE_XP3/zb 0.19418f
+C1210 XFB3/q XCORE_XP3/z 0.29806f
+C1211 XFB3/q XCORE_XS3/p 0.01236f
+C1212 XFB3/q XCORE_XS3/pb 0.01236f
+C1213 XFB3/q XCORE_XG3/gb 0.17952f
+C1214 XFB3/q XCORE_XG3/a_35_20# 0.0176f
+C1215 B3 XFB3/qb 0.48553f
+C1216 B3 XFA3/q 0.00741f
+C1217 B3 XFA3/qb 0.00741f
+C1218 XFB3/qb XFA3/q 0.40181f
+C1219 XFB3/qb XFA3/qb 0.3832f
+C1220 XFB3/qb XCKD_7/out 0.06116f
+C1221 XFB3/qb XCORE_XP3/zb 0.35184f
+C1222 XFB3/qb XCORE_XP3/z 0.22112f
+C1223 XFA3/m1 XFA3/clkb 0.79187f
+C1224 XFA3/m1 XFA3/s1 0.58224f
+C1225 XFA3/m1 XFA3/m2 0.62226f
+C1226 XFA3/m1 XFA3/s3 0.19343f
+C1227 XFA3/m1 XFA3/q 0.45562f
+C1228 XFA3/m1 A3 0.1771f
+C1229 XFA3/m1 XFA3/qb 0.20084f
+C1230 XFA3/clkb XFA3/s1 0.83704f
+C1231 XFA3/clkb XFA3/m2 0.75162f
+C1232 XFA3/clkb XFA3/s3 0.6441f
+C1233 XFA3/clkb XFA3/m3 0.06186f
+C1234 XFA3/clkb XFA3/q 0.48656f
+C1235 XFA3/clkb A3 0.59341f
+C1236 XFA3/clkb XFA3/qb 0.20084f
+C1237 XFA3/s1 XFA3/m2 0.4276f
+C1238 XFA3/s1 XFA3/s3 0.27382f
+C1239 XFA3/s1 XFA3/q 0.48779f
+C1240 XFA3/m2 XFA3/s3 0.09671f
+C1241 XFA3/m2 XFA3/m3 0.32573f
+C1242 XFA3/m2 XFA3/q 0.73689f
+C1243 XFA3/m2 A3 0.19343f
+C1244 XFA3/m2 XFA3/qb 0.05533f
+C1245 XFA3/s3 XFA3/q 0.33849f
+C1246 XFA3/m3 XFA3/q 0.82137f
+C1247 XFA3/m3 XFA3/qb 0.20084f
+C1248 XFA3/q A3 0.29755f
+C1249 XFA3/q XFA3/qb 1.02008f
+C1250 XFA3/q XCKD_7/out 0.06116f
+C1251 XFA3/q XCORE_XP3/zb 0.11231f
+C1252 XFA3/q XCORE_XP3/z 0.11231f
+C1253 XFA3/q XCORE_XS3/p 0.00741f
+C1254 XFA3/q XCORE_XS3/pb 0.00741f
+C1255 XFA3/q XCORE_XG3/gb 0.39167f
+C1256 XFA3/q XCORE_XG3/a_35_20# 0.00118f
+C1257 A3 XFA3/qb 0.48949f
+C1258 XFA3/qb XCKD_7/out 0.41824f
+C1259 XCKD_7/out XCORE_XS0/p 0.14202f
+C1260 XCKD_7/out XCORE_XS1/p 0.51598f
+C1261 XCKD_7/out XCORE_XS2/p 0.14231f
+C1262 XCKD_7/out XCORE_XS2/pb 0.33444f
+C1263 XCKD_7/out XCORE_XS3/p 0.18984f
+C1264 XCKD_7/out XCORE_XS3/pb 0.07374f
+C1265 XCKD_7/out XCORE_XG0/g 0.09018f
+C1266 XCKD_7/out XCORE_XG1/g 0.08801f
+C1267 XFS0/d XCORE_XS0/p 0.36589f
+C1268 XFS0/d XCORE_XS0/pb 0.23251f
+C1269 XFS0/d XFS0/m1 0.1771f
+C1270 XFS0/d XFS0/clkb 0.66715f
+C1271 XFS0/d XFS0/m2 0.19343f
+C1272 XFS0/d S0 0.29014f
+C1273 XFS0/d XFS0/qb 0.48553f
+C1274 XFS1/d XCORE_XS1/p 0.29112f
+C1275 XFS1/d XCORE_XS1/pb 0.23251f
+C1276 XFS1/d XFS1/m1 0.1771f
+C1277 XFS1/d XFS1/clkb 1.45493f
+C1278 XFS1/d XFS1/m2 0.19343f
+C1279 XFS1/d S1 0.29014f
+C1280 XFS1/d XFS1/qb 0.48553f
+C1281 XFS2/d XCORE_XS2/p 0.43217f
+C1282 XFS2/d XCORE_XS2/pb 0.23251f
+C1283 XFS2/d XFS2/m1 0.1771f
+C1284 XFS2/d XFS2/clkb 1.45493f
+C1285 XFS2/d XFS2/m2 0.19343f
+C1286 XFS2/d S2 0.29014f
+C1287 XFS2/d XFS2/qb 0.48553f
+C1288 XFS3/d XCORE_XS3/p 0.46413f
+C1289 XFS3/d XCORE_XS3/pb 0.23251f
+C1290 XFS3/d XFS3/m1 0.1771f
+C1291 XFS3/d XFS3/clkb 1.45493f
+C1292 XFS3/d XFS3/m2 0.19343f
+C1293 XFS3/d S3 0.29014f
+C1294 XFS3/d XFS3/qb 0.48553f
+C1295 XCORE_XP0/zb XCORE_XP0/z 1.00531f
+C1296 XCORE_XP0/zb XCORE_XS0/p 0.3383f
+C1297 XCORE_XP0/zb XCORE_XS0/pb 0.40856f
+C1298 XCORE_XP0/z XCORE_XS0/p 0.68106f
+C1299 XCORE_XP0/z XCORE_XS0/pb 0.01652f
+C1300 XCORE_XS0/p XCORE_XS0/pb 0.43433f
+C1301 XCORE_XS0/p XCORE_XP1/zb 0.02084f
+C1302 XCORE_XS0/p XCORE_XP1/z 0.02224f
+C1303 XCORE_XS0/p XCORE_XS1/p 0.80757f
+C1304 XCORE_XS0/p XCORE_XS1/pb 0.32299f
+C1305 XCORE_XS0/p XCORE_XS2/pb 0.13744f
+C1306 XCORE_XS0/p XCORE_XG0/g 0.03119f
+C1307 XCORE_XS0/p XCORE_XG1/g 0.36228f
+C1308 XCORE_XP1/zb XCORE_XP1/z 1.00531f
+C1309 XCORE_XP1/zb XCORE_XS1/p 0.3383f
+C1310 XCORE_XP1/zb XCORE_XS1/pb 0.33849f
+C1311 XCORE_XP1/zb XCORE_XG0/g 0.01483f
+C1312 XCORE_XP1/z XCORE_XS1/p 0.68183f
+C1313 XCORE_XP1/z XCORE_XG0/g 0.01483f
+C1314 XCORE_XS1/p XCORE_XS1/pb 0.09096f
+C1315 XCORE_XS1/p XCORE_XS2/p 0.00741f
+C1316 XCORE_XS1/p XCORE_XS2/pb 0.38785f
+C1317 XCORE_XS1/p XFS0/m2 0.12866f
+C1318 XCORE_XS1/p XFS0/m3 0
+C1319 XCORE_XS1/p S0 0.00741f
+C1320 XCORE_XS1/p XFS0/qb 0.07374f
+C1321 XCORE_XS1/p XCORE_XG0/g 0.03119f
+C1322 XCORE_XS1/p XCORE_XG1/g 0.01483f
+C1323 XCORE_XS1/pb XCORE_XG0/g 0.00741f
+C1324 XCORE_XP2/zb XCORE_XP2/z 1.00531f
+C1325 XCORE_XP2/zb XCORE_XS2/p 0.34571f
+C1326 XCORE_XP2/zb XCORE_XS2/pb 0.35257f
+C1327 XCORE_XP2/zb XCORE_XS3/p 0.02378f
+C1328 XCORE_XP2/z XCORE_XS2/p 0.68847f
+C1329 XCORE_XP2/z XCORE_XS2/pb 0.01407f
+C1330 XCORE_XP2/z XCORE_XS3/p 0.02378f
+C1331 XCORE_XS2/p XCORE_XS2/pb 0.11073f
+C1332 XCORE_XS2/p XCORE_XS3/p 0.14951f
+C1333 XCORE_XS2/p XFS2/s1 0.07374f
+C1334 XCORE_XS2/p XFS2/m2 0.07374f
+C1335 XCORE_XS2/p XFS2/s3 0.11989f
+C1336 XCORE_XS2/p XCORE_XG0/g 0.01636f
+C1337 XCORE_XS2/p XCORE_XG1/g 0.07738f
+C1338 XCORE_XS2/pb XCORE_XS3/p 0.34295f
+C1339 XCORE_XP3/zb XCORE_XP3/z 1.00531f
+C1340 XCORE_XP3/zb XCORE_XS3/p 0.34508f
+C1341 XCORE_XP3/zb XCORE_XS3/pb 0.33849f
+C1342 XCORE_XP3/z XCORE_XS3/p 0.68924f
+C1343 XCORE_XS3/p XCORE_XS3/pb 0.16887f
+C1344 XCORE_XS3/p XCORE_XG0/g 0.00818f
+C1345 XCORE_XS3/p XCORE_XG1/g 0.00741f
+C1346 XFS0/m1 XFS0/clkb 0.79187f
+C1347 XFS0/m1 XFS0/s1 0.58224f
+C1348 XFS0/m1 XFS0/m2 0.62226f
+C1349 XFS0/m1 XFS0/s3 0.19343f
+C1350 XFS0/m1 S0 0.44961f
+C1351 XFS0/m1 XFS0/qb 0.19343f
+C1352 XFS0/clkb XFS0/s1 0.83704f
+C1353 XFS0/clkb XFS0/m2 0.75162f
+C1354 XFS0/clkb XFS0/s3 0.6441f
+C1355 XFS0/clkb XFS0/m3 0.06186f
+C1356 XFS0/clkb S0 0.47915f
+C1357 XFS0/clkb XFS0/qb 0.19343f
+C1358 XFS0/s1 XFS0/m2 0.4276f
+C1359 XFS0/s1 XFS0/s3 0.27382f
+C1360 XFS0/s1 S0 0.48038f
+C1361 XFS0/m2 XFS0/s3 0.09671f
+C1362 XFS0/m2 XFS0/m3 0.32573f
+C1363 XFS0/m2 S0 0.73689f
+C1364 XFS0/m2 XFS0/qb 0.05533f
+C1365 XFS0/s3 S0 0.33849f
+C1366 XFS0/m3 S0 0.29443f
+C1367 XFS0/m3 XFS0/qb 0.19343f
+C1368 S0 XFS0/qb 0.78966f
+C1369 XFS2/m1 XFS2/clkb 0.79187f
+C1370 XFS2/m1 XFS2/s1 0.58224f
+C1371 XFS2/m1 XFS2/m2 0.62226f
+C1372 XFS2/m1 XFS2/s3 0.19343f
+C1373 XFS2/m1 S2 0.44961f
+C1374 XFS2/m1 XFS2/qb 0.19343f
+C1375 XFS2/clkb XFS2/s1 0.83704f
+C1376 XFS2/clkb XFS2/m2 0.75162f
+C1377 XFS2/clkb XFS2/s3 0.6441f
+C1378 XFS2/clkb XFS2/m3 0.06186f
+C1379 XFS2/clkb S2 0.47915f
+C1380 XFS2/clkb XFS2/qb 0.19343f
+C1381 XFS2/s1 XFS2/m2 0.4276f
+C1382 XFS2/s1 XFS2/s3 0.27382f
+C1383 XFS2/s1 S2 0.48038f
+C1384 XFS2/m2 XFS2/s3 0.09671f
+C1385 XFS2/m2 XFS2/m3 0.32573f
+C1386 XFS2/m2 S2 0.73689f
+C1387 XFS2/m2 XFS2/qb 0.05533f
+C1388 XFS2/s3 S2 0.33849f
+C1389 XFS2/m3 S2 0.29443f
+C1390 XFS2/m3 XFS2/qb 0.19343f
+C1391 S2 XFS2/qb 0.78966f
+C1392 XFS1/m1 XFS1/clkb 0.79187f
+C1393 XFS1/m1 XFS1/s1 0.58224f
+C1394 XFS1/m1 XFS1/m2 0.62226f
+C1395 XFS1/m1 XFS1/s3 0.19343f
+C1396 XFS1/m1 S1 0.44961f
+C1397 XFS1/m1 XFS1/qb 0.19343f
+C1398 XFS1/clkb XFS1/s1 0.83704f
+C1399 XFS1/clkb XFS1/m2 0.75162f
+C1400 XFS1/clkb XFS1/s3 0.6441f
+C1401 XFS1/clkb XFS1/m3 0.06186f
+C1402 XFS1/clkb S1 0.47915f
+C1403 XFS1/clkb XFS1/qb 0.19343f
+C1404 XFS1/s1 XFS1/m2 0.4276f
+C1405 XFS1/s1 XFS1/s3 0.27382f
+C1406 XFS1/s1 S1 0.48038f
+C1407 XFS1/m2 XFS1/s3 0.09671f
+C1408 XFS1/m2 XFS1/m3 0.32573f
+C1409 XFS1/m2 S1 0.73689f
+C1410 XFS1/m2 XFS1/qb 0.05533f
+C1411 XFS1/s3 S1 0.33849f
+C1412 XFS1/m3 S1 0.29443f
+C1413 XFS1/m3 XFS1/qb 0.19343f
+C1414 S1 XFS1/qb 0.78966f
+C1415 XFS3/m1 XFS3/clkb 0.79187f
+C1416 XFS3/m1 XFS3/s1 0.58224f
+C1417 XFS3/m1 XFS3/m2 0.62226f
+C1418 XFS3/m1 XFS3/s3 0.19343f
+C1419 XFS3/m1 S3 0.44961f
+C1420 XFS3/m1 XFS3/qb 0.19343f
+C1421 XFS3/clkb XFS3/s1 0.83704f
+C1422 XFS3/clkb XFS3/m2 0.75162f
+C1423 XFS3/clkb XFS3/s3 0.6441f
+C1424 XFS3/clkb XFS3/m3 0.06186f
+C1425 XFS3/clkb S3 0.47915f
+C1426 XFS3/clkb XFS3/qb 0.19343f
+C1427 XFS3/s1 XFS3/m2 0.4276f
+C1428 XFS3/s1 XFS3/s3 0.27382f
+C1429 XFS3/s1 S3 0.48038f
+C1430 XFS3/m2 XFS3/s3 0.09671f
+C1431 XFS3/m2 XFS3/m3 0.32573f
+C1432 XFS3/m2 S3 0.73689f
+C1433 XFS3/m2 XFS3/qb 0.05533f
+C1434 XFS3/s3 S3 0.33849f
+C1435 XFS3/m3 S3 0.29443f
+C1436 XFS3/m3 XFS3/qb 0.19343f
+C1437 S3 XFS3/qb 0.78966f
+C1438 XCORE_XG0/gb XCORE_XG0/g 0.26117f
+C1439 XCORE_XG0/g XCORE_XG1/gb 0.01483f
+C1440 XCORE_XG0/g XCORE_XG1/g 0.02301f
+C1441 XCORE_XG1/gb XCORE_XG1/g 0.26117f
+C1442 XCORE_XG2/gb 0 0.88796f
+C1443 XCORE_XG3/gb 0 0.88796f
+C1444 XCORE_XG1/g 0 1.81164f
+C1445 XCORE_XG1/gb 0 0.88796f
+C1446 XCORE_XG0/g 0 2.19991f
+C1447 XCORE_XG0/gb 0 0.88796f
+C1448 XFS3/qb 0 1.02797f
+C1449 S3 0 2.96726f
+C1450 XFS3/m3 0 1.17408f
+C1451 XFS3/s3 0 1.03956f
+C1452 XFS3/m2 0 2.47842f
+C1453 XFS3/s1 0 1.80377f
+C1454 XFS3/clkb 0 3.05631f
+C1455 XFS3/m1 0 2.35508f
+C1456 XFS1/qb 0 1.02797f
+C1457 S1 0 2.93615f
+C1458 XFS1/m3 0 1.17408f
+C1459 XFS1/s3 0 1.03956f
+C1460 XFS1/m2 0 2.47842f
+C1461 XFS1/s1 0 1.80377f
+C1462 XFS1/clkb 0 3.05631f
+C1463 XFS1/m1 0 2.35508f
+C1464 XFS2/qb 0 1.02797f
+C1465 S2 0 2.96726f
+C1466 XFS2/m3 0 1.17408f
+C1467 XFS2/s3 0 1.03956f
+C1468 XFS2/m2 0 2.47842f
+C1469 XFS2/s1 0 1.80377f
+C1470 XFS2/clkb 0 3.05631f
+C1471 XFS2/m1 0 2.35508f
+C1472 XFS0/qb 0 1.02797f
+C1473 S0 0 2.96726f
+C1474 XFS0/m3 0 1.17408f
+C1475 XFS0/s3 0 1.03956f
+C1476 XFS0/m2 0 2.47842f
+C1477 XFS0/s1 0 1.80377f
+C1478 XFS0/clkb 0 3.05631f
+C1479 XFS0/m1 0 2.35508f
+C1480 XCORE_XS3/pb 0 1.27954f
+C1481 XCORE_XS3/p 0 2.12938f
+C1482 XCORE_XP3/z 0 1.62637f
+C1483 XCORE_XP3/zb 0 1.79356f
+C1484 XCORE_XS2/pb 0 1.27954f
+C1485 XCORE_XS2/p 0 2.51077f
+C1486 XCORE_XP2/z 0 1.62637f
+C1487 XCORE_XP2/zb 0 1.79356f
+C1488 XCORE_XS1/pb 0 1.36683f
+C1489 XCORE_XS1/p 0 2.81598f
+C1490 XCORE_XP1/z 0 1.62637f
+C1491 XCORE_XP1/zb 0 1.79356f
+C1492 XCORE_XS0/pb 0 1.39453f
+C1493 XCORE_XS0/p 0 3.23396f
+C1494 XCORE_XP0/z 0 1.62637f
+C1495 XCORE_XP0/zb 0 1.79356f
+C1496 XFS3/d 0 1.30616f
+C1497 XFS2/d 0 1.3025f
+C1498 XFS1/d 0 1.2805f
+C1499 XFS0/d 0 1.27744f
+C1500 XCKD_7/out 0 7.97639f
+C1501 XFA3/qb 0 1.59226f
+C1502 A3 0 1.03051f
+C1503 XFA3/q 0 4.70243f
+C1504 XFA3/m3 0 1.17408f
+C1505 XFA3/s3 0 1.03956f
+C1506 XFA3/m2 0 2.47842f
+C1507 XFA3/s1 0 1.80377f
+C1508 XFA3/clkb 0 3.05631f
+C1509 XFA3/m1 0 2.35508f
+C1510 XFB3/qb 0 2.22208f
+C1511 B3 0 1.03051f
+C1512 XFB3/q 0 4.71355f
+C1513 XFB3/m3 0 1.17408f
+C1514 XFB3/s3 0 1.03956f
+C1515 XFB3/m2 0 2.47842f
+C1516 XFB3/s1 0 1.80377f
+C1517 XFB3/clkb 0 3.05631f
+C1518 XFB3/m1 0 2.35508f
+C1519 XFA1/qb 0 1.66955f
+C1520 A1 0 1.03051f
+C1521 XFA1/q 0 4.11663f
+C1522 XFA1/m3 0 1.17408f
+C1523 XFA1/s3 0 1.03956f
+C1524 XFA1/m2 0 2.47842f
+C1525 XFA1/s1 0 1.80377f
+C1526 XFA1/clkb 0 3.05631f
+C1527 XFA1/m1 0 2.35508f
+C1528 XFA2/qb 0 1.32785f
+C1529 A2 0 1.03051f
+C1530 XFA2/q 0 4.21518f
+C1531 XFA2/m3 0 1.17408f
+C1532 XFA2/s3 0 1.03956f
+C1533 XFA2/m2 0 2.47842f
+C1534 XFA2/s1 0 1.80377f
+C1535 XFA2/clkb 0 3.05631f
+C1536 XFA2/m1 0 2.35508f
+C1537 XFB2/qb 0 2.24571f
+C1538 B2 0 1.03051f
+C1539 XFB2/q 0 4.33302f
+C1540 XFB2/m3 0 1.17408f
+C1541 XFB2/s3 0 1.03956f
+C1542 XFB2/m2 0 2.47842f
+C1543 XFB2/s1 0 1.80377f
+C1544 XFB2/clkb 0 3.05631f
+C1545 XFB2/m1 0 2.35508f
+C1546 XFC4/qb 0 1.02797f
+C1547 C4 0 2.96726f
+C1548 XFC4/m3 0 1.17408f
+C1549 XFC4/s3 0 1.03956f
+C1550 XFC4/m2 0 2.47842f
+C1551 XFC4/s1 0 1.80377f
+C1552 XFC4/clkb 0 3.05631f
+C1553 XFC4/m1 0 2.35508f
+C1554 gnd 0 39.38778f
+C1555 XFA0/qb 0 1.34787f
+C1556 A0 0 1.03051f
+C1557 XFA0/q 0 4.06305f
+C1558 clk 0 48.18695f
+C1559 vdd 0 0.32716p
+C1560 XFA0/m3 0 1.17408f
+C1561 XFA0/s3 0 1.03956f
+C1562 XFA0/m2 0 2.47842f
+C1563 XFA0/s1 0 1.80377f
+C1564 XFA0/clkb 0 3.05631f
+C1565 XFA0/m1 0 2.35508f
+C1566 XFB1/qb 0 2.59554f
+C1567 B1 0 1.03051f
+C1568 XFB1/q 0 4.63371f
+C1569 XFB1/m3 0 1.17408f
+C1570 XFB1/s3 0 1.03956f
+C1571 XFB1/m2 0 2.47842f
+C1572 XFB1/s1 0 1.80377f
+C1573 XFB1/clkb 0 3.05631f
+C1574 XFB1/m1 0 2.35508f
+C1575 XFB0/qb 0 2.15507f
+C1576 B0 0 1.03051f
+C1577 XFB0/q 0 4.33166f
+C1578 XFB0/m3 0 1.17408f
+C1579 XFB0/s3 0 1.03956f
+C1580 XFB0/m2 0 2.47842f
+C1581 XFB0/s1 0 1.80377f
+C1582 XFB0/clkb 0 3.05631f
+C1583 XFB0/m1 0 2.35508f
+C1584 XFC0/qb 0 1.02797f
+C1585 C0 0 1.03051f
+C1586 XFC0/q 0 5.25469f
+C1587 XFC0/m3 0 1.17408f
+C1588 XFC0/s3 0 1.03956f
+C1589 XFC0/m2 0 2.47842f
+C1590 XFC0/s1 0 1.80377f
+C1591 XFC0/clkb 0 3.05631f
+C1592 XFC0/m1 0 2.35508f
+C1593 XCORE_XG3/g 0 0.87427f
+C1594 XFC4/d 0 3.19556f
+C1595 XCORE_XC4/x 0 2.45757f
+C1596 XCORE_XC4/f 0 1.24123f
+C1597 XCORE_XC4/m4 0 3.12478f
+C1598 XCORE_XC4/m3 0 2.22683f
+C1599 XCORE_XC4/m2 0 2.07942f
+C1600 XCORE_XC4/m1 0 2.41834f
+C1601 XCORE_XG2/g 0 1.3605f
+C1602 XCORE_XS3/c 0 2.33677f
+C1603 XCORE_XC3/x 0 2.21667f
+C1604 XCORE_XC3/f 0 1.31613f
+C1605 XCORE_XC3/m3 0 2.20297f
+C1606 XCORE_XC3/m2 0 1.95326f
+C1607 XCORE_XC3/m1 0 1.98974f
+C1608 XCORE_XS2/c 0 1.97988f
+C1609 XCORE_XC2/x 0 1.71424f
+C1610 XCORE_XC2/f 0 0.78129f
+C1611 XCORE_XC2/m2 0 2.06057f
+C1612 XCORE_XC2/m1 0 1.40445f
+C1613 XCORE_XS1/c 0 1.9507f
+C1614 XCORE_XC1/x 0 1.51818f
+C1615 XCORE_XC1/f 0 0.84616f
+C1616 XCORE_XC1/m1 0 1.29379f
+.ends

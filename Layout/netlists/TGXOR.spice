@@ -1,0 +1,27 @@
+.subckt TGXOR c p pb s vdd gnd
+M1000 s p c vdd pfet w=0.9u l=0.18u
++  ad=0.9315p pd=3.06u as=0.729p ps=3.42u
+M1001 p c s vdd pfet w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=0.9315p ps=3.06u
+M1002 pb c s Gnd nfet w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.567p ps=2.16u
+M1003 s pb c Gnd nfet w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.729p ps=3.42u
+C0 vdd p 0.21013f
+C1 vdd c 0.17468f
+C2 vdd s 0.05065f
+C3 p c 0.22043f
+C4 p s 0.1776f
+C5 c s 0.43145f
+C6 c pb 0.45934f
+C7 c gnd 0.01375f
+C8 s pb 0.22915f
+C9 s gnd 0.01375f
+C10 pb gnd 0.01375f
+C11 gnd 0 0.29553f
+C12 pb 0 0.50754f
+C13 s 0 0.2346f
+C14 c 0 0.6164f
+C15 p 0 0.31393f
+C16 vdd 0 2.8657f
+.ends
